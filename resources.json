@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 00:57 UTC",
- "count": 490,
+ "updated": "2026-11-29 00:51 UTC",
+ "count": 492,
  "resources": [
   {
    "id": "95c677632ec3",
@@ -143,6 +143,24 @@
     "iswap",
     "turns",
     "armed"
+   ]
+  },
+  {
+   "id": "42f1a047476e",
+   "title": "Initiatives, outcomes, benefits, and challenges of integrating artificial intelligence in Ethiopian education: a scoping review",
+   "desc": "Despite the growing integration of AI technologies in Ethiopian education, the synthesis of studies on outcomes, benefits, and challenges is limited. This study aims to address this gap. A systematic search of databases, search engines, repositories, and other sources produced 850 studies, of which ",
+   "url": "https://doi.org/10.1007/s44217-026-02470-1",
+   "date": "2026-11-26",
+   "type": "Academic paper",
+   "source": "Discover Education",
+   "theme": "AI policy & governance",
+   "country": "Ethiopia",
+   "authors": "Anemut Mehari, Seleshi Zeleke Teketel, Tilahun Gidey Gebremeskal",
+   "keywords": [
+    "initiatives",
+    "outcomes",
+    "benefits",
+    "challenges"
    ]
   },
   {
@@ -1687,6 +1705,24 @@
     "building",
     "sovereign",
     "artificial"
+   ]
+  },
+  {
+   "id": "da64ec137c67",
+   "title": "Effectiveness of Artificial Intelligence on Public Service Delivery in Nigeria",
+   "desc": "Artificial Intelligence is a computer's ability to imitate human intelligence while improving performance, increasing productivity and reducing costs. Nowadays, governments are exploring the advantages of AI in providing services to the public at a reduced cost and with efficiency. The study’s targe",
+   "url": "https://doi.org/10.60787/aksujacog.vol6no3.215-224",
+   "date": "2026-09-10",
+   "type": "Academic paper",
+   "source": "Afrischolar Discovery",
+   "theme": "Connectivity & telecoms",
+   "country": "Nigeria",
+   "authors": "Kabiru Dahiru, Falmata Abdulkarim Galtimari",
+   "keywords": [
+    "effectiveness",
+    "artificial",
+    "intelligence",
+    "public"
    ]
   },
   {
