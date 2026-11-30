@@ -1,7 +1,25 @@
 {
- "updated": "2026-11-29 00:51 UTC",
- "count": 492,
+ "updated": "2026-11-30 00:57 UTC",
+ "count": 496,
  "resources": [
+  {
+   "id": "50d2b3a868e6",
+   "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+   "desc": "Vodacom's plan to build data centres in Kenya has a demand problem.",
+   "url": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/",
+   "date": "2026-11-29",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Data centres & cloud",
+   "country": "Kenya",
+   "authors": "",
+   "keywords": [
+    "next",
+    "wave",
+    "vodacom",
+    "wants"
+   ]
+  },
   {
    "id": "95c677632ec3",
    "title": "Satellite imagery shows how fast Lagos and Alexandria are sinking",
@@ -736,6 +754,24 @@
     "tool",
     "helps",
     "blind"
+   ]
+  },
+  {
+   "id": "d32b7586c84d",
+   "title": "Artificial Intelligence in Cybersecurity: Opportunities, Risks and Implications for Kenya",
+   "desc": "Kenya’s rapid digitisation of banking, mobile money, government services and education has widened the target for cyber attackers. The Communications Authority of Kenya (CA) reported more than 11.1 billion detected cyber threat events in the 2025/26 financial year, a 29% rise on the year before. Art",
+   "url": "https://doi.org/10.83886/56vw72rsc54v",
+   "date": "2026-11-16",
+   "type": "Academic paper",
+   "source": "OpenAlex",
+   "theme": "AI policy & governance",
+   "country": "Kenya",
+   "authors": "duke motari",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "cybersecurity",
+    "opportunities"
    ]
   },
   {
@@ -1489,6 +1525,24 @@
     "governance",
     "state",
     "capacity"
+   ]
+  },
+  {
+   "id": "da46c9f43b31",
+   "title": "Data Colonisation and AI Governance in South Africa: Data Protection, Algorithmic Power, and the Struggle for Digital Sovereignty",
+   "desc": "AI is not only a technological artefact; it is also a new site of political economy, legal struggle, and sovereignty contestation. AI systems depend on the continuous collection, storage, processing, and monetisation of large volumes of data. In South Africa, these datasets increasingly include beha",
+   "url": "https://doi.org/10.48550/arxiv.2610.04485",
+   "date": "2026-10-03",
+   "type": "Academic paper",
+   "source": "arXiv",
+   "theme": "AI policy & governance",
+   "country": "South Africa",
+   "authors": "Takudzwa Musekiwa, Kimon Kieslich",
+   "keywords": [
+    "data",
+    "colonisation",
+    "governance",
+    "south"
    ]
   },
   {
@@ -2424,6 +2478,24 @@
     "infrastructure",
     "development",
     "economic"
+   ]
+  },
+  {
+   "id": "dd295b728992",
+   "title": "Development of a Transformer-Based Neural Machine Translation System for English to Ebira Language",
+   "desc": "Transformer-based neural machine translation (NMT) models have boosted translation accuracy for high-resource languages; however, research has largely bypassed unwritten and low-resource languages, particularly African languages such as Ebira. Ebira is an unwritten, low-resource language spoken by a",
+   "url": "https://doi.org/10.33003/fjs-2026-1011-5311",
+   "date": "2026-07-16",
+   "type": "Academic paper",
+   "source": "FUDMA Journal of Sciences",
+   "theme": "Startups & investment",
+   "country": "Nigeria",
+   "authors": "Musari Abdulmusawir Tijani, Amina Hassan Abubakar, Armand F. Donfack Kana, Mohammed Abdullahi",
+   "keywords": [
+    "development",
+    "transformer",
+    "based",
+    "neural"
    ]
   },
   {
