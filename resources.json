@@ -1,7 +1,97 @@
 {
- "updated": "2026-11-30 00:57 UTC",
- "count": 496,
+ "updated": "2026-12-01 01:22 UTC",
+ "count": 502,
  "resources": [
+  {
+   "id": "4e573499f03d",
+   "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+   "desc": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12UzFILWZPa25SQkpWWk00REpOUFBmSHcteWYyZUNOd1ptMHYxRHZSWWpDYm9JdkR4ZmRpQ0VFXzNrZTFkSFBSQTdSZEVHSE5WeV9uZ0ZZVlFUOUU?oc=5",
+   "date": "2026-11-30",
+   "type": "News",
+   "source": "BBC",
+   "theme": "General",
+   "country": "Ghana",
+   "authors": "",
+   "keywords": [
+    "ghana",
+    "limits",
+    "bank",
+    "withdrawals"
+   ]
+  },
+  {
+   "id": "321d4df81440",
+   "title": "Nigeria and Togo seek $50M for data center investments",
+   "desc": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTNuTlU4M0d6blE1U2w4YVJZY2JUV1BaakxucVdaTl9SbjFKQkM3ZE5OMEYtWW9Ka1psMkVFU1hRMHpnczRSVUlzSXhtRXc3NzU5SG5mcU1WVExmWXZnQ1R5ME8wbkE4QmpvcGI4eVRaYjJnMXJZVk5NOUxzdC12Y215Mk1XenlQbVZPMHp3OVh4UHRqRVhSMDRuRFluUTl6aHN0LQ?oc=5",
+   "date": "2026-11-30",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "Data centres & cloud",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "nigeria",
+    "togo",
+    "seek",
+    "data"
+   ]
+  },
+  {
+   "id": "f7ee9c2c0cb5",
+   "title": "Alice Muhuhu is using AI to make cardiac monitoring more accessible across Africa",
+   "desc": "Alice Muhuhu did not set out to build a health-tech company. But an experience during a cardiology exchange programme at the University of Warsaw, Poland changed how she viewed cardiac care and the role technology could play in saving lives.",
+   "url": "https://techcabal.com/2026/11/30/alice-muhuhu-ai-cardiac-monitoring-africa/",
+   "date": "2026-11-30",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Skills & research",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "alice",
+    "muhuhu",
+    "using",
+    "make"
+   ]
+  },
+  {
+   "id": "1b81cbeb51ba",
+   "title": "Soweto’s Google-sized ambition",
+   "desc": "Four Eastern Cape students are building a fintech to help students manage their bursaries. This edition also looks at why Cell C bought a mobile brand that runs on rival MTN’s network and what nearly 1.8 million abandoned calls reveal about South Africa’s police emergency line.",
+   "url": "https://techcabal.com/2026/11/30/tc-mzansi-sowetos-google-sized-ambition/",
+   "date": "2026-11-30",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Digital public infrastructure",
+   "country": "South Africa",
+   "authors": "",
+   "keywords": [
+    "soweto",
+    "google",
+    "sized",
+    "ambition"
+   ]
+  },
+  {
+   "id": "41facb0a40b6",
+   "title": "AFRIDATA secures Lagos Free Zone partnership for proposed $1bn data centre project",
+   "desc": "INFRAGORA has signed a preliminary agreement with Lagos Free Zone to develop an AI-ready data centre campus as part of AFRIDATA’s proposed $650 million–$1 billion investment in Nigeria’s digital infrastructure. The project targets 100MW of computing and cloud capacity across Lagos and Asaba, with th",
+   "url": "https://techcabal.com/2026/11/30/afridata-lagos-free-zone-1bn-data-centre/",
+   "date": "2026-11-30",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Data centres & cloud",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "afridata",
+    "secures",
+    "lagos",
+    "free"
+   ]
+  },
   {
    "id": "50d2b3a868e6",
    "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
@@ -6261,6 +6351,24 @@
     "administration",
     "through",
     "digital"
+   ]
+  },
+  {
+   "id": "1ddcc2b39b6c",
+   "title": "ETHICAL FRAMEWORKS FOR AI GOVERNANCE IN AFRICA: A MIXED-METHODS EMPIRICAL STUDY",
+   "desc": "Artificial intelligence (AI) systems are increasingly integrated into governance, economic planning, and social service delivery across African countries. While these technologies offer transformative potential, they also raise profound ethical concerns relating to accountability, transparency, fair",
+   "url": "https://doi.org/10.66527/dp1j0k62",
+   "date": "2025-11-01",
+   "type": "Academic paper",
+   "source": "International Journal of AI Ethics and Society",
+   "theme": "AI policy & governance",
+   "country": "Multiple countries",
+   "authors": "Samuel Adekunle Adebayo, Ibrahim Suleiman Abdulrahman",
+   "keywords": [
+    "ethical",
+    "frameworks",
+    "governance",
+    "mixed"
    ]
   },
   {
