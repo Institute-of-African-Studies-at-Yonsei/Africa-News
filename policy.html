@@ -33,6 +33,9 @@ header{background:var(--surface);border-bottom:1px solid var(--border);padding:0
 .stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:10px 14px}
 .stat .n{font-family:'DM Serif Display',serif;font-size:26px;line-height:1.1}
 .stat .l{font-size:12px;color:var(--t2)}
+.stat[data-f]{cursor:pointer;transition:background .15s,border-color .15s}
+.stat[data-f]:hover{border-color:rgba(191,61,24,.35)}
+.stat.on{background:#fbe9e4;border-color:rgba(191,61,24,.45)}
 .grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px;align-items:start}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:14px 16px}
@@ -125,7 +128,9 @@ const GROUPS = {
   digital:{ko:'디지털 전략', head:['digital_strategy'], all:['digital_strategy']},
   ai:{ko:'AI 전략·정책', head:['ai_strategy','ai_policy_framework'], all:['ai_strategy','ai_policy_framework','ai_guidelines']},
 };
-const S = {group:'digital', region:'All', country:null};
+const S = {group:'digital', region:'All', country:null, filter:null};
+// 위쪽 숫자 카드를 누르면 그 상태의 나라만 표에 보여 준다 (다시 누르면 해제)
+const FILTERS = {adopted:['adopted'], progress:['draft','in_development'], unclear:['unclear'], none:[null]};
 // 아프리카연합(AU) 문서는 Country_ID 'AFR'로 넣고, 표에서 나라와 같은 한 줄로 보여 준다 (지도·집계에는 넣지 않음)
 const AU = {Country_ID:'AFR', Country_Name:'아프리카연합 (AU)', Country_Name_EN:'African Union', Region:null};
 let D = {};
@@ -182,7 +187,7 @@ function initControls(){
   tp.innerHTML = Object.entries(GROUPS).map(([k,g]) =>
     `<button class="pill${k===S.group?' on':''}" data-g="${k}">${g.ko}</button>`).join(' ');
   tp.querySelectorAll('button').forEach(b => b.onclick = () => {
-    S.group = b.dataset.g;
+    S.group = b.dataset.g; S.filter = null;
     tp.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
     render();
   });
@@ -213,7 +218,8 @@ function render(){
   const cnt = st => list.filter(x => x.h?.Status === st).length;
   const none = list.filter(x => !x.h).length;
 
-  const shown = (S.region === 'All' ? [{c:AU, h:headDoc('AFR')}] : []).concat(list);
+  const pass = x => !S.filter || FILTERS[S.filter].includes(x.h?.Status || null);
+  const shown = (S.region === 'All' ? [{c:AU, h:headDoc('AFR')}] : []).concat(list).filter(pass);
   const rows = shown.map(({c,h}) => `<tr class="row${S.country===c.Country_ID?' sel':''}" data-c="${c.Country_ID}">
       <td>${esc(c.Country_Name)}<div class="chk">${esc(c.Country_Name_EN)}</div></td>
       <td style="white-space:nowrap">${c === AU ? '대륙' : esc(REGION_KO[c.Region]||'')}</td>
@@ -226,15 +232,13 @@ function render(){
   document.getElementById('app').className = '';
   document.getElementById('app').innerHTML = `
     <div class="stats">
-      <div class="stat"><div class="n">${cnt('adopted')}</div><div class="l">${G} 채택</div></div>
-      <div class="stat"><div class="n">${cnt('draft') + cnt('in_development')}</div><div class="l">초안·수립 중</div></div>
-      <div class="stat"><div class="n">${cnt('unclear')}</div><div class="l">불명확</div></div>
-      <div class="stat"><div class="n">${none}</div><div class="l">확인된 문서 없음</div></div>
+      ${[['adopted', cnt('adopted'), G + ' 채택'], ['progress', cnt('draft') + cnt('in_development'), '초안·수립 중'], ['unclear', cnt('unclear'), '불명확'], ['none', none, '확인된 문서 없음']]
+        .map(([f,n,l]) => `<div class="stat${S.filter===f?' on':''}" data-f="${f}" title="누르면 해당 나라만 표에 표시"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('')}
     </div>
     <div class="grid">
       <div class="card">
         <h2>국가별 현황 — ${G}</h2>
-        <div class="sub">나라를 누르면 오른쪽에 문서 목록이 나옵니다 (${S.region==='All'?'전체 ' + list.length + '개국과 아프리카연합':REGION_KO[S.region]+'아프리카 ' + list.length + '개국'})</div>
+        <div class="sub">나라를 누르면 오른쪽에 문서 목록이 나옵니다 (${S.region==='All'?'전체 ' + list.length + '개국과 아프리카연합':REGION_KO[S.region]+'아프리카 ' + list.length + '개국'}${S.filter ? ' 중 ' + shown.length + '곳 표시 · 위 카드를 다시 누르면 전체 표시' : ''})</div>
         <table><thead><tr><th>국가</th><th>지역</th><th>상태</th><th>최신 문서</th><th>연도</th><th>원문 확인</th></tr></thead><tbody>${rows}</tbody></table>
       </div>
       <div>
@@ -243,6 +247,7 @@ function render(){
       </div>
     </div>`;
   document.querySelectorAll('tr.row, .map .cty').forEach(el => el.onclick = () => { S.country = el.dataset.c; render(); });
+  document.querySelectorAll('.stat[data-f]').forEach(el => el.onclick = () => { S.filter = S.filter === el.dataset.f ? null : el.dataset.f; render(); });
 }
 
 function mapCard(){
