@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-01 01:22 UTC",
- "count": 502,
+ "updated": "2026-12-02 01:45 UTC",
+ "count": 508,
  "resources": [
+  {
+   "id": "4dce2df86d89",
+   "title": "TECNO Camon Slim 4G: What to know about the thinner smartphone",
+   "desc": "The TECNO Camon Slim 4G is now available in Nigeria, with approved TECNO stores selling it for ₦550,000. The phone went on sale on November 2, 2026.",
+   "url": "https://techcabal.com/2026/12/01/tecno-camon-slim-4g-price-release-date/",
+   "date": "2026-12-01",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Connectivity & telecoms",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "tecno",
+    "camon",
+    "slim",
+    "what"
+   ]
+  },
+  {
+   "id": "97ed0f0b8516",
+   "title": "This startup wants small South African publishers to cash in on AI advertising",
+   "desc": "Diretsa wants to help South African community publishers turn their audiences into advertising revenue by making their inventory discoverable and bookable through AI assistants.",
+   "url": "https://techcabal.com/2026/12/01/diretsa-small-publishers-ai-ads-platform/",
+   "date": "2026-12-01",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Startups & investment",
+   "country": "South Africa",
+   "authors": "",
+   "keywords": [
+    "startup",
+    "wants",
+    "small",
+    "south"
+   ]
+  },
+  {
+   "id": "55430d74ecea",
+   "title": "👨🏿‍🚀TechCabal Daily – Nigeria’s wireless tax",
+   "desc": "In today's edition: Nigeria to tax foreign digital firms || Kenyans invest $65 million in Dangote IPO || Ghana caps transfers after cyberattacks || SADC seeks common data protection rules",
+   "url": "https://techcabal.com/2026/12/01/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-nigerias-wireless-tax/",
+   "date": "2026-12-01",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "AI policy & governance",
+   "country": "Multiple countries",
+   "authors": "",
+   "keywords": [
+    "techcabal",
+    "daily",
+    "nigeria",
+    "wireless"
+   ]
+  },
   {
    "id": "4e573499f03d",
    "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
@@ -2172,6 +2226,24 @@
     "necessity",
     "digitalization",
     "higher"
+   ]
+  },
+  {
+   "id": "26913f2a277c",
+   "title": "Legal Informatics and Digital Land Governance in Indonesia and Uganda",
+   "desc": "Legal informatics is becoming an indispensable instrument for enhancing digital land governance through increased transparency, efficiency, and legal certainty in land administration. Nonetheless, Uganda is still facing several challenges emanating from manual land records, fraud in transactions, la",
+   "url": "https://journal.unnes.ac.id/journals/jal/article/view/58510",
+   "date": "2026-08-15",
+   "type": "Academic paper",
+   "source": "Indonesian Journal of Agrarian Law",
+   "theme": "AI policy & governance",
+   "country": "Uganda",
+   "authors": "Paul Atagamen Aidonojie, Yusuf Abass Aleshinloye, Ogoma Sunday Ani, Obieshi Eregbuonye et al.",
+   "keywords": [
+    "legal",
+    "informatics",
+    "digital",
+    "land"
    ]
   },
   {
@@ -4603,6 +4675,24 @@
    ]
   },
   {
+   "id": "3dcc86e7e918",
+   "title": "Undergraduate students’ perceptions of generative artificial intelligence as a predictor of learning autonomy in Ghana",
+   "desc": "The rapid adoption of generative artificial intelligence (GenAI) in higher education raises important questions about students’ preparedness to use these tools meaningfully, particularly in low-resource contexts where digital access and AI literacy remain limited. This study examined whether undergr",
+   "url": "https://doi.org/10.1007/s44163-025-00725-8",
+   "date": "2026-01-03",
+   "type": "Academic paper",
+   "source": "Discover Artificial Intelligence",
+   "theme": "AI policy & governance",
+   "country": "Ghana",
+   "authors": "Harry Barton Essel, Dimitrios Vlachopoulos, Esi Eduafua Johnson, Emmanuel Kweku Quansah",
+   "keywords": [
+    "undergraduate",
+    "students",
+    "perceptions",
+    "generative"
+   ]
+  },
+  {
    "id": "dc42374cb4ba",
    "title": "Impact of Digital Infrastructure on Inclusive Growth in Africa",
    "desc": "This study aims to investigate the role of digital infrastructure in promoting inclusive growth in Africa. The study employs fixed-effects and random-effects econometric techniques, followed by the Generalized Method of Moments (GMM), on secondary data from international databases (World Bank, Inter",
@@ -6943,6 +7033,24 @@
     "regulation",
     "leveraging",
     "existing"
+   ]
+  },
+  {
+   "id": "09dec10b93f3",
+   "title": "Cloud adoption progress to manage records at the selected ombudsman institutions in South Africa",
+   "desc": "Background: The 21st century has brought technological advancements in the form of the Fourth Industrial Revolution. The need to adopt cloud computing to manage records and information access at the ombudsman institutions in the public sector has become necessary towards benefiting the citizens and ",
+   "url": "https://doi.org/10.4102/apsdpr.v13i1.896",
+   "date": "2025-07-31",
+   "type": "Academic paper",
+   "source": "Africa’s Public Service Delivery and Performance Review",
+   "theme": "Data centres & cloud",
+   "country": "South Africa",
+   "authors": "Amos Shibambu",
+   "keywords": [
+    "cloud",
+    "adoption",
+    "progress",
+    "manage"
    ]
   },
   {
