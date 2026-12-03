@@ -86,9 +86,28 @@ COUNTRIES = {
     "Somalia": r"somalia", "Mali": r"\bmali\b", "Libya": r"libya", "Djibouti": r"djibouti",
 }
 AFRICA_RE = re.compile(r"africa|" + "|".join(COUNTRIES.values()) + r"|sahel|sahara", re.I)
+# Broad topical matcher is retained for academic-paper screening.
 RELEVANT_RE = re.compile(r"\bAI\b|artificial intelligence|AI governance|AI policy|AI adoption|machine learning|generative|\bLLMs?\b|data cent|cloud|hyperscal|"
     r"broadband|fib(er|re)|submarine|subsea|\b[45]G\b|spectrum|telecom|satellite|starlink|internet|connectivity|"
     r"digital|technology cooperation|semiconductor|\bGPUs?\b|compute|fintech|mobile money|cyber|digital learning|digital skills|digital inclusion", re.I)
+
+# News requires BOTH a relevant technology topic and a policy/structural signal.
+NEWS_TOPIC_RE = re.compile(
+    r"\bartificial intelligence\b|\bAI\b|\bmachine learning\b|\bgenerative AI\b|\bLLMs?\b|"
+    r"\bdata cent(?:er|re)s?\b|\bcloud infrastructure\b|\bhyperscalers?\b|"
+    r"\bdigital infrastructure\b|\bdigital public infrastructure\b|\bdigital identity\b|"
+    r"\bbroadband\b|\bfib(?:er|re)\b|\bsubmarine cables?\b|\bsubsea cables?\b|"
+    r"\binternet access\b|\bconnectivity\b|\btelecommunications?\b|\btelecoms?\b|"
+    r"\b(?:4G|5G)\b|\bspectrum\b|\bmobile networks?\b|\bdata sovereignty\b|\bcloud computing\b", re.I)
+NEWS_CONTEXT_RE = re.compile(
+    r"\bpolicy\b|\bpolicies\b|\bpolicymakers?\b|\bgovernance\b|\bregulat(?:ion|ions|ory)\b|"
+    r"\blegislat(?:ion|ive)\b|\blaw\b|\blaws\b|\bgovernment\b|\bminister(?:y|ial)?\b|"
+    r"\bregulator\b|\bpublic sector\b|\bpublic service\b|\bnational strategy\b|\bstrategy\b|"
+    r"\bframework\b|\bdata protection\b|\bprivacy\b|\bcybersecurity\b|\bdigital rights\b|"
+    r"\baffordability\b|\buniversal service\b|\bspectrum allocation\b|\blicen[cs](?:e|ing)\b|"
+    r"\bcompetition\b|\bmarket access\b|\bdigital inclusion\b|\baccess gap\b|\bcoverage gap\b|"
+    r"\bpublic investment\b|\bgovernment investment\b|\binfrastructure investment\b|"
+    r"\bpublic[- ]private partnership\b|\bprocurement\b|\bsovereignty\b|\bdeployment\b|\brollout\b", re.I)
 STOP = set("africa african the and for with from that this into after over amid says said have been its was are has new will than more".split())
 # ──────────────────────────────────────────────────────────
 
@@ -127,6 +146,10 @@ def country_of(text):
     hits = [c for c, p in COUNTRIES.items() if re.search(p, text, re.I)]
     return hits[0] if len(hits) == 1 else ("Multiple countries" if hits else "Pan-African")
 
+def news_in_scope(text):
+    """Require both a relevant tech topic and a policy/structural signal."""
+    return bool(NEWS_TOPIC_RE.search(text) and NEWS_CONTEXT_RE.search(text))
+
 def keywords_of(title):
     w = re.sub(r"[^a-z\s]", " ", title.lower()).split()
     return [x for x in w if len(x) > 3 and x not in STOP][:4]
@@ -159,16 +182,16 @@ def collect_news():
             qs = urllib.parse.urlencode({"q": f"{q} site:{domain} when:{NEWS_LOOKBACK_DAYS}d", "hl": "en", "gl": "US", "ceid": "US:en"})
             data = get(f"https://news.google.com/rss/search?{qs}")
             for title, desc, link, pub, _ in rss_items(data or b""):
-                title = re.sub(r"\s+-\s+[^-]+$", "", title)  # drop " - Reuters" suffix
+                title = re.sub(r"\s+-\s+[^-]+$", "", title)  # drop outlet suffix
                 d = parse_date(pub)
                 geography_matches = (AFRICA_RE.search(title) if country is None
                                      else re.search(COUNTRIES[country], title, re.I))
-                if d and d >= cutoff and link and geography_matches and RELEVANT_RE.search(title):
-                    out.append(make(title, "", link, d, "News", outlet))
+                if d and d >= cutoff and link and geography_matches and news_in_scope(f"{title} {desc}"):
+                    out.append(make(title, desc, link, d, "News", outlet))
     for name, url, rtype in DIRECT_FEEDS:
         for title, desc, link, pub, _ in rss_items(get(url) or b""):
             d, text = parse_date(pub), f"{title} {desc}"
-            if d and d >= NOW - timedelta(days=NEWS_LOOKBACK_DAYS) and link and AFRICA_RE.search(text) and RELEVANT_RE.search(text):
+            if d and d >= NOW - timedelta(days=NEWS_LOOKBACK_DAYS) and link and AFRICA_RE.search(text) and news_in_scope(text):
                 out.append(make(title, desc, link, d, rtype, name))
     return out
 
@@ -211,14 +234,16 @@ def main():
     n_before = len(existing)
     new = collect_news() + collect_papers()
     for r in new: existing.setdefault(r["id"], r)
-    for m in load(MANUAL, []):  # hand-curated entries: title, url, type, source, date (YYYY-MM-DD); rest is auto-filled
+    for m in load(MANUAL, []):  # hand-picked resources: explicit tags override auto-tagging
         d = parse_date(m.get("date", "")) or NOW
         r = make(m["title"], m.get("desc", ""), m["url"], d, m.get("type", "Report"), m.get("source", ""), m.get("authors", ""))
         r.update({k: m[k] for k in ("theme", "country") if k in m})
         existing[r["id"]] = r  # manual entries always win
     added = len(existing) - n_before
     cutoff = (NOW - timedelta(days=KEEP_NEWS_DAYS)).strftime("%Y-%m-%d")
-    res = [r for r in existing.values() if r["type"] != "News" or r["date"] >= cutoff]
+    # Re-check retained news so older broad keyword matches are removed on refresh.
+    res = [r for r in existing.values()
+           if r["type"] != "News" or (r["date"] >= cutoff and news_in_scope(f"{r.get('title', '')} {r.get('desc', '')}"))]
     res.sort(key=lambda r: r["date"], reverse=True)
     with open(OUTPUT, "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "count": len(res), "resources": res}, f, ensure_ascii=False, indent=1)
