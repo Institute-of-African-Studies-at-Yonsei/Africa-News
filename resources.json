@@ -1,221 +1,41 @@
 {
- "updated": "2026-12-02 01:45 UTC",
- "count": 508,
+ "updated": "2026-12-03 02:03 UTC",
+ "count": 463,
  "resources": [
   {
-   "id": "4dce2df86d89",
-   "title": "TECNO Camon Slim 4G: What to know about the thinner smartphone",
-   "desc": "The TECNO Camon Slim 4G is now available in Nigeria, with approved TECNO stores selling it for ₦550,000. The phone went on sale on November 2, 2026.",
-   "url": "https://techcabal.com/2026/12/01/tecno-camon-slim-4g-price-release-date/",
-   "date": "2026-12-01",
+   "id": "77913cf2c789",
+   "title": "Nigeria begins $1.6bn fibre rollout with Katsina groundbreaking",
+   "desc": "Nigeria broke ground on its $1.6 billion national fibre-optic project in Katsina on Wednesday, marking the start of a rollout that aims to add 90,000 kilometres of fibre to the country’s existing network.",
+   "url": "https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/",
+   "date": "2026-12-02",
    "type": "News",
    "source": "TechCabal",
    "theme": "Connectivity & telecoms",
    "country": "Nigeria",
    "authors": "",
    "keywords": [
-    "tecno",
-    "camon",
-    "slim",
-    "what"
-   ]
-  },
-  {
-   "id": "97ed0f0b8516",
-   "title": "This startup wants small South African publishers to cash in on AI advertising",
-   "desc": "Diretsa wants to help South African community publishers turn their audiences into advertising revenue by making their inventory discoverable and bookable through AI assistants.",
-   "url": "https://techcabal.com/2026/12/01/diretsa-small-publishers-ai-ads-platform/",
-   "date": "2026-12-01",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Startups & investment",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "startup",
-    "wants",
-    "small",
-    "south"
-   ]
-  },
-  {
-   "id": "55430d74ecea",
-   "title": "👨🏿‍🚀TechCabal Daily – Nigeria’s wireless tax",
-   "desc": "In today's edition: Nigeria to tax foreign digital firms || Kenyans invest $65 million in Dangote IPO || Ghana caps transfers after cyberattacks || SADC seeks common data protection rules",
-   "url": "https://techcabal.com/2026/12/01/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-nigerias-wireless-tax/",
-   "date": "2026-12-01",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "AI policy & governance",
-   "country": "Multiple countries",
-   "authors": "",
-   "keywords": [
-    "techcabal",
-    "daily",
     "nigeria",
-    "wireless"
+    "begins",
+    "fibre",
+    "rollout"
    ]
   },
   {
-   "id": "4e573499f03d",
-   "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12UzFILWZPa25SQkpWWk00REpOUFBmSHcteWYyZUNOd1ptMHYxRHZSWWpDYm9JdkR4ZmRpQ0VFXzNrZTFkSFBSQTdSZEVHSE5WeV9uZ0ZZVlFUOUU?oc=5",
-   "date": "2026-11-30",
-   "type": "News",
-   "source": "BBC",
-   "theme": "General",
-   "country": "Ghana",
-   "authors": "",
-   "keywords": [
-    "ghana",
-    "limits",
-    "bank",
-    "withdrawals"
-   ]
-  },
-  {
-   "id": "321d4df81440",
-   "title": "Nigeria and Togo seek $50M for data center investments",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTNuTlU4M0d6blE1U2w4YVJZY2JUV1BaakxucVdaTl9SbjFKQkM3ZE5OMEYtWW9Ka1psMkVFU1hRMHpnczRSVUlzSXhtRXc3NzU5SG5mcU1WVExmWXZnQ1R5ME8wbkE4QmpvcGI4eVRaYjJnMXJZVk5NOUxzdC12Y215Mk1XenlQbVZPMHp3OVh4UHRqRVhSMDRuRFluUTl6aHN0LQ?oc=5",
-   "date": "2026-11-30",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "Data centres & cloud",
-   "country": "Nigeria",
-   "authors": "",
-   "keywords": [
-    "nigeria",
-    "togo",
-    "seek",
-    "data"
-   ]
-  },
-  {
-   "id": "f7ee9c2c0cb5",
-   "title": "Alice Muhuhu is using AI to make cardiac monitoring more accessible across Africa",
-   "desc": "Alice Muhuhu did not set out to build a health-tech company. But an experience during a cardiology exchange programme at the University of Warsaw, Poland changed how she viewed cardiac care and the role technology could play in saving lives.",
-   "url": "https://techcabal.com/2026/11/30/alice-muhuhu-ai-cardiac-monitoring-africa/",
-   "date": "2026-11-30",
+   "id": "5a18440ec3bf",
+   "title": "Nigeria’s broadband penetration hits 60%, missing 70% target by nearly a year",
+   "desc": "Nigeria’s broadband penetration rose to 60.08% for the first time in October 2026, according to the latest industry statistics released by the Nigerian Communications Commission (NCC), nearly a year after the government’s deadline to reach 70%.",
+   "url": "https://techcabal.com/2026/12/02/nigeria-broadband-penetration-hits-60/",
+   "date": "2026-12-02",
    "type": "News",
    "source": "TechCabal",
-   "theme": "Skills & research",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "alice",
-    "muhuhu",
-    "using",
-    "make"
-   ]
-  },
-  {
-   "id": "1b81cbeb51ba",
-   "title": "Soweto’s Google-sized ambition",
-   "desc": "Four Eastern Cape students are building a fintech to help students manage their bursaries. This edition also looks at why Cell C bought a mobile brand that runs on rival MTN’s network and what nearly 1.8 million abandoned calls reveal about South Africa’s police emergency line.",
-   "url": "https://techcabal.com/2026/11/30/tc-mzansi-sowetos-google-sized-ambition/",
-   "date": "2026-11-30",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Digital public infrastructure",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "soweto",
-    "google",
-    "sized",
-    "ambition"
-   ]
-  },
-  {
-   "id": "41facb0a40b6",
-   "title": "AFRIDATA secures Lagos Free Zone partnership for proposed $1bn data centre project",
-   "desc": "INFRAGORA has signed a preliminary agreement with Lagos Free Zone to develop an AI-ready data centre campus as part of AFRIDATA’s proposed $650 million–$1 billion investment in Nigeria’s digital infrastructure. The project targets 100MW of computing and cloud capacity across Lagos and Asaba, with th",
-   "url": "https://techcabal.com/2026/11/30/afridata-lagos-free-zone-1bn-data-centre/",
-   "date": "2026-11-30",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Data centres & cloud",
-   "country": "Nigeria",
-   "authors": "",
-   "keywords": [
-    "afridata",
-    "secures",
-    "lagos",
-    "free"
-   ]
-  },
-  {
-   "id": "50d2b3a868e6",
-   "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
-   "desc": "Vodacom's plan to build data centres in Kenya has a demand problem.",
-   "url": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/",
-   "date": "2026-11-29",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Data centres & cloud",
-   "country": "Kenya",
-   "authors": "",
-   "keywords": [
-    "next",
-    "wave",
-    "vodacom",
-    "wants"
-   ]
-  },
-  {
-   "id": "95c677632ec3",
-   "title": "Satellite imagery shows how fast Lagos and Alexandria are sinking",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NSjJGV0J4dF9SQTFZR3hfSG5ZdmlRd3BQZHBna0pVV0hqSFdfZlVEWDZobDhvTk9HZGtUbmFUdEpCdjRWWURQcWpja1FxUjY3QkVGVlRyRGFoUFE?oc=5",
-   "date": "2026-11-27",
-   "type": "News",
-   "source": "BBC",
    "theme": "Connectivity & telecoms",
    "country": "Nigeria",
    "authors": "",
    "keywords": [
-    "satellite",
-    "imagery",
-    "shows",
-    "fast"
-   ]
-  },
-  {
-   "id": "b915bd47badb",
-   "title": "Egyptian officials post AI recreation of deadly tanker crash",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMMTdMZUt1dFAtamliajJDVDhLaDJuNWc4RWpHSEtCcjdvMnNWZThERWt6V1dtUjdvSXZoSHVabHp1bk1xRTRlb3RtT1BKWkstWjZEaGk0bUw?oc=5",
-   "date": "2026-11-27",
-   "type": "News",
-   "source": "BBC",
-   "theme": "AI applications",
-   "country": "Egypt",
-   "authors": "",
-   "keywords": [
-    "egyptian",
-    "officials",
-    "post",
-    "recreation"
-   ]
-  },
-  {
-   "id": "7dc778b37cc5",
-   "title": "AI debt boom could push up funding costs for South Africa",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQal9uMDRBY3ZFcXJaZVBnQzFCOWUyMDltdXZoQ0YzWWJNZ2N6Z3F5YXdsY25fV2RGeVBzdWFMQWlpc2J1ZFhOaXVBZVpzNnhoTUtESEduaTV6b1RaQ1pQMHJZZHFnNmZ3ZkZuRndwVENucEU4cGRLb3hPRkhOYzJ0bjRMV2VVdzJxZEd1V2NSMUQwa1k0RTN3VGxweHdqVTNlSXpZR2hjOUZMc0dPbnJ2MWEwT09zdHFrWmhlVkFsUQ?oc=5",
-   "date": "2026-11-27",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "Startups & investment",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "debt",
-    "boom",
-    "could",
-    "push"
+    "nigeria",
+    "broadband",
+    "penetration",
+    "hits"
    ]
   },
   {
@@ -233,24 +53,6 @@
     "view",
     "cost",
     "rollout"
-   ]
-  },
-  {
-   "id": "46958c8967cf",
-   "title": "After two decades in global finance, Tamer Bahgat is betting on social commerce in Nigeria",
-   "desc": "How Tamer Bahgat built we.yan, a digital ecosystem that brings communication, commerce, and financial services onto a single platform.",
-   "url": "https://techcabal.com/2026/11/27/how-tamer-bahgat-founded-we-yan/",
-   "date": "2026-11-27",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "General",
-   "country": "Nigeria",
-   "authors": "",
-   "keywords": [
-    "decades",
-    "global",
-    "finance",
-    "tamer"
    ]
   },
   {
@@ -272,42 +74,6 @@
    ]
   },
   {
-   "id": "1fdd5dafd7fe",
-   "title": "Telecom Egypt CEO highlights social impact of digital infrastructure through healthcare initiatives",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOWZGaUVsQ05ZUklGcFBvWUJ1ZXVsM2t6QjZKS3EwMEo1dWxrVk5jcWRWRlVCM3o4cTk2S29JMFhtYUFnQU5wejlONnZIeHhLYUtNRE04T2VMRFZZT3BhcEFpMTBmSkYxbjlVclVVUnNYQ0VDZHBsRE5wbTJJMko5emotMk8tSmtORDh2UzFMNnNwRjhWNGRzMDdLMXZkSkhtZl9lWHhMZ0txNk9JQzlsMHEtYlRNN3IxZjZqN1RZMHp0eWpWRE91OFFaWDd1QWphODZ3MA?oc=5",
-   "date": "2026-11-26",
-   "type": "News",
-   "source": "The Guardian",
-   "theme": "Connectivity & telecoms",
-   "country": "Egypt",
-   "authors": "",
-   "keywords": [
-    "telecom",
-    "egypt",
-    "highlights",
-    "social"
-   ]
-  },
-  {
-   "id": "988194837b9b",
-   "title": "Nigeria: ISWAP turns to armed drones and global financing networks",
-   "desc": "Armed drones, satellite communications and international financing network, Islamic State militants in Nigeria are stepping up their technological capabilities to sustain their insurgency.",
-   "url": "http://www.africanews.com/2026/11/26/nigeria-iswap-turns-to-armed-drones-and-global-financing-networks/",
-   "date": "2026-11-26",
-   "type": "News",
-   "source": "Africanews",
-   "theme": "Connectivity & telecoms",
-   "country": "Nigeria",
-   "authors": "",
-   "keywords": [
-    "nigeria",
-    "iswap",
-    "turns",
-    "armed"
-   ]
-  },
-  {
    "id": "42f1a047476e",
    "title": "Initiatives, outcomes, benefits, and challenges of integrating artificial intelligence in Ethiopian education: a scoping review",
    "desc": "Despite the growing integration of AI technologies in Ethiopian education, the synthesis of studies on outcomes, benefits, and challenges is limited. This study aims to address this gap. A systematic search of databases, search engines, repositories, and other sources produced 850 studies, of which ",
@@ -326,78 +92,6 @@
    ]
   },
   {
-   "id": "b737e51b732f",
-   "title": "Amini wants to turn Africa’s paper archives into data for AI",
-   "desc": "Amini, a startup building sovereign AI infrastructure, has released Soma-1X Lite, an open-weight AI model designed to convert paper-based records into machine-readable data.",
-   "url": "https://techcabal.com/2026/11/25/amini-africa-paper-archives-data-ai/",
-   "date": "2026-11-25",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Startups & investment",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "amini",
-    "wants",
-    "turn",
-    "paper"
-   ]
-  },
-  {
-   "id": "40b0becff36e",
-   "title": "Wave’s 25 million-user blueprint: How low fees disrupted Francophone West Africa’s mobile money ‘cartels’",
-   "desc": "Wave's Public Policy Lead tells TechCabal how the company forced down prices across the WAEMU region and details the structural and regulatory hurdles that still prevent informal businesses and women from participating fully in the digital economy.",
-   "url": "https://techcabal.com/2026/11/25/wave-in-waemu-region/",
-   "date": "2026-11-25",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "AI policy & governance",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "wave",
-    "million",
-    "user",
-    "blueprint"
-   ]
-  },
-  {
-   "id": "86e3cfddd21b",
-   "title": "Nigerian cybersecurity startup Aeon extends pre-seed round to $2 million",
-   "desc": "Aeon has extended its pre-seed round to $2 million to expand its engineering team and accelerate product development.",
-   "url": "https://techcabal.com/2026/11/25/aeon-extends-pre-seed-round-to-2-million/",
-   "date": "2026-11-25",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Startups & investment",
-   "country": "Nigeria",
-   "authors": "",
-   "keywords": [
-    "nigerian",
-    "cybersecurity",
-    "startup",
-    "aeon"
-   ]
-  },
-  {
-   "id": "350e5e284b91",
-   "title": "Four South African students want to make bursary money easier to access and spend",
-   "desc": "Four university students who experienced the frustrations of accessing bursary money firsthand are building CampusFit, a fintech platform designed to help South African students access, manage and track their allowances.",
-   "url": "https://techcabal.com/2026/11/25/sa-students-fintech-bursary-pay-problems/",
-   "date": "2026-11-25",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Digital public infrastructure",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "four",
-    "south",
-    "students",
-    "want"
-   ]
-  },
-  {
    "id": "3b4ee4f0792a",
    "title": "MTN’s proposed Telkom takeover comes with a competition cost",
    "desc": "MTN’s renewed acquisition talks with Telkom could reshape South Africa’s telecommunications industry, promising greater network investment while raising concerns about competition, wholesale infrastructure access and consumer choice.",
@@ -413,239 +107,6 @@
     "telkom",
     "takeover",
     "comes"
-   ]
-  },
-  {
-   "id": "dcfcb93efca6",
-   "title": "👨🏿‍🚀TechCabal Daily – Cell C picks a Melon",
-   "desc": "In today's edition: Cell C buys Melon Mobile || Vodafone books $3.3 billion Safaricom gain || MultiChoice wants pirate sites blocked || Botswana plans satellite-to-phone service",
-   "url": "https://techcabal.com/2026/11/25/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-cell-c-picks-a-melon/",
-   "date": "2026-11-25",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Connectivity & telecoms",
-   "country": "Botswana",
-   "authors": "",
-   "keywords": [
-    "techcabal",
-    "daily",
-    "cell",
-    "picks"
-   ]
-  },
-  {
-   "id": "04faff4baea0",
-   "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-   "desc": "With no local safeguards in place, addictive chatbots are testing communal values and hooking children on synthetic love.",
-   "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "date": "2026-11-25",
-   "type": "News",
-   "source": "Rest of World",
-   "theme": "AI applications",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "foreign",
-    "romance",
-    "apps",
-    "reshaping"
-   ]
-  },
-  {
-   "id": "082f57eb5e68",
-   "title": "In the DRC, Wave’s next pricing test is the franc",
-   "desc": "Wave is the first mobile money provider to win a licence in the DRC in 11 years. Its free-withdrawal model could put pressure on Airtel Money and M-PESA just as the country prepares to ban cash dollar payments for goods and services. With digital dollar payments still allowed, can Wave make the Cong",
-   "url": "https://techcabal.com/2026/11/24/francophone-weekly-by-techcabal-049/",
-   "date": "2026-11-24",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Digital public infrastructure",
-   "country": "DRC",
-   "authors": "",
-   "keywords": [
-    "wave",
-    "next",
-    "pricing",
-    "test"
-   ]
-  },
-  {
-   "id": "5dd9adcc1a5b",
-   "title": "👨🏿‍🚀TechCabal Daily – Hello from the Absa side",
-   "desc": "In today's edition: Inside TC Mzansi || Shoprite's $207 million telecoms bet || Absa teams up with Vodacom || Africa's cheap phones get pricier",
-   "url": "https://techcabal.com/2026/11/24/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-hello-from-the-absa-side/",
-   "date": "2026-11-24",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Connectivity & telecoms",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "techcabal",
-    "daily",
-    "hello",
-    "absa"
-   ]
-  },
-  {
-   "id": "254a1786668a",
-   "title": "Why African banks and telecoms cannot wait for quantum computers to arrive",
-   "desc": "Quantum computers capable of breaking today’s encryption do not yet exist, but data stolen now could become readable later. For African banks and telecom operators, protecting long-lived secrets means preparing before those machines arrive.",
-   "url": "https://techcabal.com/2026/11/23/why-african-must-prepare-for-quantum/",
-   "date": "2026-11-23",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Connectivity & telecoms",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "banks",
-    "telecoms",
-    "cannot",
-    "wait"
-   ]
-  },
-  {
-   "id": "b9f9ad7df361",
-   "title": "Ericsson sees enterprise customers driving South Africa’s next 5G growth opportunity",
-   "desc": "Ericsson sees mining, ports and utilities as key markets for private 5G networks, as South African mobile operators look beyond consumer data to unlock new enterprise revenue.",
-   "url": "https://techcabal.com/2026/11/23/ericsson-sa-5g-growth-mines-ports/",
-   "date": "2026-11-23",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Connectivity & telecoms",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "ericsson",
-    "sees",
-    "enterprise",
-    "customers"
-   ]
-  },
-  {
-   "id": "7c5879150674",
-   "title": "Mzansi’s power moves",
-   "desc": "The Big Story: Teraco taps wind to power its data centres. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Read online Howzit, Mzansi! 🇿🇦 Welcome to",
-   "url": "https://techcabal.com/2026/11/23/mzansis-power-moves/",
-   "date": "2026-11-23",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Data centres & cloud",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "mzansi",
-    "power",
-    "moves"
-   ]
-  },
-  {
-   "id": "74c6da98b796",
-   "title": "Africa wants AI. Can its startups afford to build it?",
-   "desc": "Nigeria and South Africa are more optimistic about artificial intelligence than the global average of 53%, according to a 2025 Google and Ipsos report. But turning that enthusiasm into a viable business is expensive.",
-   "url": "https://techcabal.com/2026/11/23/high-cost-building-ai-africa/",
-   "date": "2026-11-23",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Startups & investment",
-   "country": "Multiple countries",
-   "authors": "",
-   "keywords": [
-    "wants",
-    "startups",
-    "afford",
-    "build"
-   ]
-  },
-  {
-   "id": "90d99f22a142",
-   "title": "👨🏿‍🚀TechCabal Daily – Dangote’s encore",
-   "desc": "In today's edition: Dangote weighs refinery share sale || Baobab raises $50m || Kenyan banks seek more time || South Africa plans $5.7m AI fund",
-   "url": "https://techcabal.com/2026/11/23/techcabal-daily-dangotes-encore/",
-   "date": "2026-11-23",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Startups & investment",
-   "country": "Multiple countries",
-   "authors": "",
-   "keywords": [
-    "techcabal",
-    "daily",
-    "dangote",
-    "encore"
-   ]
-  },
-  {
-   "id": "9ce1c22e39e0",
-   "title": "Kenya’s internet metering bill raises privacy and affordability concerns",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR0NvQ3NrTncwUlhUZmVzOW5BaUlIaXEzenhSSHI3YUZaTkFvTFU2azJUR1h6TkZndnJjb085bXFjNU1pOEh2Q0p5Tk1FcUJEdzBZYk9PLXBrOU80WnZmWjNJRnl4aTBwbG1aQ2Y2UGxwM0lyaTlSZGp0d0x0QlIxTU1LdVhoTFJIeHpnZmtNbUoyU0tST1IxTU0wTlVzbWJKaEp2RlY3bWE5a0JHRjE4VWhjWdIBuAFBVV95cUxNUGNzc3VpU0tTTjAtcENjYnBmLTNmYWE5Ul82V19SdW5OZ0VpTzd2VHdqb0h4dDVrenBVT0hIT0xxY0lSUzNrNnR6YWtZWE1BVDhyZkVpNTlEUU53c1pqSkZNeTg4NnA5cWZVY0tLZ1BJdUZnS2xZUnNvQjNOQTJROXNJMFpnUkpSSW0waHFUa003X0czNG0tbWRaVFBCR1MzTGtXbUU3bUM5eDJqMWR1MUNrV2h0Tmkx?oc=5",
-   "date": "2026-11-22",
-   "type": "News",
-   "source": "Al Jazeera",
-   "theme": "AI policy & governance",
-   "country": "Kenya",
-   "authors": "",
-   "keywords": [
-    "kenya",
-    "internet",
-    "metering",
-    "bill"
-   ]
-  },
-  {
-   "id": "6c81f3c11203",
-   "title": "Kenya’s internet metering bill raises privacy and affordability concerns",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGNzc3VpU0tTTjAtcENjYnBmLTNmYWE5Ul82V19SdW5OZ0VpTzd2VHdqb0h4dDVrenBVT0hIT0xxY0lSUzNrNnR6YWtZWE1BVDhyZkVpNTlEUU53c1pqSkZNeTg4NnA5cWZVY0tLZ1BJdUZnS2xZUnNvQjNOQTJROXNJMFpnUkpSSW0waHFUa003X0czNG0tbWRaVFBCR1MzTGtXbUU3bUM5eDJqMWR1MUNrV2h0Tmkx0gG4AUFVX3lxTE1QY3NzdWlTS1NOMC1wQ2NicGYtM2ZhYTlSXzZXX1J1bk5nRWlPN3ZUd2pvSHh0NWt6cFVPSEhPTHFjSVJTM2s2dHpha1lYTUFUOHJmRWk1OURRTndzWmpKRk15ODg2cDlxZlVjS0tnUEl1RmdLbFlSc29CM05BMlE5c0kwWmdSSlJJbTBocVRrTTdfRzM0bS1tZFpUUEJHUzNMa1dtRTdtQzl4MmoxZHUxQ2tXaHROaTE?oc=5",
-   "date": "2026-11-22",
-   "type": "News",
-   "source": "Al Jazeera",
-   "theme": "AI policy & governance",
-   "country": "Kenya",
-   "authors": "",
-   "keywords": [
-    "kenya",
-    "internet",
-    "metering",
-    "bill"
-   ]
-  },
-  {
-   "id": "a585889c91e0",
-   "title": "The Next Wave: What Africa’s instant payment systems keep getting wrong on the way to maturity",
-   "desc": "Only one of Africa’s 39 instant payment systems earned AfricaNenda’s highest rating. Kenya’s PesaLink shows why the next step is so hard. The banks that own the network can decide what they charge for transfers, while fintechs and other non-bank members have no vote in how it’s run.",
-   "url": "https://techcabal.com/2026/11/22/africa-instant-payment-systems-maturity/",
-   "date": "2026-11-22",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Digital public infrastructure",
-   "country": "Kenya",
-   "authors": "",
-   "keywords": [
-    "next",
-    "wave",
-    "what",
-    "instant"
-   ]
-  },
-  {
-   "id": "3ee668269e93",
-   "title": "Zimbabwean author cleared of using AI to write prize-winning story",
-   "desc": "Simbarashe Kundizeza says he is 'relieved and happy' after a month-long investigation found his entry was human-written.",
-   "url": "http://www.africanews.com/2026/11/22/zimbabwean-author-cleared-of-using-ai-to-write-prize-winning-story/",
-   "date": "2026-11-22",
-   "type": "News",
-   "source": "Africanews",
-   "theme": "Startups & investment",
-   "country": "Zimbabwe",
-   "authors": "",
-   "keywords": [
-    "zimbabwean",
-    "author",
-    "cleared",
-    "using"
    ]
   },
   {
@@ -685,78 +146,6 @@
    ]
   },
   {
-   "id": "d1af93f14399",
-   "title": "Huang: The boy who moved between China and South Africa wants to make Africa’s money move",
-   "desc": "For Harry Huang, the problem with moving money across borders was not something he discovered in a boardroom or at a fintech conference. He had seen it much earlier, through his family’s import-export business. His parents were building a business in South Africa, dealing with suppliers and customer",
-   "url": "https://techcabal.com/2026/11/20/huang-cross-border-payments-africa/",
-   "date": "2026-11-20",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Digital public infrastructure",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "huang",
-    "moved",
-    "between",
-    "china"
-   ]
-  },
-  {
-   "id": "5809ee6698e8",
-   "title": "Kuda cuts jobs for second time in 2026 as it targets 2027 profitability",
-   "desc": "Kuda, the Nigerian digital bank, is cutting jobs for the second time this year. This time, it is cutting 40 jobs, as it pursues group profitability.",
-   "url": "https://techcabal.com/2026/11/19/kuda-cut-jobs-again/",
-   "date": "2026-11-19",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "General",
-   "country": "Nigeria",
-   "authors": "",
-   "keywords": [
-    "kuda",
-    "cuts",
-    "jobs",
-    "second"
-   ]
-  },
-  {
-   "id": "69d1b75da10f",
-   "title": "Who is actually using AI in Africa? It depends on whom you count",
-   "desc": "By one count, Kenya leads the world in AI use. In DataReportal’s July 2025 survey, 42.1% of Kenyan internet users aged 16 and over said they had used ChatGPT in the past month, the highest share of any market surveyed.",
-   "url": "https://techcabal.com/2026/11/19/who-is-using-ai-in-africa/",
-   "date": "2026-11-19",
-   "type": "News",
-   "source": "TechCabal",
-   "theme": "Connectivity & telecoms",
-   "country": "Kenya",
-   "authors": "",
-   "keywords": [
-    "actually",
-    "using",
-    "depends",
-    "whom"
-   ]
-  },
-  {
-   "id": "71df970a84d9",
-   "title": "Can agritech investment turn Africa Into a global food supplier? {Business Africa}",
-   "desc": "Can agritech and investment transform Africa into a global food supplier? West Africa launches a $650 million push to boost local production and African nations unite in Cotonou to strengthen defences against increasingly sophisticated cyberattacks.",
-   "url": "http://www.africanews.com/2026/11/19/can-agritech-investment-turn-africa-into-a-global-food-supplier-business-africa/",
-   "date": "2026-11-19",
-   "type": "News",
-   "source": "Africanews",
-   "theme": "Startups & investment",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "agritech",
-    "investment",
-    "turn",
-    "global"
-   ]
-  },
-  {
    "id": "50f0e441f100",
    "title": "Behind the Curtain of Digital Division: Analysing Infrastructural Hurdles to Effective PEPMIS Use in Tanzania’s Remote Regions",
    "desc": "The digital transformation of public administration relies on information systems to strengthen accountability, monitor employee performance and improve administrative efficiency. In Tanzania, the Public Employees Performance Management Information System (PEPMIS) supports digital management of publ",
@@ -772,24 +161,6 @@
     "curtain",
     "digital",
     "division"
-   ]
-  },
-  {
-   "id": "cc5b6b578859",
-   "title": "Elon Musk’s policy difficulty prevents Starlink’s South Africa entry",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0JRcm9FYVh5NGh0ME90b2IzZUJZZUtEcWk4MXBDc2VyUlhlOUFHQWJDVUZPSldjMXhSdHRfRWRWZGt2a2xNbmxiVHE4M2ZURklsd09kd1U0cFU4YTl6X3Z3NTd4LXNFOGV0MHN3bzI3OXZwNmd3ZHJ5N21wX19oTlBmTUJ3eFNBbTA4NEZWZHhteHhDWDZob25Bd3hpcXNPUW9hRmx3Yw?oc=5",
-   "date": "2026-11-17",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "AI policy & governance",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "elon",
-    "musk",
-    "policy",
-    "difficulty"
    ]
   },
   {
@@ -847,60 +218,6 @@
    ]
   },
   {
-   "id": "ffaa9ae8d2c8",
-   "title": "AI learning tool helps blind students excel in Malawi",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3J5MjdqalhDNjhTcVhBaUhfUmt1Tm1IMTd6QTl1Qmh0Y243VFZCYjNzVHV4TF8wV3BRXzZxZUpZUUx5eURGUV9lRVdmSm95bDBaVE5vY2FqQUsyY0t0UWRkdS16NWtqS0s3d2hzMWMzdzlqc3lEbjllWk9DYmdfS2xMZGpRVVBvWnV0X1dwYkV1cVhfaUR1UWYxTk5RdlAxMWhtN3dwNjbSAa4BQVVfeXFMTndtV0NyUVJNOXFXY1l2LTlFLUJaT2hXdFFkbURUWW5ZcWt3ZTdHN2pjSlZNY1VTRVY4Q0JDZnd5V0JfTUE3ZzF4cmdCN19YQUxyMTVQcFZIcFlGUHNfY3NuZWJuZlhRa2d5dlhfYVprdTBjS05sY1I4NV9sUEFLbm1ValVUVWlTZ3RfdjhVSGZ5ZWJNNEZNR2pLV1VsR3AwQnFJZVFwQ1NSSXozWnRB?oc=5",
-   "date": "2026-11-16",
-   "type": "News",
-   "source": "Al Jazeera",
-   "theme": "AI applications",
-   "country": "Malawi",
-   "authors": "",
-   "keywords": [
-    "learning",
-    "tool",
-    "helps",
-    "blind"
-   ]
-  },
-  {
-   "id": "20e8852a9626",
-   "title": "The small African lab sounding the alarm on AI bioweapons",
-   "desc": "Photograph showing Georgina an AI Engineer building and working on the user interface of the new model Moremi.",
-   "url": "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "date": "2026-11-16",
-   "type": "News",
-   "source": "Rest of World",
-   "theme": "Skills & research",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "small",
-    "sounding",
-    "alarm",
-    "bioweapons"
-   ]
-  },
-  {
-   "id": "e199c2481a40",
-   "title": "AI learning tool helps blind students excel in Malawi",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3J5MjdqalhDNjhTcVhBaUhfUmt1Tm1IMTd6QTl1Qmh0Y243VFZCYjNzVHV4TF8wV3BRXzZxZUpZUUx5eURGUV9lRVdmSm95bDBaVE5vY2FqQUsyY0t0UWRkdS16NWtqS0s3d2hzMWMzdzlqc3lEbjllWk9DYmdfS2xMZGpRVVBvWnV0X1dwYkV1cVhfaUR1UWYxTk5RdlAxMWhtN3dwNjY?oc=5",
-   "date": "2026-11-16",
-   "type": "News",
-   "source": "Al Jazeera",
-   "theme": "AI applications",
-   "country": "Malawi",
-   "authors": "",
-   "keywords": [
-    "learning",
-    "tool",
-    "helps",
-    "blind"
-   ]
-  },
-  {
    "id": "d32b7586c84d",
    "title": "Artificial Intelligence in Cybersecurity: Opportunities, Risks and Implications for Kenya",
    "desc": "Kenya’s rapid digitisation of banking, mobile money, government services and education has widened the target for cyber attackers. The Communications Authority of Kenya (CA) reported more than 11.1 billion detected cyber threat events in the 2025/26 financial year, a 29% rise on the year before. Art",
@@ -955,42 +272,6 @@
    ]
   },
   {
-   "id": "42f5649e2e66",
-   "title": "South Africa’s Ramaphosa takes AI pitch to Musk’s turf",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakxGcC1zTl9qT0FKRnBRX21ldHc2RWFrbWlmT1JFX0V2NzZlVk5ZTmlMalNOSEVCQXZibXItUlNUQ1M2ZGJSZ3hqbFY4TWEydFJzYnBMMC1sT0MtMk9OMko3WHF0WVdoRmozbk5wRWp0M0tlRWhnTDJJY0h4VnYtN203WlcySjRYTU1aYlhXQWFwQ1po?oc=5",
-   "date": "2026-11-13",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "AI applications",
-   "country": "South Africa",
-   "authors": "",
-   "keywords": [
-    "south",
-    "ramaphosa",
-    "takes",
-    "pitch"
-   ]
-  },
-  {
-   "id": "6e4f39d09822",
-   "title": "View / Nvidia CEO’s exit marks pivotal moment for African AI",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTE5QT3M5bF9ydjN4bVRBVnhWLVZkb09ZanA4bngwUHJ2aXhkVXN6VjA4RVdRaFltRkhIeW1leWgzMlRqRGFMMDJFWWJBNjlrQ1pGTFY1UlI0bzFWMEpPQ1FDb19hZ2RERmNSRXh5MW9QbXUwV3ZmUk45LXlMZUg1UC05Yzd2Wlo2TzIyNU5NU09sdm5LaThsMXFqLThuNTZP?oc=5",
-   "date": "2026-11-13",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "AI applications",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "view",
-    "nvidia",
-    "exit",
-    "marks"
-   ]
-  },
-  {
    "id": "38d1a065506e",
    "title": "Ghana’s national innovation system and the governance readiness gap for artificial intelligence",
    "desc": "Artificial intelligence (AI) is expanding across Ghanaian finance, health, agriculture, public administration and digital services, while the institutions responsible for governing its risks are still developing the capacity, coordination and authority required for implementation. This study examine",
@@ -1024,24 +305,6 @@
     "vertical",
     "accuracy",
     "analysis"
-   ]
-  },
-  {
-   "id": "002291b86357",
-   "title": "Distant wars pose risks for Africa’s digital services",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUJHeGotbzdEOWRwQ1B3c1o4QURkQ2w5c3hPYU8tMGQzdVFSVkF3V2Q5Nmg3TVZhMVZUcEhfbWNienFyRHpwMi1VV3llMGFRVmh5TTRFQWxJZ3ZmdnJBcTlMWmhZcUFnUk9nQXBlbXBCMndvSXJXRWRRQzl6VkczV1BzSC1TczF1MkpSNTZ5aDJ6X0ZXUTZpaGlQVQ?oc=5",
-   "date": "2026-11-11",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "General",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "distant",
-    "wars",
-    "pose",
-    "risks"
    ]
   },
   {
@@ -1117,42 +380,6 @@
    ]
   },
   {
-   "id": "28404f8cbef9",
-   "title": "Tanzania’s smallholder farmers struggle to benefit from digital agriculture",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHloc0ZmcHhJLVk4dHRNWmFhVW1Hc1dWZ2RJTmRwU09WRGN2aUdvUkJ5UC1nZDB0M3doaC12b1MxZDdwSHU4d1hfU2hQd21Ic1dzRS0wSkFKVjIyNXdwVTUxTTJsbmF5enczN0Fzc3RqVnlqQ2JPOFhMaERDWmhGTDh5bENRQ3hDeWFpQXQ2cGZQWFBkUEstZ0hJN2JIem9EeGtmZVJFMmREbWpRNU9xRHFxQkxUcTFBUkHSAb8BQVVfeXFMTnJoVC1pS2dzTG1EUG1XSHRxT0hwNjBub2tQRWp1MUNWSVMtX2c2VmZ6S3BEY3BrczdxclBEMjdfYzlVd1hSdzl3ZnI0dHNhbE1ucDR0OG53azVvWHlIdGFzOXFGSlNLMXFNck5rUkdkd2owalZodkIwTHdBLXFNd3FhdHBkamJJOHdqa2FFMl9VSzI0YTlzdmJSYjZfLXJvcmUyRDNhWi1qT0hsRl9maUswZzhtNUt3bzg5M3E1RXc?oc=5",
-   "date": "2026-11-06",
-   "type": "News",
-   "source": "Al Jazeera",
-   "theme": "AI applications",
-   "country": "Tanzania",
-   "authors": "",
-   "keywords": [
-    "tanzania",
-    "smallholder",
-    "farmers",
-    "struggle"
-   ]
-  },
-  {
-   "id": "674b958c27cc",
-   "title": "AI's role in transforming Africa's digital infrastructure",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQcF82SlB2dTc5VEI1VXpENVNISzZpVkZvY3BKbGhCai0tRFh2ODExXzZnUUc4c1B2WC1kTnBGNVI4STdUOEotYUlqNmdPQWlwRnlsdGFvSTE?oc=5",
-   "date": "2026-11-03",
-   "type": "News",
-   "source": "BBC",
-   "theme": "AI applications",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "role",
-    "transforming",
-    "digital",
-    "infrastructure"
-   ]
-  },
-  {
    "id": "adccc73183bd",
    "title": "Algorithmic Statecraft: Artificial Intelligence and the Future of Ethiopian Diplomacy",
    "desc": "The advent of artificial intelligence (AI) is fundamentally transforming the landscape of international relations and diplomatic practice worldwide. This article explores the concept of algorithmic statecraft and its potential implications for Ethiopian diplomacy in an increasingly digitalized globa",
@@ -1186,24 +413,6 @@
     "legal",
     "challenges",
     "artificial"
-   ]
-  },
-  {
-   "id": "399769ad2e35",
-   "title": "Kenya’s mobile subscriber base grows amid rising broadband demand",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWi1mMmo3WHl5eTN0Z0dVM0wwUWI1MkdOTTNmWE40QUJnQmMzTjhyZ2pSVXNzcG85aFY5cnJUSDZDMzBVekFrbGVvRlRJNnZXejZIR3lrNzRIY0V0OXNfSHUxTGo1bGNZd2VfS0JsTXR2SVNSVzlJbDFadlZCOEZuNjV1N1V1OWUybXlaU1hvT0t5Zkduc2xMblhiTWNuWVlEREFZNFlGMDdWck0?oc=5",
-   "date": "2026-11-02",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "Connectivity & telecoms",
-   "country": "Kenya",
-   "authors": "",
-   "keywords": [
-    "kenya",
-    "mobile",
-    "subscriber",
-    "base"
    ]
   },
   {
@@ -1243,22 +452,6 @@
    ]
   },
   {
-   "id": "6410e8e67945",
-   "title": "Why Africa needs its own AI off switch",
-   "desc": "Africa must develop AI systems with local control to protect critical infrastructure such as mobile money networks from growing AI-powered cyberthreats.",
-   "url": "https://restofworld.org/2026/africa-sovereign-ai-off-switch/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "date": "2026-10-29",
-   "type": "News",
-   "source": "Rest of World",
-   "theme": "Energy & compute",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "needs",
-    "switch"
-   ]
-  },
-  {
    "id": "73d46265805b",
    "title": "Artificial Intelligence in the Boardroom Legal and Governance Consequences for Company Directors, with Reference to Uganda: A Systematic Review",
    "desc": "Companies are adopting artificial intelligence (AI) in decisions that boards have traditionally taken, yet it is unclear what this means in law for company directors and no systematic review has examined the question for Uganda. This review identified, appraised and synthesised scholarly evidence on",
@@ -1274,24 +467,6 @@
     "intelligence",
     "boardroom",
     "legal"
-   ]
-  },
-  {
-   "id": "44490fdd47a5",
-   "title": "Hollywood actor Idris Elba backs African AI filmmaking",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWtjNjhvYjFUb0lxY29ZaWVkNThnbzVuSF9zWUdVQ1FNZHA5ZkY3b1dMaWVPcWdTcU0xSWNvcm5BLTVsQlZYdVVIR0FFU3diQjdFcFQxc3lDVFh6bXRjZzlnMHRXYno0NGxGUS1YeUFzRGNEcVJlQXdJdzJ5Y0RLSTdOTlpOSzhSVkczQURxNFdWWkt2ZUlSa2FubGNhQQ?oc=5",
-   "date": "2026-10-28",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "AI applications",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "hollywood",
-    "actor",
-    "idris",
-    "elba"
    ]
   },
   {
@@ -7482,6 +6657,24 @@
     "prospects",
     "internal",
     "control"
+   ]
+  },
+  {
+   "id": "4da7069fbbed",
+   "title": "APPLICATION OF ARTIFICIAL INTELLIGENCE IN SECONDARY SCHOOLS’ ADMINISTRATION IN NIGERIA",
+   "desc": "This paper examined the “application of artificial intelligence in the administration of secondary education in Nigeria’’, using a systematic review of literature. The focus of the paper was on the application of AI in secondary school administration considering administration of secondary school ed",
+   "url": "https://journals.aemapp.org/index.php/JAEMAPP/article/view/222",
+   "date": "2025-05-31",
+   "type": "Academic paper",
+   "source": "Journal of Association of Educational Management and Policy Practitioners",
+   "theme": "AI policy & governance",
+   "country": "Nigeria",
+   "authors": "Esther Baba Shamaki, E. G Nwunuji, Amamra, , R. T.",
+   "keywords": [
+    "application",
+    "artificial",
+    "intelligence",
+    "secondary"
    ]
   },
   {
