@@ -98,7 +98,6 @@ a{color:var(--accent)}
   <div class="controls">
     <div class="ctl"><span class="lbl">문서 종류</span>
       <span id="typePills"></span>
-      <button class="pill" disabled title="준비 중">개인정보보호법 (준비 중)</button>
     </div>
     <div class="ctl"><span class="lbl">지역</span><span id="regionPills"></span></div>
   </div>
@@ -123,12 +122,15 @@ const STATUS = {
   unclear:{ko:'불명확', color:'#b48ad0', rank:2},
   superseded:{ko:'이전 판', color:'#c9c6bc', rank:1},
 };
-const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침'};
+const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침', data_protection_law:'개인정보보호법'};
 // 문서 종류 묶음. head는 국가별 현황(표·지도·집계)에 쓰는 종류, all은 나라 상세 목록에 보여 줄 종류
 const GROUPS = {
   digital:{ko:'디지털 전략', head:['digital_strategy'], all:['digital_strategy']},
   ai:{ko:'AI 전략·정책', head:['ai_strategy','ai_policy_framework'], all:['ai_strategy','ai_policy_framework','ai_guidelines']},
+  privacy:{ko:'개인정보보호법', head:['data_protection_law'], all:['data_protection_law'], st:{adopted:'제정', draft:'법안', in_development:'입법 준비'}},
 };
+// 문서 종류에 따라 상태 이름을 바꿔 부른다 (법률은 '채택' 대신 '제정', '초안' 대신 '법안')
+const stKo = st => (GROUPS[S.group].st || {})[st] || STATUS[st].ko;
 const S = {group:'digital', region:'All', country:null, filter:null};
 // 위쪽 숫자 카드를 누르면 그 상태의 나라만 표에 보여 준다 (다시 누르면 해제)
 const FILTERS = {adopted:['adopted'], progress:['draft','in_development'], unclear:['unclear'], none:[null]};
@@ -212,7 +214,7 @@ function headDoc(iso){
   return ds.sort((a,b) => STATUS[b.Status].rank - STATUS[a.Status].rank || (b.Year||0) - (a.Year||0))[0] || null;
 }
 
-function badge(st){ return st ? `<span class="badge b-${st}">${STATUS[st].ko}</span>` : `<span class="badge b-none">확인된 문서 없음</span>`; }
+function badge(st){ return st ? `<span class="badge b-${st}">${stKo(st)}</span>` : `<span class="badge b-none">확인된 문서 없음</span>`; }
 
 function render(){
   const list = D.countries.filter(c => S.region === 'All' || c.Region === S.region)
@@ -235,7 +237,7 @@ function render(){
   document.getElementById('app').className = '';
   document.getElementById('app').innerHTML = `
     <div class="stats">
-      ${[['adopted', cnt('adopted'), G + ' 채택'], ['progress', cnt('draft') + cnt('in_development'), '초안·수립 중'], ['unclear', cnt('unclear'), '불명확'], ['none', none, '확인된 문서 없음']]
+      ${[['adopted', cnt('adopted'), G + ' ' + stKo('adopted')], ['progress', cnt('draft') + cnt('in_development'), stKo('draft') + '·' + stKo('in_development')], ['unclear', cnt('unclear'), '불명확'], ['none', none, '확인된 문서 없음']]
         .map(([f,n,l]) => `<div class="stat${S.filter===f?' on':''}" data-f="${f}" title="누르면 해당 나라만 표에 표시"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('')}
     </div>
     <div class="grid">
@@ -261,14 +263,14 @@ function mapCard(){
     const fill = h ? STATUS[h.Status].color : '#ebe9e3';
     const dim = S.region !== 'All' && c?.Region !== S.region ? ' dim' : '';
     const sel = S.country === iso ? ' sel' : '';
-    const tip = `${c?.Country_Name||iso}: ${h ? STATUS[h.Status].ko + (h.Year ? ' (' + h.Year + ')' : '') : '확인된 문서 없음'}`;
+    const tip = `${c?.Country_Name||iso}: ${h ? stKo(h.Status) + (h.Year ? ' (' + h.Year + ')' : '') : '확인된 문서 없음'}`;
     shapes.push(`<path class="cty${dim}${sel}" data-c="${iso}" d="${g.d}" fill="${fill}"><title>${esc(tip)}</title></path>`);
     if(g.small) dots.push(`<circle class="cty${dim}${sel}" data-c="${iso}" cx="${g.cx}" cy="${g.cy}" r="5" fill="${fill}"><title>${esc(tip)}</title></circle>`);
   }
   const esh = D.map.extra?.ESH ? `<path d="${D.map.extra.ESH}" fill="#f2f1ec" stroke="#b9b6aa" stroke-width=".6" stroke-dasharray="2 1.5"><title>서사하라 (Western Sahara): 지위 미정 지역</title></path>` : '';
   return `<div class="card"><h2>지도로 보기</h2><div class="sub">국가 ${GROUPS[S.group].ko} 상태</div>
     <svg class="map" viewBox="${D.map.viewBox}" role="img" aria-label="국가 ${GROUPS[S.group].ko} 현황 지도">${shapes.join('')}${esh}${dots.join('')}</svg>
-    <div class="legend">${['adopted','draft','in_development','unclear'].map(s => `<span><i style="background:${STATUS[s].color}"></i>${STATUS[s].ko}</span>`).join('')}<span><i style="background:#ebe9e3"></i>확인된 문서 없음</span></div></div>`;
+    <div class="legend">${['adopted','draft','in_development','unclear'].map(s => `<span><i style="background:${STATUS[s].color}"></i>${stKo(s)}</span>`).join('')}<span><i style="background:#ebe9e3"></i>확인된 문서 없음</span></div></div>`;
 }
 
 // 참고 출처는 여러 개일 수 있다 (CSV에서 ' | '로 구분). 링크 이름은 사이트 주소로 표시
@@ -283,7 +285,7 @@ function refLinks(v){
 function docCard(d){
   return `<div class="doc">
     <div class="t">${esc(d.Title)}</div>
-    <div class="m">${badge(d.Status)} ${esc(TYPE_KO[d.Doc_Type]||d.Doc_Type)} · ${esc(d.Date || d.Year || '연도 미상')} · ${esc(d.Issuing_Body)}</div>
+    <div class="m">${badge(d.Status)} ${esc(TYPE_KO[d.Doc_Type]||d.Doc_Type)} · ${esc(d.Date || d.Year || '연도 미상')}${d.Issuing_Body ? ' · ' + esc(d.Issuing_Body) : ''}</div>
     ${d.Note_KO ? `<div class="n">${esc(d.Note_KO)}</div>` : ''}
     <div class="links">
       ${d.Official_URL ? `<a href="${esc(d.Official_URL)}" target="_blank" rel="noopener">공식 원문${/\.pdf(\?|$)|\/download\b/i.test(d.Official_URL) ? ' (PDF 다운로드)' : ''} ↗</a>` : mirrorOnly(d) ? '<span class="chk">정부 공식 원문 링크 없음 · 참고 출처의 원문 게시본으로 확인</span>' : (d.Verified==='not_found' || noOriginal(d) ? '' : '<span class="chk">공식 원문 링크 확인 중</span>')}
