@@ -285,7 +285,7 @@ function refLinks(v){
 function docCard(d){
   return `<div class="doc">
     <div class="t">${esc(d.Title)}</div>
-    <div class="m">${badge(d.Status)} ${esc(TYPE_KO[d.Doc_Type]||d.Doc_Type)} · ${esc(d.Date || d.Year || '연도 미상')}${d.Issuing_Body ? ' · ' + esc(d.Issuing_Body) : ''}${d.Language ? ' · 원문 언어: ' + esc(d.Language) : ''}</div>
+    <div class="m">${badge(d.Status)} ${esc(TYPE_KO[d.Doc_Type]||d.Doc_Type)} · ${esc(d.Date || d.Year || '연도 미상')}${d.Issuing_Body ? ' · ' + esc(d.Issuing_Body) : ''}</div>
     ${d.Note_KO ? `<div class="n">${esc(d.Note_KO)}</div>` : ''}
     <div class="links">
       ${d.Official_URL ? `<a href="${esc(d.Official_URL)}" target="_blank" rel="noopener">공식 원문${/\.pdf(\?|$)|\/download\b/i.test(d.Official_URL) ? ' (PDF 다운로드)' : ''} ↗</a>` : mirrorOnly(d) ? '<span class="chk">정부 공식 원문 링크 없음 · 참고 출처의 원문 게시본으로 확인</span>' : (d.Verified==='not_found' || noOriginal(d) ? '' : '<span class="chk">공식 원문 링크 확인 중</span>')}
