@@ -57,6 +57,7 @@ tr.row:hover td{background:#faf9f6}
 .chk{font-size:11px;color:var(--t3);white-space:nowrap}
 .chk.ok{color:#1a6b40}
 .chk.nf{color:#8a5a00}
+.chk.mir{color:#2f6690}
 a{color:var(--accent)}
 .docs{display:flex;flex-direction:column;gap:10px}
 .doc{border:1px solid var(--border);border-radius:8px;padding:10px 12px}
@@ -107,7 +108,7 @@ a{color:var(--accent)}
   <div class="foot">
     <div class="dl"><a href="data/manual/policy_documents.csv" download>정책 문서 목록 내려받기 (CSV)</a></div>
     <b>작성 기준</b> — 국가 AI 전략은 OECD「AI governance in Africa」(2026년 4월 기준 국가 AI 전략 표) 등 공개 자료를, 국가 디지털 전략은 각국 정부 발표와 국제기구 자료를 출발점으로 삼고, 각국 정부의 공식 원문을 찾아 연결했습니다.
-    <b>검수 완료</b>는 원문 링크를 직접 열어 확인한 문서, <b>원문 찾지 못함</b>은 찾아봤으나 공개된 원문을 찾지 못한 문서, <b>검수 전</b>은 아직 원문 링크를 확인하지 않은 문서입니다. 상태가 <b>불명확</b>인 문서는 출처 간 정보가 엇갈리거나 채택 여부를 확인할 수 없는 문서입니다.
+    <b>검수 완료</b>는 정부·기관 공식 원문 링크를 직접 열어 확인한 문서, <b>게시본 확인</b>은 정부 사이트에 원문이 없어 국제기구·법령 DB 등에 게시된 원문으로 확인한 문서, <b>원문 찾지 못함</b>은 찾아봤으나 공개된 원문을 찾지 못한 문서, <b>검수 전</b>은 아직 원문 링크를 확인하지 않은 문서입니다. 상태가 <b>불명확</b>인 문서는 출처 간 정보가 엇갈리거나 채택 여부를 확인할 수 없는 문서입니다.
     "확인된 문서 없음"으로 표시된 나라는 해당 문서가 실제로 없다는 뜻이 아니라, 연구원 측에서 확인한 문서가 없다는 뜻입니다.
     각 문서의 저작권은 발행 기관에 있습니다. 지도: Natural Earth (public domain), 국경 표시는 연구원의 입장과 무관합니다.
   </div>
@@ -138,7 +139,9 @@ let D = {};
 const VERIFY = {yes:{ko:'✔ 검수 완료', cls:' ok'}, not_found:{ko:'원문 찾지 못함', cls:' nf'}};
 // 수립 중이면서 공개 원문 링크가 없는 문서는 검수할 원문이 아직 없으므로 검수 표시를 비운다 (초안은 표시)
 const noOriginal = d => d.Status === 'in_development' && !d.Official_URL;
-const verifyTag = d => { if(noOriginal(d)) return ''; const x = VERIFY[d.Verified] || {ko:'검수 전', cls:''}; return `<span class="chk${x.cls}">${x.ko}</span>`; };
+// 정부 공식 원문 링크가 없고, 국제기구·법령 DB 등 다른 곳에 게시된 원문으로 확인한 경우는 '게시본 확인'으로 구분한다
+const mirrorOnly = d => d.Verified === 'yes' && !d.Official_URL;
+const verifyTag = d => { if(noOriginal(d)) return ''; const x = mirrorOnly(d) ? {ko:'✔ 게시본 확인', cls:' mir'} : (VERIFY[d.Verified] || {ko:'검수 전', cls:''}); return `<span class="chk${x.cls}">${x.ko}</span>`; };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 // 따옴표·쉼표를 지원하는 CSV 파서
@@ -283,7 +286,7 @@ function docCard(d){
     <div class="m">${badge(d.Status)} ${esc(TYPE_KO[d.Doc_Type]||d.Doc_Type)} · ${esc(d.Date || d.Year || '연도 미상')} · ${esc(d.Issuing_Body)}</div>
     ${d.Note_KO ? `<div class="n">${esc(d.Note_KO)}</div>` : ''}
     <div class="links">
-      ${d.Official_URL ? `<a href="${esc(d.Official_URL)}" target="_blank" rel="noopener">공식 원문${/\.pdf(\?|$)|\/download\b/i.test(d.Official_URL) ? ' (PDF 다운로드)' : ''} ↗</a>` : (d.Verified==='not_found' || noOriginal(d) ? '' : '<span class="chk">공식 원문 링크 확인 중</span>')}
+      ${d.Official_URL ? `<a href="${esc(d.Official_URL)}" target="_blank" rel="noopener">공식 원문${/\.pdf(\?|$)|\/download\b/i.test(d.Official_URL) ? ' (PDF 다운로드)' : ''} ↗</a>` : mirrorOnly(d) ? '<span class="chk">정부 공식 원문 링크 없음 · 참고 출처의 원문 게시본으로 확인</span>' : (d.Verified==='not_found' || noOriginal(d) ? '' : '<span class="chk">공식 원문 링크 확인 중</span>')}
       ${refLinks(d.Reference_URL)}
       ${verifyTag(d)}<span class="chk">${esc(d.Last_Checked)}</span>
     </div></div>`;
