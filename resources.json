@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-03 02:03 UTC",
- "count": 463,
+ "updated": "2026-12-04 02:02 UTC",
+ "count": 467,
  "resources": [
+  {
+   "id": "90054d423df8",
+   "title": "AI helps African exporters navigate trade rules [Business Africa]",
+   "desc": "Can AI support businesses with faster, verifiable monitoring of regulatory changes? The International Trade Center is counting on it. And women in Somalia can now use their jewellery as collateral to secure much-needed business loans.",
+   "url": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
+   "date": "2026-12-03",
+   "type": "News",
+   "source": "Africanews",
+   "theme": "AI policy & governance",
+   "country": "Somalia",
+   "authors": "",
+   "keywords": [
+    "helps",
+    "exporters",
+    "navigate",
+    "trade"
+   ]
+  },
   {
    "id": "77913cf2c789",
    "title": "Nigeria begins $1.6bn fibre rollout with Katsina groundbreaking",
@@ -36,6 +54,24 @@
     "broadband",
     "penetration",
     "hits"
+   ]
+  },
+  {
+   "id": "a2dcb5c89e43",
+   "title": "Balancing through Bytes: Indonesia–Egypt Digital Cooperation as Infrastructural Self-Help, 2023–2024",
+   "desc": "This study explains why Indonesia and Egypt developed digital infrastructure cooperation in 2023–2024 through the lens of structural realism. It examines the ICE IV submarine cable consortium, bilateral discussions at the Second Indonesia–Africa Forum, and Egypt’s offer of information and communicat",
+   "url": "https://jacips.machung.ac.id/index.php/home/article/view/161",
+   "date": "2026-11-30",
+   "type": "Academic paper",
+   "source": "Journal of Community Practice and Social Welfare",
+   "theme": "AI policy & governance",
+   "country": "Egypt",
+   "authors": "Ilham Dary Athallah, Hayara Khairia, Tsabita Husna, Nadine Rizqi Auliya et al.",
+   "keywords": [
+    "balancing",
+    "through",
+    "bytes",
+    "indonesia"
    ]
   },
   {
@@ -862,6 +898,24 @@
     "colonisation",
     "governance",
     "south"
+   ]
+  },
+  {
+   "id": "79eb94e5ebc5",
+   "title": "The Impact of Cloud Computing on the Educational Development of Nigeria",
+   "desc": "",
+   "url": "https://doi.org/10.5281/zenodo.23094810",
+   "date": "2026-10-02",
+   "type": "Academic paper",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "theme": "Data centres & cloud",
+   "country": "Nigeria",
+   "authors": "E. Chris Iderima",
+   "keywords": [
+    "impact",
+    "cloud",
+    "computing",
+    "educational"
    ]
   },
   {
@@ -3577,6 +3631,24 @@
     "digital",
     "pedagogy",
     "cross"
+   ]
+  },
+  {
+   "id": "4e4f9ada263b",
+   "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN CONFLICT PREVENTION AND PEACEBUILDING IN NIGERIA",
+   "desc": "This study examined the role of Artificial Intelligence (AI) in conflict prevention and peacebuilding in Nigeria, focusing on its application in early warning systems, effectiveness in post-conflict stabilisation, and institutional, ethical, and operational challenges. A mixed-method research design",
+   "url": "https://doi.org/10.5281/zenodo.18412328",
+   "date": "2026-01-29",
+   "type": "Academic paper",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "theme": "AI policy & governance",
+   "country": "Nigeria",
+   "authors": "Oputa Udogu Collins",
+   "keywords": [
+    "role",
+    "artificial",
+    "intelligence",
+    "conflict"
    ]
   },
   {
