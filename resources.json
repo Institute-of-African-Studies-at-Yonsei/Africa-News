@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 02:02 UTC",
- "count": 467,
+ "updated": "2026-12-05 01:05 UTC",
+ "count": 473,
  "resources": [
   {
    "id": "90054d423df8",
@@ -57,6 +57,42 @@
    ]
   },
   {
+   "id": "3dd2575dbd28",
+   "title": "Rethinking Data Governance as a Driver for Africa's Digital Economy Growth",
+   "desc": "Africa’s digital economy is expanding rapidly, yet the socioeconomic value of data remains largely unrealised. This chapter argues that the binding constraint is not data scarcity, but the way data is governed. Drawing on over five years of research and policy engagement by the Centre for the Study ",
+   "url": "https://doi.org/10.1201/9781003796831-2",
+   "date": "2026-12-02",
+   "type": "Academic paper",
+   "source": "CRC Press eBooks",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Sone Osakwe",
+   "keywords": [
+    "rethinking",
+    "data",
+    "governance",
+    "driver"
+   ]
+  },
+  {
+   "id": "f77b22854778",
+   "title": "The Potential For Developing E-Sports Tourism In Egypt: An Exploratory Study Of Stakeholder Readiness, Infrastructure, And Implementation Challenges",
+   "desc": "This research investigates the potential for developing e-sports tourism in Egypt through hosting and organizing e-sports events as an emerging form of tourism, based on tourism stakeholders’ perceptions of its potential, readiness, infrastructure, impacts and barriers. A sequential mixed-methods de",
+   "url": "https://doi.org/10.21608/ijthm.2026.542912",
+   "date": "2026-12-01",
+   "type": "Academic paper",
+   "source": "International Journal of Tourism and Hospitality Management",
+   "theme": "AI policy & governance",
+   "country": "Egypt",
+   "authors": "Mohamed Amer Mohamed, Khaled Soliman Abdel-Halim, Mohamed Mahmoud Mustafa",
+   "keywords": [
+    "potential",
+    "developing",
+    "sports",
+    "tourism"
+   ]
+  },
+  {
    "id": "a2dcb5c89e43",
    "title": "Balancing through Bytes: Indonesia–Egypt Digital Cooperation as Infrastructural Self-Help, 2023–2024",
    "desc": "This study explains why Indonesia and Egypt developed digital infrastructure cooperation in 2023–2024 through the lens of structural realism. It examines the ICE IV submarine cable consortium, bilateral discussions at the Second Indonesia–Africa Forum, and Egypt’s offer of information and communicat",
@@ -72,6 +108,24 @@
     "through",
     "bytes",
     "indonesia"
+   ]
+  },
+  {
+   "id": "cdacf95c2bed",
+   "title": "Artificial Intelligence and Competence-Based Theological Education in Uganda: Opportunities, Challenges, and Future Directions",
+   "desc": "Artificial intelligence (AI), especially generative AI, is attracting attention across higher education. However, current research does not establish that it improves learning in every subject or setting. This paper examines how theological institutions in Uganda might use AI within competence-based",
+   "url": "https://doi.org/10.58653/nche.v14i1.9",
+   "date": "2026-11-30",
+   "type": "Academic paper",
+   "source": "OpenAlex",
+   "theme": "AI policy & governance",
+   "country": "Uganda",
+   "authors": "Esau Bbosa Kimanje",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "competence",
+    "based"
    ]
   },
   {
@@ -1782,6 +1836,24 @@
    ]
   },
   {
+   "id": "fb20fb62f294",
+   "title": "Artificial intelligence ethical awareness of university students in Ghana: A network and latent profile analyses",
+   "desc": "Artificial intelligence is becoming increasingly integrated into students’ academic lives in Ghana, making it crucial to examine their perspectives on ethical dimensions. Against this backdrop, this study assesses the artificial intelligence ethical awareness (AIEA) among 509 Ghanaian university stu",
+   "url": "https://doi.org/10.1016/j.caeai.2026.100652",
+   "date": "2026-07-27",
+   "type": "Academic paper",
+   "source": "Computers and Education Artificial Intelligence",
+   "theme": "AI policy & governance",
+   "country": "Ghana",
+   "authors": "Bernard Yaw Sekyi Acquah, Iddrisu Salifu, Francis Arthur, Mark Inkoom et al.",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "ethical",
+    "awareness"
+   ]
+  },
+  {
    "id": "2ad7c61c3473",
    "title": "Beyond Extraction: An Architectural Blueprint for Sovereign Digital Infrastructure in Sub-Saharan Africa",
    "desc": "Summary Beyond Extraction: An Architectural Blueprint for Sovereign Digital Infrastructure in Sub-Saharan Africa is a technical commentary and policy brief prepared by the Hitherto Center for the Advancement of Technological Trust (H-CATT, SCIO) in response to the International Monetary Fund (IMF) 2",
@@ -2463,6 +2535,24 @@
     "transformation",
     "indicators",
     "quality"
+   ]
+  },
+  {
+   "id": "b436d397fb54",
+   "title": "A Systematic Review of Internet of Things (IoT) Applications in Sustainable Project Management in Ethiopia",
+   "desc": "The rapid advancement of Internet of Things (IoT) technologies has created significant opportunities for sustainable project management in developing countries, including Ethiopia. As Ethiopia advances initiatives such as the Digital Ethiopia 2030 strategy, smart city programs, and climate-resilient",
+   "url": "https://doi.org/10.5281/zenodo.20674991",
+   "date": "2026-06-13",
+   "type": "Academic paper",
+   "source": "Rowter Journal",
+   "theme": "AI policy & governance",
+   "country": "Ethiopia",
+   "authors": "Belay Sitotaw Goshu, M; Universitas Islam Negeri Sumatera Utara Ridwan",
+   "keywords": [
+    "systematic",
+    "review",
+    "internet",
+    "things"
    ]
   },
   {
@@ -3164,6 +3254,24 @@
     "intelligence",
     "project",
     "management"
+   ]
+  },
+  {
+   "id": "481eba677e5e",
+   "title": "Foundations for African feminism as an ethics for artificial intelligence",
+   "desc": "There has been a dramatic increase in efforts to regulate artificial intelligence (AI) around the world, and Africa is no exception. Numerous countries on the continent have developed national strategies for AI in efforts to identify and harness opportunities while minimizing risk, and the continent",
+   "url": "https://doi.org/10.1093/scipol/scag009",
+   "date": "2026-04-01",
+   "type": "Academic paper",
+   "source": "Science and Public Policy",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Nanjala Nyabola",
+   "keywords": [
+    "foundations",
+    "feminism",
+    "ethics",
+    "artificial"
    ]
   },
   {
