@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-05 01:05 UTC",
- "count": 473,
+ "updated": "2026-12-06 00:53 UTC",
+ "count": 475,
  "resources": [
+  {
+   "id": "3fb91a51cfaf",
+   "title": "Digital inclusion beyond infrastructure: language accessibility and equitable learning in South African higher education",
+   "desc": "",
+   "url": "https://doi.org/10.70040/asfirj-zdsg-tg38",
+   "date": "2026-12-04",
+   "type": "Academic paper",
+   "source": "African Science Frontiers Initiatives Research Journal  ASFIRJ",
+   "theme": "Skills & research",
+   "country": "South Africa",
+   "authors": "MTHEMBENI LUNA",
+   "keywords": [
+    "digital",
+    "inclusion",
+    "beyond",
+    "infrastructure"
+   ]
+  },
   {
    "id": "90054d423df8",
    "title": "AI helps African exporters navigate trade rules [Business Africa]",
@@ -2679,6 +2697,24 @@
     "connectivity",
     "labour",
     "market"
+   ]
+  },
+  {
+   "id": "0d0b37c2612d",
+   "title": "Institutional Readiness for the Adoption of Artificial Intelligence in Cybersecurity: The Case Study of Ghana",
+   "desc": "The rapid evolution of digital technologies has transformed the global cybersecurity landscape. Artificial intelligence (AI) has emerged as a critical tool for detecting cyber threats, predicting attacks, and automating defensive responses. For developing economies, AI integration presents both oppo",
+   "url": "https://doi.org/10.36948/ijfmr.2026.v08i03.79522",
+   "date": "2026-05-29",
+   "type": "Academic paper",
+   "source": "International Journal For Multidisciplinary Research",
+   "theme": "AI applications",
+   "country": "Ghana",
+   "authors": "Eugenia Moses",
+   "keywords": [
+    "institutional",
+    "readiness",
+    "adoption",
+    "artificial"
    ]
   },
   {
