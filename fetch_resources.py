@@ -8,60 +8,48 @@ from xml.etree import ElementTree as ET
 
 # ───────────────────────── CONFIG ─────────────────────────
 NOW = datetime.now(timezone.utc)
-NEWS_LOOKBACK_DAYS = 30        # how far back each daily run looks for news
-PAPER_LOOKBACK_DAYS = 730      # how far back to look for academic papers
-KEEP_NEWS_DAYS = 548           # news older than this is pruned (papers/reports are kept)
+NEWS_LOOKBACK_DAYS = 90        # wider discovery window; final retention is controlled below
+PAPER_LOOKBACK_DAYS = 730
+KEEP_NEWS_DAYS = 548
 OUTPUT, MANUAL = "resources.json", "manual_resources.json"
-CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "")  # optional, makes OpenAlex API faster
+CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "")
 
-# Major outlets, searched through Google News RSS (the "site:" filter picks the outlet).
-# Paywalled outlets (Reuters, NYT, Financial Times, Bloomberg) are excluded.
 OUTLETS = {"BBC": "bbc.com", "The Guardian": "theguardian.com", "Al Jazeera": "aljazeera.com",
            "CNN": "cnn.com", "Semafor": "semafor.com"}
-NEWS_QUERIES = ['Africa "artificial intelligence"', 'Africa "data centre" OR "data center"',
-                'Africa broadband OR "submarine cable" OR "fibre"', 'Africa "digital infrastructure"']
+NEWS_QUERIES = [
+    'Africa "artificial intelligence"',
+    'Africa "AI policy" OR "AI governance" OR "AI regulation"',
+    'Africa "data centre" OR "data center" OR "cloud infrastructure"',
+    'Africa broadband OR "submarine cable" OR "fibre" OR connectivity policy',
+    'Africa "digital infrastructure" OR "digital public infrastructure"',
+    'Africa spectrum telecom regulation internet access',
+]
 
-# Country-focused searches: a practical starter set of countries with substantial
-# digital infrastructure, AI, and research activity across the continent. These
-# are a coverage focus, not a strict publication-volume ranking.
 COUNTRY_FOCUS = ("South Africa", "Nigeria", "Kenya", "Egypt", "Ghana",
                  "Ethiopia", "Rwanda", "Uganda", "Tanzania", "Morocco")
 COUNTRY_NEWS_QUERY_GROUPS = (
-    '("artificial intelligence" OR "AI governance" OR "AI policy" OR "AI adoption" OR "machine learning")',
-    '("digital infrastructure" OR "digital public infrastructure" OR "digital connectivity" OR '
-    '"broadband infrastructure" OR "internet access" OR "data infrastructure" OR "cloud computing" OR '
-    '"technology cooperation" OR "digital learning" OR "digital skills" OR "digital inclusion")',
+    '("artificial intelligence" OR "AI governance" OR "AI policy" OR "AI regulation" OR "AI strategy")',
+    '("digital infrastructure" OR "digital public infrastructure" OR "digital identity" OR '
+    '"data center" OR "data centre" OR "cloud infrastructure")',
+    '(broadband OR connectivity OR telecom OR "mobile network" OR spectrum OR "submarine cable")',
 )
-# OpenAlex uses a free-text search rather than Google-style Boolean query syntax.
-# Pair focused topic searches with a country, then verify the country is mentioned.
 COUNTRY_PAPER_QUERY_GROUPS = ("artificial intelligence", "digital infrastructure")
 
-# Specialist outlets with their own RSS feeds (already tech-focused).
 DIRECT_FEEDS = [("TechCabal", "https://techcabal.com/feed/", "News"),
                 ("Rest of World", "https://restofworld.org/feed/", "News"),
                 ("Africanews", "https://www.africanews.com/feed/rss", "News"),
                 ("Disrupt Africa", "https://disrupt-africa.com/feed/", "News"),
-                ("Brookings", "https://www.brookings.edu/feed/", "Report")]  # add think-tank feeds here
+                ("Brookings", "https://www.brookings.edu/feed/", "Report")]
 
-# Academic search (OpenAlex, free, no key needed)
 PAPER_QUERIES = ["artificial intelligence Africa", "AI governance Africa", "data centres Africa",
                  "digital infrastructure Africa", "broadband connectivity Africa", "cloud computing Africa",
                  "machine learning African languages", "digital public infrastructure Africa"]
 
-# Strict OpenAlex primary-field allowlist. OpenAlex does not have a field literally
-# named "Digital technology", so Computer Science is its closest broad field proxy.
-# Public policy/administration and political science may appear as fields or
-# subfields; Social Sciences is included as requested. Missing/unmatched metadata
-# fails closed so papers from unrelated or unclassified fields are excluded.
 ALLOWED_PRIMARY_FIELDS = {
-    "computer science",
-    "social sciences",
-    "political science and international relations",
-    "political science",
-    "public administration",
+    "computer science", "social sciences", "political science and international relations",
+    "political science", "public administration",
 }
 
-# Theme = first rule that matches. Order matters. Add/rename freely; the website updates itself.
 THEME_RULES = [
     ("AI policy & governance", r"regulat|policy|strateg|governance|ethic|law\b|legislat|framework|AU |african union|data protection|privacy"),
     ("Data centres & cloud", r"data cent|datacent|cloud|hyperscal|colocation|aws|azure|google cloud|equinix|teraco|raxio"),
@@ -91,23 +79,40 @@ RELEVANT_RE = re.compile(r"\bAI\b|artificial intelligence|AI governance|AI polic
     r"broadband|fib(er|re)|submarine|subsea|\b[45]G\b|spectrum|telecom|satellite|starlink|internet|connectivity|"
     r"digital|technology cooperation|semiconductor|\bGPUs?\b|compute|fintech|mobile money|cyber|digital learning|digital skills|digital inclusion", re.I)
 
-# News requires BOTH a relevant technology topic and a policy/structural signal.
+# News must match a relevant topic and then either a policy/governance signal
+# or a concrete infrastructure-development signal. This preserves the topical
+# keyword requirement while admitting genuine projects and policy stories whose
+# headlines do not use the exact word "policy".
 NEWS_TOPIC_RE = re.compile(
     r"\bartificial intelligence\b|\bAI\b|\bmachine learning\b|\bgenerative AI\b|\bLLMs?\b|"
-    r"\bdata cent(?:er|re)s?\b|\bcloud infrastructure\b|\bhyperscalers?\b|"
+    r"\bdata cent(?:er|re)s?\b|\bcloud infrastructure\b|\bcloud computing\b|\bhyperscalers?\b|"
     r"\bdigital infrastructure\b|\bdigital public infrastructure\b|\bdigital identity\b|"
     r"\bbroadband\b|\bfib(?:er|re)\b|\bsubmarine cables?\b|\bsubsea cables?\b|"
     r"\binternet access\b|\bconnectivity\b|\btelecommunications?\b|\btelecoms?\b|"
-    r"\b(?:4G|5G)\b|\bspectrum\b|\bmobile networks?\b|\bdata sovereignty\b|\bcloud computing\b", re.I)
-NEWS_CONTEXT_RE = re.compile(
-    r"\bpolicy\b|\bpolicies\b|\bpolicymakers?\b|\bgovernance\b|\bregulat(?:ion|ions|ory)\b|"
-    r"\blegislat(?:ion|ive)\b|\blaw\b|\blaws\b|\bgovernment\b|\bminister(?:y|ial)?\b|"
-    r"\bregulator\b|\bpublic sector\b|\bpublic service\b|\bnational strategy\b|\bstrategy\b|"
+    r"\b(?:4G|5G)\b|\bspectrum\b|\bmobile networks?\b|\bdata sovereignty\b", re.I)
+NEWS_POLICY_RE = re.compile(
+    r"\bpolicy\b|\bpolicies\b|\bpolicymakers?\b|\bgovernance\b|\bregulat(?:ion|ions|ory|e|es|ed)\b|"
+    r"\blegislat(?:ion|ive)\b|\blaw\b|\blaws\b|\bbill\b|\bgovernment\b|\bminister(?:y|ial)?\b|"
+    r"\bregulator\b|\bpublic sector\b|\bpublic service\b|\bnational (?:plan|strategy)\b|\bstrategy\b|"
     r"\bframework\b|\bdata protection\b|\bprivacy\b|\bcybersecurity\b|\bdigital rights\b|"
-    r"\baffordability\b|\buniversal service\b|\bspectrum allocation\b|\blicen[cs](?:e|ing)\b|"
+    r"\bsafeguards?\b|\bresponsible AI\b|\bAI safety\b|\bethics?\b|\baffordability\b|"
+    r"\buniversal service\b|\bspectrum allocation\b|\bspectrum auction\b|\blicen[cs](?:e|ing|ed)\b|"
     r"\bcompetition\b|\bmarket access\b|\bdigital inclusion\b|\baccess gap\b|\bcoverage gap\b|"
     r"\bpublic investment\b|\bgovernment investment\b|\binfrastructure investment\b|"
-    r"\bpublic[- ]private partnership\b|\bprocurement\b|\bsovereignty\b|\bdeployment\b|\brollout\b", re.I)
+    r"\bpublic[- ]private partnership\b|\bprocurement\b|\bsovereignty\b|\bnetwork sharing\b|\binterconnection\b", re.I)
+NEWS_INFRA_TOPIC_RE = re.compile(
+    r"\bdata cent(?:er|re)s?\b|\bcloud infrastructure\b|\bhyperscalers?\b|"
+    r"\bdigital infrastructure\b|\bbroadband\b|\bfib(?:er|re)\b|\bsubmarine cables?\b|"
+    r"\bsubsea cables?\b|\binternet access\b|\bconnectivity\b|\btelecommunications?\b|"
+    r"\btelecoms?\b|\bmobile networks?\b|\bspectrum\b", re.I)
+NEWS_INFRA_DEVELOPMENT_RE = re.compile(
+    r"\binfrastructure (?:project|investment|financing|funding|development|build(?:out|ing)?)\b|"
+    r"\bdata cent(?:er|re)s? (?:project|investment|financing|funding|construction|expansion|capacity)\b|"
+    r"\b(?:network|broadband|connectivity|fibre|fiber|cable|cloud) (?:investment|financing|funding|project|expansion|upgrade|rollout|buildout|deployment|coverage)\b|"
+    r"\b(?:investment|financing|funding|project|expansion|upgrade|rollout|buildout|deployment|coverage)\b.{0,60}\b(?:network|broadband|connectivity|fibre|fiber|cable|cloud|data cent(?:er|re)s?)\b|"
+    r"\bdata cent(?:er|re)s?\b.{0,60}\b(?:planned|proposed|build|building|construct(?:ion)?|develop(?:ment)?|expand(?:s|ed|ing)?|power|water|capacity)\b|"
+    r"\b(?:planned|proposed|build|building|construct(?:ion)?|develop(?:ment)?|expand(?:s|ed|ing)?|power|water|capacity)\b.{0,60}\bdata cent(?:er|re)s?\b|"
+    r"\b(?:submarine|subsea) cable landing\b|\blanding station\b|\bnetwork expansion\b|\bnetwork rollout\b|\bnetwork infrastructure\b", re.I)
 STOP = set("africa african the and for with from that this into after over amid says said have been its was are has new will than more".split())
 # ──────────────────────────────────────────────────────────
 
@@ -147,8 +152,11 @@ def country_of(text):
     return hits[0] if len(hits) == 1 else ("Multiple countries" if hits else "Pan-African")
 
 def news_in_scope(text):
-    """Require both a relevant tech topic and a policy/structural signal."""
-    return bool(NEWS_TOPIC_RE.search(text) and NEWS_CONTEXT_RE.search(text))
+    """Keep topical news with policy relevance or tangible infrastructure development."""
+    if not NEWS_TOPIC_RE.search(text):
+        return False
+    return bool(NEWS_POLICY_RE.search(text) or
+                (NEWS_INFRA_TOPIC_RE.search(text) and NEWS_INFRA_DEVELOPMENT_RE.search(text)))
 
 def keywords_of(title):
     w = re.sub(r"[^a-z\s]", " ", title.lower()).split()
@@ -241,7 +249,7 @@ def main():
         existing[r["id"]] = r  # manual entries always win
     added = len(existing) - n_before
     cutoff = (NOW - timedelta(days=KEEP_NEWS_DAYS)).strftime("%Y-%m-%d")
-    # Re-check retained news so older broad keyword matches are removed on refresh.
+    # Remove retained news that fails the current rules and keep eligible news within retention window.
     res = [r for r in existing.values()
            if r["type"] != "News" or (r["date"] >= cutoff and news_in_scope(f"{r.get('title', '')} {r.get('desc', '')}"))]
     res.sort(key=lambda r: r["date"], reverse=True)
