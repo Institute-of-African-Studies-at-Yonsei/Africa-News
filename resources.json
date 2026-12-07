@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 00:53 UTC",
- "count": 475,
+ "updated": "2026-12-07 00:55 UTC",
+ "count": 487,
  "resources": [
   {
    "id": "3fb91a51cfaf",
@@ -18,6 +18,24 @@
     "inclusion",
     "beyond",
     "infrastructure"
+   ]
+  },
+  {
+   "id": "a258d00dbc75",
+   "title": "Artificial Intelligence for Countering Violent Extremism in Kenya: Towards a Hybrid Governance Framework",
+   "desc": "Violent extremism remains a significant national security threat in Kenya, driven by the persistent activities of Al-Shabaab, decentralized radicalization processes, and the swift expansion of digital communication channels that facilitate extremist recruitment and dissemination of messages. Convent",
+   "url": "https://doi.org/10.64403/qx2r4012",
+   "date": "2026-12-04",
+   "type": "Academic paper",
+   "source": "National Security Journal of National Defence University-Kenya",
+   "theme": "AI policy & governance",
+   "country": "Kenya",
+   "authors": "Timothy Musa",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "countering",
+    "violent"
    ]
   },
   {
@@ -449,6 +467,24 @@
     "artificial",
     "intelligence",
     "students"
+   ]
+  },
+  {
+   "id": "190ca7cee4ed",
+   "title": "Evaluating Digital Inclusion in Smart Cities: Comparative Insights from India and South Africa",
+   "desc": "Despite increasing recognition of smart cities in urban research and policy, how digital technologies specifically advance inclusion remains unclear. Using a mixed-methods content analysis of smart city policy documents from India and South Africa, we assess inclusion across the digital, social, spa",
+   "url": "https://doi.org/10.1080/10630732.2026.2742804",
+   "date": "2026-11-09",
+   "type": "Academic paper",
+   "source": "Journal of Urban Technology",
+   "theme": "AI policy & governance",
+   "country": "South Africa",
+   "authors": "Sarbeswar Praharaj, Richard J. Grant",
+   "keywords": [
+    "evaluating",
+    "digital",
+    "inclusion",
+    "smart"
    ]
   },
   {
@@ -919,6 +955,24 @@
    ]
   },
   {
+   "id": "8eae54a0176b",
+   "title": "The Role of Artificial Intelligence in Predicting and Preventing Crime in Nigeria",
+   "desc": "Artificial intelligence (AI) presents transformative potential for crime prediction and prevention in Nigeria, a country characterized by multidimensional insecurity, institutional capacity deficits, and a rapidly expanding digital infrastructure. This study evaluated the performance of six machine ",
+   "url": "https://doi.org/10.48028/iiprds/ijsrssms.v9.i1.31",
+   "date": "2026-10-06",
+   "type": "Academic paper",
+   "source": "International Journal of Scientific Research in Social Sciences and Management Studies",
+   "theme": "AI policy & governance",
+   "country": "Nigeria",
+   "authors": "Ogini Wilson, Warikiente Robert Ene",
+   "keywords": [
+    "role",
+    "artificial",
+    "intelligence",
+    "predicting"
+   ]
+  },
+  {
    "id": "29a2b0967cef",
    "title": "Influence of Digital Planning Tools on Monitoring & Evaluation Frameworks at CHANCEN International, Rwanda",
    "desc": "Abstract: The adoption of digital technologies has transformed project management and Monitoring and Evaluation (M&E) practices by improving accountability, transparency, data quality, reporting efficiency, and evidence-based decision-making. This study examined the influence of digital planning too",
@@ -1009,6 +1063,24 @@
    ]
   },
   {
+   "id": "4fc6d49d8d4b",
+   "title": "AI governance in African higher education: Status, challenges, and a future-proof policy framework",
+   "desc": "As artificial intelligence (AI) reshapes global education systems, African higher education institutions (HEIs) face pressure to adopt and govern AI ethically and effectively. This study investigates five questions: (1) What is the status of AI governance in African HEIs? (2) How ready are instituti",
+   "url": "https://doi.org/10.62617/aie2054",
+   "date": "2026-09-30",
+   "type": "Academic paper",
+   "source": "OpenAlex",
+   "theme": "AI policy & governance",
+   "country": "Multiple countries",
+   "authors": "Sixbert Sangwa, Dennis NGOBI, Emmanuel Ekosse, Placide Mutabazi",
+   "keywords": [
+    "governance",
+    "higher",
+    "education",
+    "status"
+   ]
+  },
+  {
    "id": "34d48feb2579",
    "title": "EVALUATING THE ROLES OF DIGITAL INFRASTRUCTURE, DATA-DRIVEN PLANNING AND E-GOVERNANCE ON DIGITAL TRANSFORMATION AND SMART URBAN DEVELOPMENT IN NIGERIA",
    "desc": "Nigeria’s rapid urbanization and growing digital economy have facilitated investment in broadband, geographic information systems, electronic land records, permits and online payments, and digital platforms for citizen services. However, technology implementation is sometimes seen as a sign of smart",
@@ -1042,6 +1114,24 @@
     "tvet",
     "teachers",
     "digital"
+   ]
+  },
+  {
+   "id": "2240ee3bc9d9",
+   "title": "URBAN FREIGHT TRANSPORT AND LAST-MILE LOGISTICS IN NIGERIA: INFRASTRUCTURE, DIGITALIZATION AND SUSTAINABILITY CHALLENGES",
+   "desc": "Urban freight transport and last-mile logistics are becoming increasingly important in Nigeria as e-commerce, urban growth and concentrated consumption generate more frequent and time-sensitive goods movements. This study reviews evidence on the infrastructure, digitalization, service-quality and su",
+   "url": "https://doi.org/10.68653/4gbmdz18",
+   "date": "2026-09-25",
+   "type": "Academic paper",
+   "source": "PLASU JOURNAL OF ENVIRONMENTAL SCIENCES",
+   "theme": "AI policy & governance",
+   "country": "Nigeria",
+   "authors": "Victor John Elegbede, Oladokun Christianah Oluwamayowa, Idowu Christopher Idowu",
+   "keywords": [
+    "urban",
+    "freight",
+    "transport",
+    "last"
    ]
   },
   {
@@ -3616,6 +3706,24 @@
    ]
   },
   {
+   "id": "83435ca3e425",
+   "title": "Artificial Intelligence for a climate Just and resilient Africa",
+   "desc": "Context and Background: In a time where global warming is making extreme weather events happen more often and with greater force, anthropic and natural risks have become a global menace risking the livelihoods of most vulnerable regions and communities. This challenge presents particularly a sever t",
+   "url": "https://doi.org/10.48346/imist.prsm/ajlp-gs.v9i3.64846",
+   "date": "2026-02-24",
+   "type": "Academic paper",
+   "source": "African Journal on Land Policy and Geospatial Sciences",
+   "theme": "Energy & compute",
+   "country": "Pan-African",
+   "authors": "Ayah Lyacoubi, Saloua Bensiali, Marcel Loyd MINKA, Innocent Antoine Houedji et al.",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "climate",
+    "just"
+   ]
+  },
+  {
    "id": "af6bb16b3794",
    "title": "Digital Transformation in Educational Assessment: Methodological Innovations and Enhanced Learning Outcomes in Ethiopian Higher Education Institutions",
    "desc": "Technology is offering innovative and powerful tools for educators and learners, Digital transformation in educational sector is revolutionizing the way of learning. Ethiopian higher education faces particular challenges in utilizing digital tools to improve assessment outcomes and challenges that i",
@@ -5187,6 +5295,24 @@
    ]
   },
   {
+   "id": "02f328555309",
+   "title": "Adopting artificial intelligence in Ethiopian higher education: the role of digital readiness, risk and trust",
+   "desc": "",
+   "url": "https://doi.org/10.1504/ijtel.2026.10077407",
+   "date": "2026-01-01",
+   "type": "Academic paper",
+   "source": "International Journal of Technology Enhanced Learning",
+   "theme": "Skills & research",
+   "country": "Ethiopia",
+   "authors": "Merih Welay Welesilassie, Berhane Gerenchael",
+   "keywords": [
+    "adopting",
+    "artificial",
+    "intelligence",
+    "ethiopian"
+   ]
+  },
+  {
    "id": "d4aa52919916",
    "title": "Artificial Intelligence and Peace Education in Africa: Potential and Challenges",
    "desc": "The study examines Artificial Intelligence and peace education in Africa: potential and challenges.The research utilized secondary sources of data. Transformative Learning Theory was used to guide the study. The empirical studies identify significant barriers to AI adoption in Africa, including low ",
@@ -5310,6 +5436,24 @@
     "between",
     "artificial",
     "intelligence"
+   ]
+  },
+  {
+   "id": "80784007db9a",
+   "title": "The Role of Emotional and Intercultural Competencies in the Digitalization of Moroccan Higher Education: Opportunities and Challenges",
+   "desc": "This article explores the role of emotional intelligence and intercultural competence in the digitalization of Moroccan higher education. As universities in Morocco increasingly adopt digital technologies, new opportunities and challenges are emerging in how students and teachers interact, learn, an",
+   "url": "https://doi.org/10.34874/prsm.mjcs-vol5iss9.7036",
+   "date": "2025-12-19",
+   "type": "Academic paper",
+   "source": "PRSM",
+   "theme": "AI policy & governance",
+   "country": "Morocco",
+   "authors": "Ouiam Bencherif",
+   "keywords": [
+    "role",
+    "emotional",
+    "intercultural",
+    "competencies"
    ]
   },
   {
@@ -6463,6 +6607,24 @@
    ]
   },
   {
+   "id": "cbba0a7b10f2",
+   "title": "ARTIFICIAL INTELLIGENCE AND THE FUTURE OF ADULT EDUCATION IN NIGERIA",
+   "desc": "The paper was on Artificial intelligence and the future of adult education in Nigeria. Historical developments of adult education in Nigeria were discussed. The paper highlighted the concepts of adult education and artificial intelligence and went further to discussed the relevance of artificial int",
+   "url": "https://kojep.org.ng/index.php/journal/article/view/40",
+   "date": "2025-07-26",
+   "type": "Academic paper",
+   "source": "KOGI JOURNAL OF EDUCATION AND PEDAGOGY",
+   "theme": "AI policy & governance",
+   "country": "Nigeria",
+   "authors": "Muhammad Shehu Hussain, Cynthia Micah Yaka",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "future",
+    "adult"
+   ]
+  },
+  {
    "id": "b9ea5f072d17",
    "title": "AI-Powered Innovations for Documenting and Revitalizing African Languages",
    "desc": "The documentation and revitalization of African languages are crucial for preserving the continent’s linguistic and cultural heritage amid increasing threats of language endangerment. This study presents a systematic review of existing literature on artificial intelligence (AI)-driven approaches to ",
@@ -6730,6 +6892,24 @@
     "living",
     "standards",
     "role"
+   ]
+  },
+  {
+   "id": "804a65775d3d",
+   "title": "Artificial Intelligence in Urban Planning and Management in Africa",
+   "desc": "The urban organism has become very complex as its planning and management have become a hydra-headed problem in Africa due to rapid population growth and inadequate technological expertise. Population in African cities is projected to increase significantly by 2050, requiring smart tools, namely art",
+   "url": "https://doi.org/10.4324/9781003480884-11",
+   "date": "2025-06-13",
+   "type": "Academic paper",
+   "source": "Routledge eBooks",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Raymond Aabeyir, Franklin X. Dono, Robert A. Akum",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "urban",
+    "planning"
    ]
   },
   {
@@ -7341,6 +7521,24 @@
     "intelligence",
     "financial",
     "technology"
+   ]
+  },
+  {
+   "id": "7c59a27f6b77",
+   "title": "Integrating Artificial Intelligence into High-School Computer Science Curriculum: A Perspective Study in Morocco",
+   "desc": "With the proliferation of artificial intelligence (AI) across various global industries, it has become necessary to introduce AI education in pre-tertiary curricula. This topic has started to gain serious attention in many countries, with numerous real-world initiatives emerging. However, in develop",
+   "url": "https://doi.org/10.46303/jcsr.2025.2",
+   "date": "2025-03-02",
+   "type": "Academic paper",
+   "source": "Journal of Curriculum Studies Research",
+   "theme": "Energy & compute",
+   "country": "Morocco",
+   "authors": "Mohsine El Khayati, Abdelaziz Courr, Ismail Kich, Fatima-Zohra Hibbi",
+   "keywords": [
+    "integrating",
+    "artificial",
+    "intelligence",
+    "high"
    ]
   },
   {
@@ -8077,6 +8275,24 @@
     "education",
     "during",
     "emergencies"
+   ]
+  },
+  {
+   "id": "30fbf05198d1",
+   "title": "Artificial Intelligence in Customs Risk Management: Opportunities and Readiness in the Tanzania Revenue Authority",
+   "desc": "The World Customs Organization encourages member states to adopt artificial intelligence (AI) for predictive risk scoring and anomaly detection. This study assesses the readiness of the Tanzania Revenue Authority (TRA) to integrate AI into its existing customs risk management framework. Drawing on i",
+   "url": "https://philarchive.org/rec/NGWAII",
+   "date": "2025-01-01",
+   "type": "Academic paper",
+   "source": "PhilPapers (PhilPapers Foundation)",
+   "theme": "AI policy & governance",
+   "country": "Tanzania",
+   "authors": "Ndahani Ng`wasa",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "customs",
+    "risk"
    ]
   },
   {
