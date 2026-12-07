@@ -8,7 +8,7 @@ from xml.etree import ElementTree as ET
 
 # ───────────────────────── CONFIG ─────────────────────────
 NOW = datetime.now(timezone.utc)
-NEWS_LOOKBACK_DAYS = 90        # wider discovery window; final retention is controlled below
+NEWS_START_DATE = datetime(2026, 1, 1, tzinfo=timezone.utc)
 PAPER_LOOKBACK_DAYS = 730
 KEEP_NEWS_DAYS = 548
 OUTPUT, MANUAL = "resources.json", "manual_resources.json"
@@ -80,9 +80,7 @@ RELEVANT_RE = re.compile(r"\bAI\b|artificial intelligence|AI governance|AI polic
     r"digital|technology cooperation|semiconductor|\bGPUs?\b|compute|fintech|mobile money|cyber|digital learning|digital skills|digital inclusion", re.I)
 
 # News must match a relevant topic and then either a policy/governance signal
-# or a concrete infrastructure-development signal. This preserves the topical
-# keyword requirement while admitting genuine projects and policy stories whose
-# headlines do not use the exact word "policy".
+# or a concrete infrastructure-development signal.
 NEWS_TOPIC_RE = re.compile(
     r"\bartificial intelligence\b|\bAI\b|\bmachine learning\b|\bgenerative AI\b|\bLLMs?\b|"
     r"\bdata cent(?:er|re)s?\b|\bcloud infrastructure\b|\bcloud computing\b|\bhyperscalers?\b|"
@@ -181,25 +179,27 @@ def rss_items(content):
                txt("pubDate") or txt("published") or txt("updated"), f.get("source"))
 
 def collect_news():
-    out, cutoff = [], NOW - timedelta(days=NEWS_LOOKBACK_DAYS)
+    out = []
+    start_date = NEWS_START_DATE.date()
+    google_date_filter = f"after:{(start_date - timedelta(days=1)).isoformat()}"
     for outlet, domain in OUTLETS.items():
         queries = [(q, None) for q in NEWS_QUERIES]
         queries.extend((f"{group} AND ({country})", country)
                        for country in COUNTRY_FOCUS for group in COUNTRY_NEWS_QUERY_GROUPS)
         for q, country in queries:
-            qs = urllib.parse.urlencode({"q": f"{q} site:{domain} when:{NEWS_LOOKBACK_DAYS}d", "hl": "en", "gl": "US", "ceid": "US:en"})
+            qs = urllib.parse.urlencode({"q": f"{q} {google_date_filter} site:{domain}", "hl": "en", "gl": "US", "ceid": "US:en"})
             data = get(f"https://news.google.com/rss/search?{qs}")
             for title, desc, link, pub, _ in rss_items(data or b""):
                 title = re.sub(r"\s+-\s+[^-]+$", "", title)  # drop outlet suffix
                 d = parse_date(pub)
                 geography_matches = (AFRICA_RE.search(title) if country is None
                                      else re.search(COUNTRIES[country], title, re.I))
-                if d and d >= cutoff and link and geography_matches and news_in_scope(f"{title} {desc}"):
+                if d and d >= NEWS_START_DATE and d <= NOW and link and geography_matches and news_in_scope(f"{title} {desc}"):
                     out.append(make(title, desc, link, d, "News", outlet))
     for name, url, rtype in DIRECT_FEEDS:
         for title, desc, link, pub, _ in rss_items(get(url) or b""):
             d, text = parse_date(pub), f"{title} {desc}"
-            if d and d >= NOW - timedelta(days=NEWS_LOOKBACK_DAYS) and link and AFRICA_RE.search(text) and news_in_scope(text):
+            if d and NEWS_START_DATE <= d <= NOW and link and AFRICA_RE.search(text) and news_in_scope(text):
                 out.append(make(title, desc, link, d, rtype, name))
     return out
 
@@ -248,10 +248,11 @@ def main():
         r.update({k: m[k] for k in ("theme", "country") if k in m})
         existing[r["id"]] = r  # manual entries always win
     added = len(existing) - n_before
-    cutoff = (NOW - timedelta(days=KEEP_NEWS_DAYS)).strftime("%Y-%m-%d")
-    # Remove retained news that fails the current rules and keep eligible news within retention window.
+    start_date = NEWS_START_DATE.strftime("%Y-%m-%d")
+    # Keep only qualifying news published from 2026-01-01 onward; this also
+    # removes pre-2026 news and old items that fail the current relevance rules.
     res = [r for r in existing.values()
-           if r["type"] != "News" or (r["date"] >= cutoff and news_in_scope(f"{r.get('title', '')} {r.get('desc', '')}"))]
+           if r["type"] != "News" or (r["date"] >= start_date and news_in_scope(f"{r.get('title', '')} {r.get('desc', '')}"))]
     res.sort(key=lambda r: r["date"], reverse=True)
     with open(OUTPUT, "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "count": len(res), "resources": res}, f, ensure_ascii=False, indent=1)
