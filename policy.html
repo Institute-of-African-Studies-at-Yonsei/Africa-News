@@ -122,12 +122,13 @@ const STATUS = {
   unclear:{ko:'불명확', color:'#b48ad0', rank:2},
   superseded:{ko:'이전 판', color:'#c9c6bc', rank:1},
 };
-const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침', data_protection_law:'개인정보보호법'};
+const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침', data_protection_law:'개인정보보호법', e_transactions_law:'전자거래·전자서명법', e_commerce_law:'전자상거래법'};
 // 문서 종류 묶음. head는 국가별 현황(표·지도·집계)에 쓰는 종류, all은 나라 상세 목록에 보여 줄 종류
 const GROUPS = {
   digital:{ko:'디지털 전략', head:['digital_strategy'], all:['digital_strategy']},
   ai:{ko:'AI 전략·정책', head:['ai_strategy','ai_policy_framework'], all:['ai_strategy','ai_policy_framework','ai_guidelines']},
   privacy:{ko:'개인정보보호법', head:['data_protection_law'], all:['data_protection_law'], st:{adopted:'제정', draft:'법안', in_development:'입법 준비'}},
+  etrans:{ko:'전자거래·전자상거래법', head:['e_transactions_law','e_commerce_law'], all:['e_transactions_law','e_commerce_law'], st:{adopted:'제정', draft:'법안', in_development:'입법 준비'}},
 };
 // 문서 종류에 따라 상태 이름을 바꿔 부른다 (법률은 '채택' 대신 '제정', '초안' 대신 '법안')
 const stKo = st => (GROUPS[S.group].st || {})[st] || STATUS[st].ko;
