@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 00:55 UTC",
- "count": 487,
+ "updated": "2026-12-08 00:59 UTC",
+ "count": 494,
  "resources": [
   {
    "id": "3fb91a51cfaf",
@@ -165,23 +165,6 @@
    ]
   },
   {
-   "id": "fc14702c10a6",
-   "title": "View / Cost is key in Africa’s AI rollout",
-   "desc": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHYyT1NlTmRxaDZ2NE9VeU5RZDBrcmRiRDJGYnByY25oWVB2YkktZWJQVGhqYnZIYURNbmJ6SnJHRGxCa0RiRVF5Y0dPVXJId0d6akczaEJuQ3MyajVXNHFGQld6RnlEVHVBQURvejlBWHlpLWVFbldMRHEwQWhhZnNB?oc=5",
-   "date": "2026-11-27",
-   "type": "News",
-   "source": "Semafor",
-   "theme": "AI applications",
-   "country": "Pan-African",
-   "authors": "",
-   "keywords": [
-    "view",
-    "cost",
-    "rollout"
-   ]
-  },
-  {
    "id": "54fed5ccef6a",
    "title": "PUBLIC SECTOR READINESS FOR PERMISSIONED BLOCKCHAIN FINANCIAL REPORTING IN GHANA: BUILDING STRONG INSTITUTIONS AND RESILIENT DIGITAL INFRASTRUCTURE",
    "desc": "Periodic, batch-based public financial reporting in developing countries weakens accountability, yet little is known about whether public institutions are ready to adopt permissioned blockchain for real-time reporting. This study examines how technological, human capital, regulatory and legal, organ",
@@ -233,6 +216,24 @@
     "telkom",
     "takeover",
     "comes"
+   ]
+  },
+  {
+   "id": "04faff4baea0",
+   "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
+   "desc": "With no local safeguards in place, addictive chatbots are testing communal values and hooking children on synthetic love.",
+   "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "date": "2026-11-25",
+   "type": "News",
+   "source": "Rest of World",
+   "theme": "AI applications",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "foreign",
+    "romance",
+    "apps",
+    "reshaping"
    ]
   },
   {
@@ -1081,6 +1082,24 @@
    ]
   },
   {
+   "id": "9e1cd1068108",
+   "title": "Africa’s data centers prompt water consumption fears",
+   "desc": "Africa’s data centers prompt water consumption fears Semafor",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONmlSZHUxV0JqUzBzdkdMREg2eTR5eU16czJHbzl4cVJCSEpLQnhka01sd2FFNE9TQmFnSlFvUExSSUpJZUtRakJ1bzA4V0luR0txWXJ6NmRCQXYzR21KTFp3anozMnM2RlNPcG1DLWNCNS1tYUhXcVp2VWhpRUZvUGhoNi1KVDA3TWlrWnBHclUzOVRlRjBaX0pB?oc=5",
+   "date": "2026-09-30",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "Data centres & cloud",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "data",
+    "centers",
+    "prompt",
+    "water"
+   ]
+  },
+  {
    "id": "34d48feb2579",
    "title": "EVALUATING THE ROLES OF DIGITAL INFRASTRUCTURE, DATA-DRIVEN PLANNING AND E-GOVERNANCE ON DIGITAL TRANSFORMATION AND SMART URBAN DEVELOPMENT IN NIGERIA",
    "desc": "Nigeria’s rapid urbanization and growing digital economy have facilitated investment in broadband, geographic information systems, electronic land records, permits and online payments, and digital platforms for citizen services. However, technology implementation is sometimes seen as a sign of smart",
@@ -1189,6 +1208,24 @@
    ]
   },
   {
+   "id": "51e194378d8b",
+   "title": "Nigeria set to complete $2B fiber optic rollout in 3 years",
+   "desc": "Nigeria set to complete $2B fiber optic rollout in 3 years Semafor",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVhRZVNjRnk4NTU0T3RnRkxfcWNndjVpTVJoQzlHc0pHcWZXTFBxR1Z3ZGNncVM4WUYxX3lOOE5hQU1UNjJNckstLTk4NFBLdTBJemhmRDlwclFRWnZHWWp5N253TEdvSHZFU3ZTRkhaVWxTZHJEUHl4SXhZYTlDZzgyeVBXenJrVVBTbUVIeU9oaUJYVGowMUpteDZ0RVNRSVE?oc=5",
+   "date": "2026-09-22",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "Connectivity & telecoms",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "nigeria",
+    "complete",
+    "fiber",
+    "optic"
+   ]
+  },
+  {
    "id": "053c2ae22f55",
    "title": "Leveraging a Locally Anchored Learning Health Care System Toward Equitable Telehealth: Assessing Broadband Access and Supporting Use of Federal Internet Subsidies in a Safety‐Net Setting",
    "desc": "Objective: Connectivity Program (ACP) in an urban, safety-net setting, using community-engaged iterative learning cycles to improve patient-centered care. Data Sources and Study Setting: Roots Community Health, a health center focused on uplifting those impacted by systemic inequities, functions as ",
@@ -1204,6 +1241,24 @@
     "locally",
     "anchored",
     "learning"
+   ]
+  },
+  {
+   "id": "6ff4ab8677c7",
+   "title": "Africa needs broadband, power expansion to bridge internet gap — report",
+   "desc": "Africa needs broadband, power expansion to bridge internet gap — report Semafor",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc3JzSXRTT0ppMkwzUEYyOHd3eEt5dGhmblBxNjJwamhsWUdTWTFXSEVBWUltc0M4NlZqOWdKTjlOZTA1NERoOWFfUlhoOFpjalRMNEZYaWt2cUxXY2tKaEpoalVYS2I5SjdPMDZNN1E0SndRb3o5ajJHNGRfY0VnUkxFbE5pNUNWVFBiZEZjQ1pBNXpqbVVwS1RIeG1TTi01QUM4MTZPU3dWcW5UckdyVHhzam00Ui1Ld0Zv?oc=5",
+   "date": "2026-09-21",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "Connectivity & telecoms",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "needs",
+    "broadband",
+    "power",
+    "expansion"
    ]
   },
   {
@@ -1977,6 +2032,24 @@
     "extraction",
     "architectural",
     "blueprint"
+   ]
+  },
+  {
+   "id": "31d5b28eb91d",
+   "title": "Africa’s data center growth needs power sector overhaul",
+   "desc": "Africa’s data center growth needs power sector overhaul Semafor",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVDdmemlPdktCM3ZXbDI2ZUZPdkZKOWV6cDZfM0VIMG5iWWpodS1jUXpDYnJWVVNaRGVyTjZNXzl4Znk5azNHRjR5NzdnaWNvQnJ6V2hqRXQ5RzlSZ2xQdDZrR19hd1g2aXJrMGxnTXJsN1FmeWpYRHVXWXB5QV91T2gtdHd4d29HNW9heVhJdEJFbTdoLUV6NGRWejNaYlhkUmc?oc=5",
+   "date": "2026-07-22",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "Data centres & cloud",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "data",
+    "center",
+    "growth",
+    "needs"
    ]
   },
   {
@@ -3060,6 +3133,24 @@
    ]
   },
   {
+   "id": "db181091016d",
+   "title": "UK firm aims to build 'data centre' using 50,000 lampposts in Nigeria",
+   "desc": "UK firm aims to build 'data centre' using 50,000 lampposts in Nigeria BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qWnlEVkJoQkpWZFdwWjJVdjdNMk1OY3ZkQndyOE9mUU1EamthOWJCX0ZHWjVwc0h3N2JNVlQtM1l0Y2FMRHU0bDk0TnEtMlhxWWVaQW9abktqZw?oc=5",
+   "date": "2026-05-01",
+   "type": "News",
+   "source": "BBC",
+   "theme": "Data centres & cloud",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "firm",
+    "aims",
+    "build",
+    "data"
+   ]
+  },
+  {
    "id": "78474f51650b",
    "title": "The Political Economy of Digital Inequality and Education; Rights in Kenya and Indonesia",
    "desc": "This study examines the impact of digital inequality on the right to higher education in Kenya and Indonesia through a comparative political economy perspective. Digital transformation has expanded opportunities for learning, but it has also exposed unequal access to technology, internet connectivit",
@@ -3093,6 +3184,24 @@
     "artificial",
     "intelligence",
     "frontier"
+   ]
+  },
+  {
+   "id": "466ab49497fc",
+   "title": "South Africa withdraws AI policy over AI-generated sources",
+   "desc": "South Africa withdraws AI policy over AI-generated sources Semafor",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOU1mc0lRNjI5d0dwV0dMUHRZaGxOeXNRbHl5Rkd4WDdPNG5BWGRCRkU0MVdUVmlJOHJoTDdWcEl0THh3T1RkbjNBeDJjSDJ4eUtrNkt5STFuYVBPbVh5OWgtazdJQ0hNMnZCbTVZV3AwbEFhcS1tTm1WQ0t3aUp2bHVnRnRBTl9oU2hwUEFuTTlmQnp2dmw2YVBQUUluSUI4bktZ?oc=5",
+   "date": "2026-04-29",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "AI policy & governance",
+   "country": "South Africa",
+   "authors": "",
+   "keywords": [
+    "south",
+    "withdraws",
+    "policy",
+    "generated"
    ]
   },
   {
@@ -6370,6 +6479,24 @@
     "governance",
     "artificial",
     "intelligence"
+   ]
+  },
+  {
+   "id": "c44b703b279e",
+   "title": "Artificial Intelligence In Education: Africa’s Prospects and Challenges",
+   "desc": "The application of AI (artificial intelligence) in education is not something new as it might appear to be because it has already been integrated in learning and education services for several decades. During COVID-19, Africa, like the rest of the world was faced with challenges associated with the ",
+   "url": "https://doi.org/10.64449/9780906785959-09",
+   "date": "2025-08-29",
+   "type": "Academic paper",
+   "source": "UJ Press eBooks",
+   "theme": "Energy & compute",
+   "country": "Pan-African",
+   "authors": "Joseph Evans Agolla, Phineas Sebopelo",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "education",
+    "prospects"
    ]
   },
   {
