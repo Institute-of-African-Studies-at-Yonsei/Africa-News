@@ -88,5 +88,15 @@
     "country": "Pan-African",
     "theme": "AI policy & governance",
     "desc": "Afrobarometer survey data and publications. Browse the site for country-level datasets, rounds, and publication dates. Coverage: Ongoing."
+  },
+  {
+    "title": "Global Digital Education Development Index (GDEI) 2026",
+    "url": "https://en.moe.gov.cn/features/2026WorldDigitalEducationConference/Achievements/202605/t20260516_1436742.html",
+    "type": "Report",
+    "source": "China National Academy of Educational Sciences (CNAES)",
+    "date": "2026-05-16",
+    "country": "Pan-African",
+    "theme": "Skills & research",
+    "desc": "Global index on digital education development, released at the 2026 World Digital Education Conference. Check the report methodology and country-level coverage before using it for Africa comparisons."
   }
 ]
