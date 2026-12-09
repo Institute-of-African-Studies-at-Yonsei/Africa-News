@@ -135,8 +135,15 @@ const stKo = st => (GROUPS[S.group].st || {})[st] || STATUS[st].ko;
 const S = {group:'digital', region:'All', country:null, filter:null};
 // 위쪽 숫자 카드를 누르면 그 상태의 나라만 표에 보여 준다 (다시 누르면 해제)
 const FILTERS = {adopted:['adopted'], progress:['draft','in_development'], unclear:['unclear'], none:[null]};
-// 아프리카연합(AU) 문서는 Country_ID 'AFR'로 넣고, 표에서 나라와 같은 한 줄로 보여 준다 (지도·집계에는 넣지 않음)
-const AU = {Country_ID:'AFR', Country_Name:'아프리카연합 (AU)', Country_Name_EN:'African Union', Region:null};
+// 아프리카연합(AU)과 지역기구 문서는 Country_ID를 기구 코드로 넣고, 표 맨 위에 나라와 같은 한 줄로 보여 준다 (지도·집계에는 넣지 않음)
+// ECOWAS: 말리·부르키나파소·니제르는 2025-01-29 탈퇴
+const ORGS = [
+  {Country_ID:'AFR', Country_Name:'아프리카연합 (AU)', Country_Name_EN:'African Union', Region:null, scope:'대륙'},
+  {Country_ID:'ECOWAS', Country_Name:'서아프리카경제공동체 (ECOWAS)', Country_Name_EN:'Economic Community of West African States', Region:null, scope:'지역기구'},
+  {Country_ID:'SADC', Country_Name:'남부아프리카개발공동체 (SADC)', Country_Name_EN:'Southern African Development Community', Region:null, scope:'지역기구'},
+  {Country_ID:'EAC', Country_Name:'동아프리카공동체 (EAC)', Country_Name_EN:'East African Community', Region:null, scope:'지역기구'},
+];
+const isOrg = c => !!c.scope;
 let D = {};
 // 원문 검수 상태: yes = 사람이 링크를 열어 확인, not_found = 찾아봤으나 원문을 찾지 못함, 그 외 = 아직 검수 전
 const VERIFY = {yes:{ko:'✔ 검수 완료', cls:' ok'}, not_found:{ko:'원문 찾지 못함', cls:' nf'}};
@@ -180,7 +187,7 @@ async function load(){
     D.docs = parseCSV(csv).filter(d => d.Doc_ID);
     D.countries = country.rows;
     D.cmap = Object.fromEntries(country.rows.map(c => [c.Country_ID, c]));
-    D.cmap.AFR = AU;
+    ORGS.forEach(o => D.cmap[o.Country_ID] = o);
     D.map = map;
     initControls(); render();
   }catch(e){
@@ -225,10 +232,10 @@ function render(){
   const none = list.filter(x => !x.h).length;
 
   const pass = x => !S.filter || FILTERS[S.filter].includes(x.h?.Status || null);
-  const shown = (S.region === 'All' ? [{c:AU, h:headDoc('AFR')}] : []).concat(list).filter(pass);
+  const shown = (S.region === 'All' ? ORGS.map(o => ({c:o, h:headDoc(o.Country_ID)})) : []).concat(list).filter(pass);
   const rows = shown.map(({c,h}) => `<tr class="row${S.country===c.Country_ID?' sel':''}" data-c="${c.Country_ID}">
       <td>${esc(c.Country_Name)}<div class="chk">${esc(c.Country_Name_EN)}</div></td>
-      <td style="white-space:nowrap">${c === AU ? '대륙' : esc(REGION_KO[c.Region]||'')}</td>
+      <td style="white-space:nowrap">${isOrg(c) ? c.scope : esc(REGION_KO[c.Region]||'')}</td>
       <td>${badge(h?.Status)}</td>
       <td>${h ? esc(h.Title) : ''}</td>
       <td>${h?.Year ? esc(h.Year) : ''}</td>
@@ -244,7 +251,7 @@ function render(){
     <div class="grid">
       <div class="card">
         <h2>국가별 현황 — ${G}</h2>
-        <div class="sub">나라를 누르면 오른쪽에 문서 목록이 나옵니다 (${S.region==='All'?'전체 ' + list.length + '개국과 아프리카연합':REGION_KO[S.region]+'아프리카 ' + list.length + '개국'}${S.filter ? ' 중 ' + shown.length + '곳 표시 · 위 카드를 다시 누르면 전체 표시' : ''})</div>
+        <div class="sub">나라를 누르면 오른쪽에 문서 목록이 나옵니다 (${S.region==='All'?'전체 ' + list.length + '개국과 아프리카연합·지역기구':REGION_KO[S.region]+'아프리카 ' + list.length + '개국'}${S.filter ? ' 중 ' + shown.length + '곳 표시 · 위 카드를 다시 누르면 전체 표시' : ''})</div>
         <table><thead><tr><th>국가</th><th>지역</th><th>상태</th><th>최신 문서</th><th>연도</th><th>원문 확인</th></tr></thead><tbody>${rows}</tbody></table>
       </div>
       <div>
@@ -301,7 +308,7 @@ function detail(){
   const c = D.cmap[S.country], g = GROUPS[S.group];
   const ds = docsOf(S.country).filter(d => g.all.includes(d.Doc_Type));
   return `<h2>${esc(c.Country_Name)} <span class="chk">${esc(c.Country_Name_EN)}</span></h2>
-    <div class="sub">${c === AU ? '대륙 차원' : esc(REGION_KO[c.Region]||'') + '아프리카'} · ${g.ko} 문서 ${ds.length}건</div>
+    <div class="sub">${isOrg(c) ? c.scope + ' 차원' : esc(REGION_KO[c.Region]||'') + '아프리카'} · ${g.ko} 문서 ${ds.length}건</div>
     ${ds.length ? `<div class="docs">${ds.map(docCard).join('')}</div>` : `<div class="sub">연구원 측에서 확인한 ${g.ko} 문서가 없습니다.</div>`}`;
 }
 
