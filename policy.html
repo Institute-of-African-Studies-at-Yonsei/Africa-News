@@ -29,6 +29,9 @@ header{background:var(--surface);border-bottom:1px solid var(--border);padding:0
 .pill{font:inherit;font-size:12px;font-weight:500;padding:3px 11px;border-radius:999px;border:1px solid var(--border-md);background:transparent;color:var(--t2);cursor:pointer}
 .pill.on{background:var(--text);color:#fff;border-color:var(--text)}
 .pill:disabled{opacity:.45;cursor:not-allowed}
+.pill.soon{border-style:dashed;color:var(--t3,#999)}
+.pill.soon.on{background:#8a8780;border-color:#8a8780;color:#fff;border-style:solid}
+.soonlbl{font-size:11px;color:var(--t3,#999);margin:0 4px 0 10px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
 .stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:10px 14px}
 .stat .n{font-family:'DM Serif Display',serif;font-size:26px;line-height:1.1}
@@ -122,14 +125,25 @@ const STATUS = {
   unclear:{ko:'불명확', color:'#b48ad0', rank:2},
   superseded:{ko:'이전 판', color:'#c9c6bc', rank:1},
 };
-const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침', data_protection_law:'개인정보보호법', e_transactions_law:'전자거래·전자서명법', e_commerce_law:'전자상거래법', e_commerce_strategy:'전자상거래 전략'};
+const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침', data_protection_law:'개인정보보호법', e_transactions_law:'전자거래·전자서명법', e_commerce_law:'전자상거래법', e_commerce_strategy:'전자상거래 전략', cybersecurity_strategy:'사이버보안 전략', cybersecurity_law:'사이버보안법', cybercrime_law:'사이버범죄법', digital_id_law:'디지털 신원법', digital_id_strategy:'디지털 신원 전략', broadband_plan:'광대역 계획', egov_strategy:'전자정부 전략', digital_health_strategy:'디지털 보건 전략', digital_agriculture_strategy:'디지털 농업 전략', digital_education_strategy:'디지털 교육 전략', fintech_strategy:'핀테크·디지털 금융 전략'};
 // 문서 종류 묶음. head는 국가별 현황(표·지도·집계)에 쓰는 종류, all은 나라 상세 목록에 보여 줄 종류
 const GROUPS = {
   digital:{ko:'디지털 전략', head:['digital_strategy'], all:['digital_strategy']},
   ai:{ko:'AI 전략·정책', head:['ai_strategy','ai_policy_framework'], all:['ai_strategy','ai_policy_framework','ai_guidelines']},
   privacy:{ko:'개인정보보호법', head:['data_protection_law'], all:['data_protection_law'], st:{adopted:'제정', draft:'법안', in_development:'입법 준비'}},
   etrans:{ko:'전자거래·전자상거래법', head:['e_transactions_law','e_commerce_law','e_commerce_strategy'], all:['e_transactions_law','e_commerce_law','e_commerce_strategy'], st:{adopted:'제정', draft:'법안', in_development:'입법 준비'}},
+  // 준비 중인 탭: soon:true. 해당 종류의 문서가 CSV에 하나라도 들어오면 자동으로 일반 탭처럼 표시된다
+  cyber:{ko:'사이버보안', soon:true, head:['cybersecurity_strategy','cybersecurity_law'], all:['cybersecurity_strategy','cybersecurity_law','cybercrime_law']},
+  digital_id:{ko:'디지털 신원', soon:true, head:['digital_id_law','digital_id_strategy'], all:['digital_id_law','digital_id_strategy']},
+  broadband:{ko:'광대역·연결성', soon:true, head:['broadband_plan'], all:['broadband_plan']},
+  egov:{ko:'전자정부', soon:true, head:['egov_strategy'], all:['egov_strategy']},
+  health:{ko:'디지털 보건', soon:true, head:['digital_health_strategy'], all:['digital_health_strategy']},
+  agri:{ko:'디지털 농업', soon:true, head:['digital_agriculture_strategy'], all:['digital_agriculture_strategy']},
+  edu:{ko:'디지털 교육', soon:true, head:['digital_education_strategy'], all:['digital_education_strategy']},
+  fintech:{ko:'핀테크·디지털 금융', soon:true, head:['fintech_strategy'], all:['fintech_strategy']},
 };
+// 아직 문서가 하나도 없는 준비 중 탭
+const isSoon = k => GROUPS[k].soon && !(D.docs || []).some(d => GROUPS[k].all.includes(d.Doc_Type));
 // 문서 종류에 따라 상태 이름을 바꿔 부른다 (법률은 '채택' 대신 '제정', '초안' 대신 '법안')
 // 법률 탭이라도 전략 문서(지역기구 전자상거래 전략 등)는 원래 이름('채택'·'초안')으로 부른다
 const stKo = (st, type) => (type && type.endsWith('_strategy') ? null : (GROUPS[S.group].st || {})[st]) || STATUS[st].ko;
@@ -198,8 +212,10 @@ async function load(){
 
 function initControls(){
   const tp = document.getElementById('typePills');
-  tp.innerHTML = Object.entries(GROUPS).map(([k,g]) =>
-    `<button class="pill${k===S.group?' on':''}" data-g="${k}">${g.ko}</button>`).join(' ');
+  const pill = ([k,g]) => `<button class="pill${isSoon(k)?' soon':''}${k===S.group?' on':''}" data-g="${k}">${g.ko}</button>`;
+  const ent = Object.entries(GROUPS), soon = ent.filter(([k]) => isSoon(k));
+  tp.innerHTML = ent.filter(([k]) => !isSoon(k)).map(pill).join(' ')
+    + (soon.length ? `<span class="soonlbl">준비 중</span>` + soon.map(pill).join(' ') : '');
   tp.querySelectorAll('button').forEach(b => b.onclick = () => {
     S.group = b.dataset.g; S.filter = null;
     tp.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
@@ -228,6 +244,11 @@ function headDoc(iso){
 function badge(st, type){ return st ? `<span class="badge b-${st}">${stKo(st, type)}</span>` : `<span class="badge b-none">확인된 문서 없음</span>`; }
 
 function render(){
+  if(isSoon(S.group)){
+    document.getElementById('app').className = '';
+    document.getElementById('app').innerHTML = `<div class="card" style="padding:28px;text-align:center"><h2>${GROUPS[S.group].ko}</h2><div class="sub">준비 중입니다. 국가별 ${GROUPS[S.group].ko} 문서를 수집·검수한 뒤 공개할 예정입니다.</div></div>`;
+    return;
+  }
   const list = D.countries.filter(c => S.region === 'All' || c.Region === S.region)
     .map(c => ({c, h: headDoc(c.Country_ID)}))
     .sort((a,b) => (STATUS[b.h?.Status]?.rank||0) - (STATUS[a.h?.Status]?.rank||0) || a.c.Country_Name.localeCompare(b.c.Country_Name,'ko'));
