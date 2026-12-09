@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-08 00:59 UTC",
- "count": 494,
+ "updated": "2026-12-09 01:07 UTC",
+ "count": 498,
  "resources": [
+  {
+   "id": "fe5e4029d3f4",
+   "title": "2026: The year Africa’s two telecoms giants went shopping",
+   "desc": "MTN and Vodacom logos. Source: MTN website and Vodacom/X. Graphics: Progress Godfrey/TechCabal For years, MTN and Vodacom competed for customers, network coverage and market share across Africa. In 2026, however, some of their biggest moves had little to do with winning another subscriber—they were ",
+   "url": "https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026/",
+   "date": "2026-12-08",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Connectivity & telecoms",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "year",
+    "telecoms",
+    "giants",
+    "went"
+   ]
+  },
+  {
+   "id": "389952f47d35",
+   "title": "👨🏿‍🚀TechCabal Daily – Builders, assemble!",
+   "desc": "In today's edition: TechCabal’s crypto ambitions || Kenyan banks race to raise capital || South Africa delays AI policy || Shekel Mobility secures $40 million",
+   "url": "https://techcabal.com/2026/12/08/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-builders-assemble/",
+   "date": "2026-12-08",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "AI policy & governance",
+   "country": "Multiple countries",
+   "authors": "",
+   "keywords": [
+    "techcabal",
+    "daily",
+    "builders",
+    "assemble"
+   ]
+  },
   {
    "id": "3fb91a51cfaf",
    "title": "Digital inclusion beyond infrastructure: language accessibility and equitable learning in South African higher education",
@@ -2950,6 +2986,24 @@
     "artificial",
     "intelligence",
     "adoption"
+   ]
+  },
+  {
+   "id": "b858c91cc9b3",
+   "title": "Global Digital Education Development Index (GDEI) 2026",
+   "desc": "Global index on digital education development, released at the 2026 World Digital Education Conference. Check the report methodology and country-level coverage before using it for Africa comparisons.",
+   "url": "https://en.moe.gov.cn/features/2026WorldDigitalEducationConference/Achievements/202605/t20260516_1436742.html",
+   "date": "2026-05-16",
+   "type": "Report",
+   "source": "China National Academy of Educational Sciences (CNAES)",
+   "theme": "Skills & research",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "global",
+    "digital",
+    "education",
+    "development"
    ]
   },
   {
@@ -6282,6 +6336,24 @@
     "impact",
     "generative",
     "artificial"
+   ]
+  },
+  {
+   "id": "5ae4b712c118",
+   "title": "Artificial Intelligence (AI) in Academic Libraries in Ghana: a Case Study of Three Academic Libraries",
+   "desc": "The study aimed to investigate the implementation of artificial intelligence (AI) initiatives in three academic libraries in the Kumasi Metropolis of Ghana. The objectives of the study were to identify specific AI initiatives in the selected academic libraries; analyze the impact of AI initiatives o",
+   "url": "https://doi.org/10.5865/ijkct.2025.15.3.037",
+   "date": "2025-09-29",
+   "type": "Academic paper",
+   "source": "INTERNATIONAL JOURNAL OF KNOWLEDGE CONTENT DEVELOPMENT & TECHNOLOGY",
+   "theme": "AI policy & governance",
+   "country": "Ghana",
+   "authors": "Christopher M. Owusu-Ansah, Patience Yeboah, Kwabena Amoako, Michael Sakyi Boateng et al.",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "academic",
+    "libraries"
    ]
   },
   {
