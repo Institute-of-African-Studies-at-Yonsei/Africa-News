@@ -134,7 +134,8 @@ const GROUPS = {
   ai:{ko:'AI 전략·정책', head:['ai_strategy','ai_policy_framework'], all:['ai_strategy','ai_policy_framework','ai_guidelines']},
   privacy:{ko:'개인정보보호법', head:['data_protection_law'], all:['data_protection_law'], st:{adopted:'제정', draft:'법안', in_development:'입법 준비'}},
   etrans:{ko:'전자거래·전자상거래법', head:['e_transactions_law','e_commerce_law','e_commerce_strategy'], all:['e_transactions_law','e_commerce_law','e_commerce_strategy'], st:{adopted:'제정', draft:'법안', in_development:'입법 준비'}},
-  // 준비 중인 탭: soon:true. 해당 종류의 문서가 CSV에 하나라도 들어오면 자동으로 일반 탭처럼 표시된다
+  // 준비 중인 탭: soon:true. 일부 나라만 조사된 상태로 공개되지 않도록, 54개국 조사가 끝나면 soon:true를 지워 탭을 연다
+  // (준비 중이어도 '전체' 탭에서 나라를 누르면 그 나라의 문서는 모두 보인다)
   cyber:{ko:'사이버보안', soon:true, head:['cybersecurity_strategy','cybersecurity_law'], all:['cybersecurity_strategy','cybersecurity_law','cybercrime_law']},
   digital_id:{ko:'디지털 신원', soon:true, head:['digital_id_law','digital_id_strategy'], all:['digital_id_law','digital_id_strategy']},
   broadband:{ko:'광대역·연결성', soon:true, head:['broadband_plan'], all:['broadband_plan']},
@@ -145,8 +146,8 @@ const GROUPS = {
   edu:{ko:'디지털 교육', soon:true, head:['digital_education_strategy'], all:['digital_education_strategy']},
   fintech:{ko:'핀테크·디지털 금융', soon:true, head:['fintech_strategy'], all:['fintech_strategy']},
 };
-// 아직 문서가 하나도 없는 준비 중 탭
-const isSoon = k => GROUPS[k].soon && !(D.docs || []).some(d => GROUPS[k].all.includes(d.Doc_Type));
+// 준비 중 탭
+const isSoon = k => !!GROUPS[k].soon;
 // 문서 종류에 따라 상태 이름을 바꿔 부른다 (법률은 '채택' 대신 '제정', '초안' 대신 '법안')
 // 법률 탭이라도 전략 문서(지역기구 전자상거래 전략 등)는 원래 이름('채택'·'초안')으로 부른다
 const stKo = (st, type, gk = S.group) => (type && type.endsWith('_strategy') ? null : (GROUPS[gk].st || {})[st]) || STATUS[st].ko;
