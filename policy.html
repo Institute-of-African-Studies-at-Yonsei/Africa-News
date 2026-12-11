@@ -128,6 +128,8 @@ const STATUS = {
 const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침', data_protection_law:'개인정보보호법', e_transactions_law:'전자거래·전자서명법', e_commerce_law:'전자상거래법', e_commerce_strategy:'전자상거래 전략', cybersecurity_strategy:'사이버보안 전략', cybersecurity_law:'사이버보안법', cybercrime_law:'사이버범죄법', digital_id_law:'디지털 신원법', digital_id_strategy:'디지털 신원 전략', broadband_plan:'광대역 계획', egov_strategy:'전자정부 전략', digital_health_strategy:'디지털 보건 전략', digital_agriculture_strategy:'디지털 농업 전략', digital_education_strategy:'디지털 교육 전략', fintech_strategy:'핀테크·디지털 금융 전략'};
 // 문서 종류 묶음. head는 국가별 현황(표·지도·집계)에 쓰는 종류, all은 나라 상세 목록에 보여 줄 종류
 const GROUPS = {
+  // 전체: 나라별로 모든 종류의 문서를 한 번에 본다 (표는 탭별 대표 상태를 나란히 표시)
+  all:{ko:'전체', overview:true, head:[], all:[]},
   digital:{ko:'디지털 전략', head:['digital_strategy'], all:['digital_strategy']},
   ai:{ko:'AI 전략·정책', head:['ai_strategy','ai_policy_framework'], all:['ai_strategy','ai_policy_framework','ai_guidelines']},
   privacy:{ko:'개인정보보호법', head:['data_protection_law'], all:['data_protection_law'], st:{adopted:'제정', draft:'법안', in_development:'입법 준비'}},
@@ -146,8 +148,10 @@ const GROUPS = {
 const isSoon = k => GROUPS[k].soon && !(D.docs || []).some(d => GROUPS[k].all.includes(d.Doc_Type));
 // 문서 종류에 따라 상태 이름을 바꿔 부른다 (법률은 '채택' 대신 '제정', '초안' 대신 '법안')
 // 법률 탭이라도 전략 문서(지역기구 전자상거래 전략 등)는 원래 이름('채택'·'초안')으로 부른다
-const stKo = (st, type) => (type && type.endsWith('_strategy') ? null : (GROUPS[S.group].st || {})[st]) || STATUS[st].ko;
-const S = {group:'digital', region:'All', country:null, filter:null};
+const stKo = (st, type, gk = S.group) => (type && type.endsWith('_strategy') ? null : (GROUPS[gk].st || {})[st]) || STATUS[st].ko;
+// 전체 보기에서 나란히 보여 줄 탭 (전체·준비 중 탭 제외)
+const liveGroups = () => Object.keys(GROUPS).filter(k => !GROUPS[k].overview && !isSoon(k));
+const S = {group:'all', region:'All', country:null, filter:null};
 // 위쪽 숫자 카드를 누르면 그 상태의 나라만 표에 보여 준다 (다시 누르면 해제)
 const FILTERS = {adopted:['adopted'], progress:['draft','in_development'], unclear:['unclear'], none:[null]};
 // 아프리카연합(AU)과 지역기구 문서는 Country_ID를 기구 코드로 넣고, 표 맨 위에 나라와 같은 한 줄로 보여 준다 (지도·집계에는 넣지 않음)
@@ -235,16 +239,17 @@ function initControls(){
 const docsOf = iso => D.docs.filter(d => d.Country_ID === iso)
   .sort((a,b) => (b.Year||0) - (a.Year||0) || STATUS[b.Status]?.rank - STATUS[a.Status]?.rank);
 // 국가별 대표 상태: 이전 판을 제외한 문서 중 가장 진전된 상태
-function headDoc(iso){
-  const ds = docsOf(iso).filter(d => d.Status !== 'superseded' && GROUPS[S.group].head.includes(d.Doc_Type));
+function headDoc(iso, gk = S.group){
+  const ds = docsOf(iso).filter(d => d.Status !== 'superseded' && GROUPS[gk].head.includes(d.Doc_Type));
   // 같은 상태면 전략보다 법령을 대표 문서로 보여 준다 (지역기구 전자거래 탭)
-  const isStr = d => d.Doc_Type.endsWith('_strategy') && S.group === 'etrans' ? 1 : 0;
+  const isStr = d => d.Doc_Type.endsWith('_strategy') && gk === 'etrans' ? 1 : 0;
   return ds.sort((a,b) => STATUS[b.Status].rank - STATUS[a.Status].rank || isStr(a) - isStr(b) || (b.Year||0) - (a.Year||0))[0] || null;
 }
 
-function badge(st, type){ return st ? `<span class="badge b-${st}">${stKo(st, type)}</span>` : `<span class="badge b-none">확인된 문서 없음</span>`; }
+function badge(st, type, gk){ return st ? `<span class="badge b-${st}">${stKo(st, type, gk)}</span>` : `<span class="badge b-none">확인된 문서 없음</span>`; }
 
 function render(){
+  if(GROUPS[S.group].overview) return renderAll();
   if(isSoon(S.group)){
     document.getElementById('app').className = '';
     document.getElementById('app').innerHTML = `<div class="card" style="padding:28px;text-align:center"><h2>${GROUPS[S.group].ko}</h2><div class="sub">준비 중입니다. 국가별 ${GROUPS[S.group].ko} 문서를 수집·검수한 뒤 공개할 예정입니다.</div></div>`;
@@ -290,6 +295,7 @@ function render(){
 
 function mapCard(){
   if(!D.map) return '';
+  if(GROUPS[S.group].overview) return mapAll();
   const shapes = [], dots = [];
   for(const [iso, g] of Object.entries(D.map.countries)){
     const h = headDoc(iso), c = D.cmap[iso];
@@ -315,10 +321,13 @@ function refLinks(v){
   }).join('');
 }
 
+// 문서 종류가 속한 탭 (상태 이름을 탭 기준으로 부르기 위해)
+const groupOf = t => Object.keys(GROUPS).find(k => !GROUPS[k].overview && GROUPS[k].all.includes(t)) || S.group;
+
 function docCard(d){
   return `<div class="doc">
     <div class="t">${esc(d.Title)}</div>
-    <div class="m">${badge(d.Status, d.Doc_Type)} ${esc(TYPE_KO[d.Doc_Type]||d.Doc_Type)} · ${esc(d.Date || d.Year || '연도 미상')}${d.Issuing_Body ? ' · ' + esc(d.Issuing_Body) : ''}</div>
+    <div class="m">${badge(d.Status, d.Doc_Type, groupOf(d.Doc_Type))} ${esc(TYPE_KO[d.Doc_Type]||d.Doc_Type)} · ${esc(d.Date || d.Year || '연도 미상')}${d.Issuing_Body ? ' · ' + esc(d.Issuing_Body) : ''}</div>
     ${d.Note_KO ? `<div class="n">${esc(d.Note_KO)}</div>` : ''}
     <div class="links">
       ${d.Official_URL ? `<a href="${esc(d.Official_URL)}" target="_blank" rel="noopener">공식 원문${/\.pdf(\?|$)|\/download\b/i.test(d.Official_URL) ? ' (PDF 다운로드)' : ''} ↗</a>` : mirrorOnly(d) ? '<span class="chk">정부 공식 원문 링크 없음 · 참고 출처의 원문 게시본으로 확인</span>' : (d.Verified==='not_found' || noOriginal(d) ? '' : '<span class="chk">공식 원문 링크 확인 중</span>')}
@@ -327,14 +336,86 @@ function docCard(d){
     </div></div>`;
 }
 
-// 나라 상세: 지금 고른 문서 종류만 보여 준다
+// 나라 상세: 지금 고른 문서 종류만 보여 준다 (전체 보기에서는 모든 문서를 종류별로 묶어 보여 준다)
 function detail(){
   if(!S.country) return `<h2>문서 목록</h2><div class="sub">왼쪽 표나 지도에서 나라를 고르세요.</div>`;
+  if(GROUPS[S.group].overview) return detailAll();
   const c = D.cmap[S.country], g = GROUPS[S.group];
   const ds = docsOf(S.country).filter(d => g.all.includes(d.Doc_Type));
   return `<h2>${esc(c.Country_Name)} <span class="chk">${esc(c.Country_Name_EN)}</span></h2>
     <div class="sub">${isOrg(c) ? c.scope + ' 차원' : esc(REGION_KO[c.Region]||'') + '아프리카'} · ${g.ko} 문서 ${ds.length}건</div>
     ${ds.length ? `<div class="docs">${ds.map(docCard).join('')}</div>` : `<div class="sub">연구원 측에서 확인한 ${g.ko} 문서가 없습니다.</div>`}`;
+}
+
+// ===== 전체 보기 =====
+// 탭마다 '채택·제정' 같은 진전된 문서가 있는지를 나라별로 세어 지도 색으로 쓴다
+const adoptedCount = iso => liveGroups().filter(k => headDoc(iso, k)?.Status === 'adopted').length;
+const docCount = iso => D.docs.filter(d => d.Country_ID === iso).length;
+const SHADE = ['#ebe9e3','#d9e4d6','#b5cdb0','#8db487','#5f965a','#3d7339'];
+
+function renderAll(){
+  const gks = liveGroups();
+  const list = D.countries.filter(c => S.region === 'All' || c.Region === S.region)
+    .sort((a,b) => docCount(b.Country_ID) - docCount(a.Country_ID) || a.Country_Name.localeCompare(b.Country_Name,'ko'));
+  const shown = (S.region === 'All' ? ORGS : []).concat(list);
+  const ids = new Set(shown.map(c => c.Country_ID));
+  const docs = D.docs.filter(d => ids.has(d.Country_ID));
+  const cell = (iso, k) => { const h = headDoc(iso, k); return h ? badge(h.Status, h.Doc_Type, k) : '<span class="chk">—</span>'; };
+  const rows = shown.map(c => `<tr class="row${S.country===c.Country_ID?' sel':''}" data-c="${c.Country_ID}">
+      <td>${esc(c.Country_Name)}<div class="chk">${esc(c.Country_Name_EN)}</div></td>
+      <td style="white-space:nowrap">${isOrg(c) ? c.scope : esc(REGION_KO[c.Region]||'')}</td>
+      ${gks.map(k => `<td>${cell(c.Country_ID, k)}</td>`).join('')}
+      <td style="text-align:right">${docCount(c.Country_ID) || ''}</td></tr>`).join('');
+  const stat = (n, l) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`;
+  document.getElementById('app').className = '';
+  document.getElementById('app').innerHTML = `
+    <div class="stats">
+      ${stat(docs.length, '문서 전체')}
+      ${stat(list.filter(c => docCount(c.Country_ID)).length + ' / ' + list.length, '문서가 있는 나라')}
+      ${stat(docs.filter(d => d.Verified === 'yes').length, '원문 검수 완료')}
+      ${stat(docs.filter(d => d.Verified !== 'yes' && d.Verified !== 'not_found' && !noOriginal(d)).length, '검수 전')}
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h2>국가별 현황 — 전체</h2>
+        <div class="sub">분야별 대표 문서의 상태를 나란히 보여 줍니다. 나라를 누르면 오른쪽에 그 나라의 모든 문서가 나옵니다 (${S.region==='All'?'전체 ' + list.length + '개국과 아프리카연합·지역기구':REGION_KO[S.region]+'아프리카 ' + list.length + '개국'})</div>
+        <table><thead><tr><th>국가</th><th>지역</th>${gks.map(k => `<th>${GROUPS[k].ko}</th>`).join('')}<th>문서 수</th></tr></thead><tbody>${rows}</tbody></table>
+      </div>
+      <div>
+        ${mapCard()}
+        <div class="card" style="margin-top:14px">${detail()}</div>
+      </div>
+    </div>`;
+  document.querySelectorAll('tr.row, .map .cty').forEach(el => el.onclick = () => { S.country = el.dataset.c; render(); });
+}
+
+function mapAll(){
+  const n = liveGroups().length, shapes = [], dots = [];
+  for(const [iso, g] of Object.entries(D.map.countries)){
+    const c = D.cmap[iso], k = adoptedCount(iso);
+    const fill = SHADE[Math.min(k, SHADE.length - 1)];
+    const dim = S.region !== 'All' && c?.Region !== S.region ? ' dim' : '';
+    const sel = S.country === iso ? ' sel' : '';
+    const tip = `${c?.Country_Name||iso}: ${n}개 분야 중 ${k}개 분야 채택·제정 (문서 ${docCount(iso)}건)`;
+    shapes.push(`<path class="cty${dim}${sel}" data-c="${iso}" d="${g.d}" fill="${fill}"><title>${esc(tip)}</title></path>`);
+    if(g.small) dots.push(`<circle class="cty${dim}${sel}" data-c="${iso}" cx="${g.cx}" cy="${g.cy}" r="5" fill="${fill}"><title>${esc(tip)}</title></circle>`);
+  }
+  const esh = D.map.extra?.ESH ? `<path d="${D.map.extra.ESH}" fill="#f2f1ec" stroke="#b9b6aa" stroke-width=".6" stroke-dasharray="2 1.5"><title>서사하라 (Western Sahara): 지위 미정 지역</title></path>` : '';
+  return `<div class="card"><h2>지도로 보기</h2><div class="sub">분야별 문서 중 채택·제정된 분야 수 (${n}개 분야 기준)</div>
+    <svg class="map" viewBox="${D.map.viewBox}" role="img" aria-label="국가별 채택·제정 분야 수 지도">${shapes.join('')}${esh}${dots.join('')}</svg>
+    <div class="legend">${Array.from({length: n + 1}, (_, i) => `<span><i style="background:${SHADE[Math.min(i, SHADE.length - 1)]}"></i>${i}개</span>`).join('')}</div></div>`;
+}
+
+function detailAll(){
+  const c = D.cmap[S.country], all = docsOf(S.country);
+  const known = new Set(Object.values(GROUPS).flatMap(g => g.all));
+  const sections = Object.entries(GROUPS).filter(([k,g]) => !g.overview)
+    .map(([k,g]) => [g.ko, all.filter(d => g.all.includes(d.Doc_Type))])
+    .concat([['기타', all.filter(d => !known.has(d.Doc_Type))]])
+    .filter(([,ds]) => ds.length);
+  return `<h2>${esc(c.Country_Name)} <span class="chk">${esc(c.Country_Name_EN)}</span></h2>
+    <div class="sub">${isOrg(c) ? c.scope + ' 차원' : esc(REGION_KO[c.Region]||'') + '아프리카'} · 전체 문서 ${all.length}건</div>
+    ${sections.length ? sections.map(([ko, ds]) => `<h3 style="font-size:14px;margin:16px 0 6px">${ko} <span class="chk">${ds.length}건</span></h3><div class="docs">${ds.map(d => docCard(d)).join('')}</div>`).join('') : '<div class="sub">연구원 측에서 확인한 문서가 없습니다.</div>'}`;
 }
 
 load();
