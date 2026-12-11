@@ -125,7 +125,7 @@ const STATUS = {
   unclear:{ko:'불명확', color:'#b48ad0', rank:2},
   superseded:{ko:'이전 판', color:'#c9c6bc', rank:1},
 };
-const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침', data_protection_law:'개인정보보호법', e_transactions_law:'전자거래·전자서명법', e_commerce_law:'전자상거래법', e_commerce_strategy:'전자상거래 전략', cybersecurity_strategy:'사이버보안 전략', cybersecurity_law:'사이버보안법', cybercrime_law:'사이버범죄법', digital_id_law:'디지털 신원법', digital_id_strategy:'디지털 신원 전략', broadband_plan:'광대역 계획', egov_strategy:'전자정부 전략', digital_health_strategy:'디지털 보건 전략', digital_agriculture_strategy:'디지털 농업 전략', digital_education_strategy:'디지털 교육 전략', fintech_strategy:'핀테크·디지털 금융 전략'};
+const TYPE_KO = {digital_strategy:'디지털 전략', ai_strategy:'AI 전략·정책', ai_policy_framework:'AI 정책 프레임워크', ai_guidelines:'AI 윤리·이용 지침', data_protection_law:'개인정보보호법', e_transactions_law:'전자거래·전자서명법', e_commerce_law:'전자상거래법', e_commerce_strategy:'전자상거래 전략', cybersecurity_strategy:'사이버보안 전략', cybersecurity_law:'사이버보안법', cybercrime_law:'사이버범죄법', digital_id_law:'디지털 신원법', digital_id_strategy:'디지털 신원 전략', broadband_plan:'광대역 계획', telecom_law:'통신법', egov_strategy:'전자정부 전략', digital_health_strategy:'디지털 보건 전략', digital_agriculture_strategy:'디지털 농업 전략', digital_education_strategy:'디지털 교육 전략', fintech_strategy:'핀테크·디지털 금융 전략'};
 // 문서 종류 묶음. head는 국가별 현황(표·지도·집계)에 쓰는 종류, all은 나라 상세 목록에 보여 줄 종류
 const GROUPS = {
   // 전체: 나라별로 모든 종류의 문서를 한 번에 본다 (표는 탭별 대표 상태를 나란히 표시)
@@ -138,6 +138,7 @@ const GROUPS = {
   cyber:{ko:'사이버보안', soon:true, head:['cybersecurity_strategy','cybersecurity_law'], all:['cybersecurity_strategy','cybersecurity_law','cybercrime_law']},
   digital_id:{ko:'디지털 신원', soon:true, head:['digital_id_law','digital_id_strategy'], all:['digital_id_law','digital_id_strategy']},
   broadband:{ko:'광대역·연결성', soon:true, head:['broadband_plan'], all:['broadband_plan']},
+  telecom:{ko:'통신법', soon:true, head:['telecom_law'], all:['telecom_law']},
   egov:{ko:'전자정부', soon:true, head:['egov_strategy'], all:['egov_strategy']},
   health:{ko:'디지털 보건', soon:true, head:['digital_health_strategy'], all:['digital_health_strategy']},
   agri:{ko:'디지털 농업', soon:true, head:['digital_agriculture_strategy'], all:['digital_agriculture_strategy']},
