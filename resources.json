@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 01:23 UTC",
- "count": 498,
+ "updated": "2026-12-11 01:18 UTC",
+ "count": 500,
  "resources": [
   {
    "id": "fe5e4029d3f4",
@@ -2701,6 +2701,24 @@
    ]
   },
   {
+   "id": "121a4600c287",
+   "title": "Fragmented Global AI Governance? Chinese AI Leadership Dreams and Africa's Quest for Digital Autonomy",
+   "desc": "Given rising concerns regarding the potential role of artificial intelligence (AI) in diffusing nondemocratic governance principles, the import of AI technologies by African states has intensified scrutiny of China's expanding influence in global AI governance. This article examines whether the Peop",
+   "url": "https://doi.org/10.1111/1758-5899.70199",
+   "date": "2026-06-17",
+   "type": "Academic paper",
+   "source": "Global Policy",
+   "theme": "AI policy & governance",
+   "country": "Ghana",
+   "authors": "Nele Noesselt",
+   "keywords": [
+    "fragmented",
+    "global",
+    "governance",
+    "chinese"
+   ]
+  },
+  {
    "id": "98d480380a64",
    "title": "UG AIMS: A Scalable AI Governance and Certification Framework for Africa",
    "desc": "Artificial intelligence (AI) adoption across Uganda and the wider African market is accelerating across healthcare, agriculture, financial services, public administration, and cross-border digital services. These use cases create significant opportunities for development and service delivery, but th",
@@ -3489,6 +3507,24 @@
     "risk",
     "intelligence",
     "supplier"
+   ]
+  },
+  {
+   "id": "2bb071ddcb17",
+   "title": "Artificial Intelligence and ICT in Moroccan Law: A Comparative Analysis of the EU and the US and Prospects for Reform",
+   "desc": "Artificial intelligence is now emerging as a major technological shift, profoundly affecting contemporary economic, social and legal balances. In Morocco, this development forms part of recent public policies on digital transformation, which position artificial intelligence as a key driver of admini",
+   "url": "https://doi.org/10.63883/ijsrisjournal.v5i2.626",
+   "date": "2026-04-02",
+   "type": "Academic paper",
+   "source": "International Journal of Scientific Research and Innovative Studies",
+   "theme": "AI policy & governance",
+   "country": "Morocco",
+   "authors": "Anass Fykri, Brahim Atrouch",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "moroccan",
+    "comparative"
    ]
   },
   {
