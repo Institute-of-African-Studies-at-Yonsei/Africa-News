@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-11 01:18 UTC",
- "count": 500,
+ "updated": "2026-12-12 01:17 UTC",
+ "count": 518,
  "resources": [
+  {
+   "id": "f779d0ae7a88",
+   "title": "Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework",
+   "desc": "The global artificial intelligence (AI) ecosystem is increasingly dependent on vast repositories of language data, yet the governance structures that oversee this data collection have remained persistently extractive, replicating long-standing patterns of colonial knowledge extraction to the detrime",
+   "url": "https://doi.org/10.48550/arxiv.2612.15297",
+   "date": "2026-12-09",
+   "type": "Academic paper",
+   "source": "arXiv",
+   "theme": "AI policy & governance",
+   "country": "Kenya",
+   "authors": "Melissa Omino, Leonida Mutuku, Loise Mboo, Lilian Wanzare et al.",
+   "keywords": [
+    "inclusive",
+    "governance",
+    "language",
+    "digital"
+   ]
+  },
   {
    "id": "fe5e4029d3f4",
    "title": "2026: The year Africa’s two telecoms giants went shopping",
@@ -738,6 +756,24 @@
     "digital",
     "sovereignty",
     "ethiopia"
+   ]
+  },
+  {
+   "id": "de68fa062e5b",
+   "title": "Decolonising Artificial Intelligence: A Theoretical Framework of Epistemic Representation, Data Sovereignty and African Knowledge Systems in Machine Learning",
+   "desc": "The artificial intelligence (AI) systems that increasingly mediate knowledge, language and decision-making across Africa are trained on data in which Africa is marginal, built largely by institutions outside the continent, and organised by categories that African knowledge systems did not produce. P",
+   "url": "https://doi.org/10.68854/6vb1aa60",
+   "date": "2026-10-27",
+   "type": "Academic paper",
+   "source": "IIAR Journal of Social Sciences and African Studies",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Emmanuel Usulor Nwogboji, Igwe Emmanuel Sunday, Ogah Sunday Ogbo, Umar Kawu Atolagbe et al.",
+   "keywords": [
+    "decolonising",
+    "artificial",
+    "intelligence",
+    "theoretical"
    ]
   },
   {
@@ -1568,6 +1604,24 @@
    ]
   },
   {
+   "id": "2db91e34e142",
+   "title": "Constitutional Governance and Digital Identity Transformation in Kenya",
+   "desc": "Kenya's transition from Huduma Namba to Maisha Namba marks a significant shift in the architecture of digital governance. While successive administrations have promoted digital identity platforms as instruments of efficiency, transparency, and inclusion, evidence points to the contrary. The very sys",
+   "url": "https://doi.org/10.52907/jipit.v6i1.606",
+   "date": "2026-08-29",
+   "type": "Academic paper",
+   "source": "Journal of intellectual property and information technology law",
+   "theme": "AI policy & governance",
+   "country": "Kenya",
+   "authors": "Stephen L. Juma",
+   "keywords": [
+    "constitutional",
+    "governance",
+    "digital",
+    "identity"
+   ]
+  },
+  {
    "id": "92a8bda79882",
    "title": "Exploring Lecturers' Experiences with Artificial Intelligence Integration in Lecturing: A Case Study of a Private Higher Education Institution in Rwanda",
    "desc": "This study explored how lecturers at a private higher education institution in Rwanda experience, interpret, and navigate the integration of artificial intelligence (AI) into their lecturing practices. While prior research within similar institutional settings has quantitatively examined AI’s effect",
@@ -1891,6 +1945,24 @@
    ]
   },
   {
+   "id": "9c318a07b3a7",
+   "title": "ANALYSIS OF CYBERSECURITY IN KENYAN GOVERNMENT AND EDUCATIONAL INFRASTRUCTURE",
+   "desc": "Kenya's rapid digitalization of government and educational services has increased their exposure to cyber-attacks. There has been an increase in phishing, ransomware, and Distributed Denial of Service (DDoS) at-tacks, which are now escalating toward potential impacts on essential digital infrastruct",
+   "url": "https://journals.chuka.ac.ke/index.php/jesar/article/view/225",
+   "date": "2026-08-01",
+   "type": "Academic paper",
+   "source": "Journal of Environmental Sustainability Advancement Research",
+   "theme": "Data centres & cloud",
+   "country": "Multiple countries",
+   "authors": "Charles G. Kinyua",
+   "keywords": [
+    "analysis",
+    "cybersecurity",
+    "kenyan",
+    "government"
+   ]
+  },
+  {
    "id": "5428c715d72d",
    "title": "VISUALIZATION OF THE CONCEPTUAL MAPPING OF RESEARCH ON THE APPLICATION OF ARTIFICIAL INTELLIGENCE IN THE MANAGEMENT OF KENYA'S RESOURCE POTENTIAL",
    "desc": "This study presents a bibliometric visualization of scientific research on the application of artificial intelligence (AI) in the management of Kenya's resource potential. Using metadata from 70,406 publications indexed in the Web of Science database (2020–2025), the research employs VOSviewer to co",
@@ -2104,6 +2176,24 @@
     "digital",
     "infrastructure",
     "academic"
+   ]
+  },
+  {
+   "id": "e92662a6296b",
+   "title": "Public Diplomacy and Governance Resilience in Africa: International Organisations' Influence in a Digital Era",
+   "desc": "This research investigated the role of public diplomacy by international organisations’ and its impact on governance resilience in Africa, particularly amid the rise of digitalisation and changing global communication dynamics. The context emphasised the growing use of strategic communication by ent",
+   "url": "https://doi.org/10.5281/zenodo.21458414",
+   "date": "2026-07-20",
+   "type": "Academic paper",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "theme": "AI policy & governance",
+   "country": "Multiple countries",
+   "authors": "Emmanuel Selome Fasinu",
+   "keywords": [
+    "public",
+    "diplomacy",
+    "governance",
+    "resilience"
    ]
   },
   {
@@ -2755,6 +2845,24 @@
    ]
   },
   {
+   "id": "1569ed1ed1db",
+   "title": "School Infrastructure Management Practices and Academic Outcomes in Public Secondary Schools in Rutsiro District, Rwanda",
+   "desc": "This study assessed the influence of school infrastructure management practices on academic outcomes in public secondary schools in Rutsiro District, Rwanda. Guided by four specific objectives, the study examined the influence of: (i) planning for school infrastructure development, (ii) digital lear",
+   "url": "https://doi.org/10.53983/ijmds.v15n06.003",
+   "date": "2026-06-15",
+   "type": "Academic paper",
+   "source": "International Journal of Management and Development Studies",
+   "theme": "AI policy & governance",
+   "country": "Rwanda",
+   "authors": "Nibyisi Jean Pierre Ndungutse Gatore, MUGIRANEZA Faustin",
+   "keywords": [
+    "school",
+    "infrastructure",
+    "management",
+    "practices"
+   ]
+  },
+  {
    "id": "995c0357db79",
    "title": "Digital Transformation Indicators of Quality Education in Higher Institutions in Tanzania",
    "desc": "Digital transformation in Tanzanian higher education holds significant potential for improving educational quality, yet its impact depends on holistic planning, sustained investment, and inclusive capacity-building. This study examined digital transformation indicators of quality education in higher",
@@ -2917,6 +3025,24 @@
    ]
   },
   {
+   "id": "80c380465e29",
+   "title": "Digitalization and Internationalization of Education in Kenya: Opportunities, Challenges and Impact",
+   "desc": "This study examined how digitalization is influencing the internationalization of education in Kenya by exploring its opportunities and challenges. It focused on how e-learning platforms, digital communication tools, and online collaborations are improving access to global education, learning flexib",
+   "url": "https://doi.org/10.47191/ijsshr/v9-i5-118",
+   "date": "2026-05-30",
+   "type": "Academic paper",
+   "source": "International Journal of Social Science and Human Research",
+   "theme": "AI policy & governance",
+   "country": "Kenya",
+   "authors": "Jepkemboi Ruth Choge, Rhoda Chumba (PhD), Richard Kimeli",
+   "keywords": [
+    "digitalization",
+    "internationalization",
+    "education",
+    "kenya"
+   ]
+  },
+  {
    "id": "0d0b37c2612d",
    "title": "Institutional Readiness for the Adoption of Artificial Intelligence in Cybersecurity: The Case Study of Ghana",
    "desc": "The rapid evolution of digital technologies has transformed the global cybersecurity landscape. Artificial intelligence (AI) has emerged as a critical tool for detecting cyber threats, predicting attacks, and automating defensive responses. For developing economies, AI integration presents both oppo",
@@ -2932,6 +3058,24 @@
     "readiness",
     "adoption",
     "artificial"
+   ]
+  },
+  {
+   "id": "9d645543c3b2",
+   "title": "An advanced NLP and machine learning-based chatbot system for effective Igbo language communication",
+   "desc": "The rapid advancement of artificial intelligence (AI) and natural language processing (NLP) has transformed human–computer interaction globally, yet indigenous African languages such as Igbo remain underrepresented in conversational systems. This study addresses this gap by developing an advanced NL",
+   "url": "https://doi.org/10.1007/s44163-026-01442-6",
+   "date": "2026-05-24",
+   "type": "Academic paper",
+   "source": "Discover Artificial Intelligence",
+   "theme": "Energy & compute",
+   "country": "Pan-African",
+   "authors": "Akinbowale Nathaniel Babatunde, Bukola Fatimah Balogun, Sunday Adeola Ajagbe, Salman Olatunji Isiaka et al.",
+   "keywords": [
+    "advanced",
+    "machine",
+    "learning",
+    "based"
    ]
   },
   {
@@ -3762,6 +3906,24 @@
    ]
   },
   {
+   "id": "bffd7e6f1aaa",
+   "title": "PERSONALISED LEARNING WITH ARTIFICIAL INTELLIGENCE IN SOUTH AFRICA: A QUALITATIVE SYNTHESIS OF OPPORTUNITIES AND BARRIERS",
+   "desc": "In South Africa, a developing nation marked by deep inequalities, educational disparities remain one of the country’s most urgent challenges. Although digital access has expanded, with approximately 50.8 million internet users (79% penetration) recorded in early 2025, the rural–urban gap persists: o",
+   "url": "https://doi.org/10.5281/zenodo.19008426",
+   "date": "2026-03-13",
+   "type": "Academic paper",
+   "source": "Research",
+   "theme": "AI policy & governance",
+   "country": "South Africa",
+   "authors": "Tandiwe Mdlungu",
+   "keywords": [
+    "personalised",
+    "learning",
+    "artificial",
+    "intelligence"
+   ]
+  },
+  {
    "id": "12a1cb71320d",
    "title": "Artificial Intelligence in Kenyan Libraries",
    "desc": "Kenyan libraries are using AI technologies in core areas – search, digitization, chatbots, plagiarism detection and cataloguing – with most institutions still in the planning or pilot phase. Key challenges include a lack of institutional AI guidelines despite the 2019 Data Protection Act, concerns a",
@@ -3866,6 +4028,24 @@
     "intelligence",
     "based",
     "diagnosis"
+   ]
+  },
+  {
+   "id": "bacf83f18aff",
+   "title": "Contemporary Rwandan Radio and Theorizing Trauma",
+   "desc": "This chapter explores the role of media in shaping Rwanda’s post-genocide identity and political legitimacy, emphasizing how state messaging and infrastructural realities intersect with patterns of media consumption. It argues that trust in Rwandan media is often perceived less as a measure of factu",
+   "url": "https://doi.org/10.4324/9781003697688-4",
+   "date": "2026-02-25",
+   "type": "Academic paper",
+   "source": "Routledge eBooks",
+   "theme": "AI policy & governance",
+   "country": "Rwanda",
+   "authors": "Andrew Phillip Young",
+   "keywords": [
+    "contemporary",
+    "rwandan",
+    "radio",
+    "theorizing"
    ]
   },
   {
@@ -5638,6 +5818,24 @@
    ]
   },
   {
+   "id": "b21e7cc088ff",
+   "title": "Employability, Digital Skills, and Economic Growth in the Moroccan Context: A Qualitative Approach",
+   "desc": "This article examines the impact of integrating digital skills into the Moroccan education system on economic growth and graduate employability. Using a qualitative research design, data were collected through semi-structured interviews involving workers, government officials, students, teacher-rese",
+   "url": "https://doi.org/10.37812/josse.v4i2.2153",
+   "date": "2025-12-27",
+   "type": "Academic paper",
+   "source": "Journal of Social Science and Economics",
+   "theme": "AI policy & governance",
+   "country": "Morocco",
+   "authors": "Yahya Fikri, Mohamed Rhalma, Abdelhamid Nechad, Laila Ouassal et al.",
+   "keywords": [
+    "employability",
+    "digital",
+    "skills",
+    "economic"
+   ]
+  },
+  {
    "id": "80784007db9a",
    "title": "The Role of Emotional and Intercultural Competencies in the Digitalization of Moroccan Higher Education: Opportunities and Challenges",
    "desc": "This article explores the role of emotional intelligence and intercultural competence in the digitalization of Moroccan higher education. As universities in Morocco increasingly adopt digital technologies, new opportunities and challenges are emerging in how students and teachers interact, learn, an",
@@ -5905,6 +6103,24 @@
     "intelligence",
     "civil",
     "liberties"
+   ]
+  },
+  {
+   "id": "8620e70fa5e1",
+   "title": "TriLex: A Framework for Multilingual Sentiment Analysis in Low-Resource South African Languages",
+   "desc": "Low-resource African languages remain underrepresented in sentiment analysis, limiting both lexical coverage and the performance of multilingual Natural Language Processing (NLP) systems. This study proposes TriLex, a three-stage retrieval augmented framework that unifies corpus-based extraction, cr",
+   "url": "https://doi.org/10.48550/arxiv.2512.02799",
+   "date": "2025-12-02",
+   "type": "Academic paper",
+   "source": "arXiv",
+   "theme": "AI policy & governance",
+   "country": "South Africa",
+   "authors": "Mike Nkongolo, Hilton Vorster, Josh Warren, Trevor Naick et al.",
+   "keywords": [
+    "trilex",
+    "framework",
+    "multilingual",
+    "sentiment"
    ]
   },
   {
@@ -6232,6 +6448,24 @@
    ]
   },
   {
+   "id": "cbf34461e631",
+   "title": "A comparative study for classical machine learning models for swahili social media sentiment analysis",
+   "desc": "Despite sentiment analysis being one of the most popular applications in Natural Language Processing (NLP), most studies are skewed towards languages with a rich corpus (language database). Less emphasis has been placed on low-resource languages like Swahili. Swahili is the official language of the ",
+   "url": "https://doi.org/10.65085/2507-7961.1051",
+   "date": "2025-10-28",
+   "type": "Academic paper",
+   "source": "Tanzania Journal of Science",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Mahadia Tunga, Davis David",
+   "keywords": [
+    "comparative",
+    "study",
+    "classical",
+    "machine"
+   ]
+  },
+  {
    "id": "7bf328b931f1",
    "title": "In search of justifiable AI governance for Africa",
    "desc": "The Fourth Industrial Revolution (4IR), with its emphasis on the quest for more sophisticated technologies, not only hold beautiful promises for our world but also comes with some challenges. While some countries in the West are already committed to the domestication of artificial intelligence (AI),",
@@ -6443,6 +6677,24 @@
     "artificial",
     "intelligence",
     "approaches"
+   ]
+  },
+  {
+   "id": "21a0ba7bcbfd",
+   "title": "KENYA'S FOREIGN POLICY AND DIPLOMACY IN DIGITAL SPACE",
+   "desc": "Digital diplomacy is an important dimension in the contemporary foreign policy despite of its reliance on other factors associated with technology and political context. This article examines determinants of digital diplomacy that shape Kenya’s foreign policy. It emphasizes on internet connectivity ",
+   "url": "https://doi.org/10.36713/epra24168",
+   "date": "2025-09-25",
+   "type": "Academic paper",
+   "source": "EPRA International Journal of Research & Development (IJRD)",
+   "theme": "AI policy & governance",
+   "country": "Kenya",
+   "authors": "Ian Kibet Kiplagat, Bramwel N. Matui, Kurgat K. Paul",
+   "keywords": [
+    "kenya",
+    "foreign",
+    "policy",
+    "diplomacy"
    ]
   },
   {
@@ -6659,6 +6911,24 @@
     "cities",
     "regional",
     "development"
+   ]
+  },
+  {
+   "id": "65ca926fac68",
+   "title": "Blockchain-Based Voting System for Transparent and Tamper-Proof Elections in Rwanda",
+   "desc": "This paper presents a comprehensive framework for deploying a blockchain-based electronic voting system in Rwanda to address challenges of transparency, security, and public trust in electoral processes. Through detailed analysis of the current Rwandan electoral infrastructure and limitations, we pr",
+   "url": "https://doi.org/10.70619/vol5iss6pp70-89",
+   "date": "2025-08-20",
+   "type": "Academic paper",
+   "source": "Journal of Information and Technology",
+   "theme": "AI policy & governance",
+   "country": "Rwanda",
+   "authors": "Alice Niyonsaba, KN Jonathan, Djuma Sumbiri",
+   "keywords": [
+    "blockchain",
+    "based",
+    "voting",
+    "system"
    ]
   },
   {
@@ -7037,6 +7307,24 @@
     "artificial",
     "intelligence",
     "secondary"
+   ]
+  },
+  {
+   "id": "9f02619e75cb",
+   "title": "Digital transformation and AI in Moroccan cities: Pathways to smart urban governance",
+   "desc": "The pervasive influence of digital transformation and artificial intelligence (AI) is fundamentally reshaping urban management paradigms. These technologies offer novel approaches to improving public service efficiency, enhancing data accessibility, fostering citizen participation, and bolstering ur",
+   "url": "https://doi.org/10.55214/25768484.v9i6.8338",
+   "date": "2025-06-24",
+   "type": "Academic paper",
+   "source": "Edelweiss Applied Science and Technology",
+   "theme": "AI policy & governance",
+   "country": "Morocco",
+   "authors": "Najoua El Abbas El Ghaleb, Anass Cherti, Insaf Jouiet, Mohamed Kharbach et al.",
+   "keywords": [
+    "digital",
+    "transformation",
+    "moroccan",
+    "cities"
    ]
   },
   {
@@ -8528,6 +8816,42 @@
     "intelligence",
     "customs",
     "risk"
+   ]
+  },
+  {
+   "id": "5d36cac35991",
+   "title": "Development of Machine Learning Models for Kiswahili Text Classification",
+   "desc": "Text classification plays a critical role in numerous natural language processing applications, yet limited work has addressed the unique linguistic structure of African languages such as Kiswahili. Most existing models treat words as atomic units, relying on standard embedding techniques and overlo",
+   "url": "https://doi.org/10.4236/ojapps.2025.1511233",
+   "date": "2025-01-01",
+   "type": "Academic paper",
+   "source": "Open Journal of Applied Sciences",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Godfrey Wandwi, Peter C.K. Mtesigwa",
+   "keywords": [
+    "development",
+    "machine",
+    "learning",
+    "models"
+   ]
+  },
+  {
+   "id": "98fa0178a77c",
+   "title": "BlockMEDC: Blockchain Smart Contracts System for Securing Moroccan Higher Education Digital Certificates",
+   "desc": "Morocco’s Vision 2030, known as Maroc Digital 2030, aims to position the kingdom as a regional leader in digital technology by boosting digital infrastructure, fostering innovation, and advancing digital skills. Complementing this initiative, the Pacte ESRI 2030 strategy, launched in 2023, seeks to ",
+   "url": "https://doi.org/10.1109/access.2025.3546177",
+   "date": "2025-01-01",
+   "type": "Academic paper",
+   "source": "IEEE Access",
+   "theme": "AI policy & governance",
+   "country": "Morocco",
+   "authors": "Mohamed Fartitchou, Ismail Lamaakal, Khalid El Makkaoui, Zakaria El Allali et al.",
+   "keywords": [
+    "blockmedc",
+    "blockchain",
+    "smart",
+    "contracts"
    ]
   },
   {
