@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-12 01:17 UTC",
- "count": 518,
+ "updated": "2026-12-13 01:28 UTC",
+ "count": 520,
  "resources": [
+  {
+   "id": "44328194dc40",
+   "title": "Digital Leadership, Virtual Sustainability, and Cultural Sensitivity in Tanzanian Higher Education",
+   "desc": "Virtual learning environments are a constant challenge for HEIs, mainly because of the lack of digital infrastructure, unequal access, digital skills, and the lack of attention to cultural diversity. This chapter explores how digital leadership impacts the sustainability of virtual environment in HE",
+   "url": "https://doi.org/10.4018/979-8-2600-1041-9.ch013",
+   "date": "2026-12-11",
+   "type": "Academic paper",
+   "source": "IGI Global eBooks",
+   "theme": "AI policy & governance",
+   "country": "Tanzania",
+   "authors": "Thompson Xavier Ananth, Shashi Kant, Mohit Verma",
+   "keywords": [
+    "digital",
+    "leadership",
+    "virtual",
+    "sustainability"
+   ]
+  },
   {
    "id": "f779d0ae7a88",
    "title": "Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework",
@@ -180,6 +198,24 @@
     "developing",
     "sports",
     "tourism"
+   ]
+  },
+  {
+   "id": "f276f9221ab2",
+   "title": "A Governance aware Artificial Intelligence-Based Anomaly Detection Framework for Ghana's Financial Critical Infrastructure",
+   "desc": "",
+   "url": "https://doi.org/10.2139/ssrn.7774738",
+   "date": "2026-12-01",
+   "type": "Academic paper",
+   "source": "SSRN Electronic Journal",
+   "theme": "AI policy & governance",
+   "country": "Ghana",
+   "authors": "Cyril Nii Addy",
+   "keywords": [
+    "governance",
+    "aware",
+    "artificial",
+    "intelligence"
    ]
   },
   {
