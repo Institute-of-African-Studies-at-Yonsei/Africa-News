@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 01:20 UTC",
- "count": 520,
+ "updated": "2026-12-15 01:21 UTC",
+ "count": 525,
  "resources": [
   {
    "id": "44328194dc40",
@@ -2359,6 +2359,24 @@
    ]
   },
   {
+   "id": "64c7131a83c9",
+   "title": "Institutionalizing Digital Trade Governance in Africa: AfCFTA, PAPSS, and the Politics of Regional Infrastructure Gaps",
+   "desc": "This article analyzes how the African Continental Free Trade Area (AfCFTA) and the Pan-African Payment and Settlement System (PAPSS) institutionalize digital trade governance in Africa amid persistent infrastructure gaps, regulatory fragmentation, and asymmetric dependence on external payment and da",
+   "url": "https://doi.org/10.59110/aplikatif.969",
+   "date": "2026-07-13",
+   "type": "Academic paper",
+   "source": "APLIKATIF Journal of Research Trends in Social Sciences and Humanities",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Habib Budiman, Arya Luthfi Permadi, Wahyu Wulandari",
+   "keywords": [
+    "institutionalizing",
+    "digital",
+    "trade",
+    "governance"
+   ]
+  },
+  {
    "id": "622472f7d206",
    "title": "FROM AWARENESS TO PARTICIPATION: RETHINKING CLIMATE ACTION THROUGH DIGITAL PUBLIC INFRASTRUCTURE IN AFRICA",
    "desc": "",
@@ -3004,6 +3022,24 @@
     "digital",
     "physical",
     "factory"
+   ]
+  },
+  {
+   "id": "0cd36a33e1ff",
+   "title": "A Machine Learning-Based Model for Detection of Fake News in the Hausa Language",
+   "desc": "The unregulated proliferation of fabricated news on digital platforms presents a significant threat to societal cohesion, public welfare, and the integrity of democratic systems. This threat is particularly acute in regions with low-resource languages, where limited digital tools and datasets impede",
+   "url": "https://doi.org/10.31920/2978-3240/2026/v2n1a1",
+   "date": "2026-06-01",
+   "type": "Academic paper",
+   "source": "African Journal of Computing Data Science and Informatics",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Muhammad Ahmad, Adamu Muhammad Noma, Armand F. Donfack Kana",
+   "keywords": [
+    "machine",
+    "learning",
+    "based",
+    "model"
    ]
   },
   {
@@ -5998,6 +6034,24 @@
    ]
   },
   {
+   "id": "f06edc2ab22f",
+   "title": "REVIEW OF THE IMPACT OF ARTIFICIAL INTELLIGENCE ON PROJECT MANAGEMENT PRACTICES: INSIGHTS FROM INDUSTRY EXPERTS IN GHANA",
+   "desc": "Advancements in artificial intelligence (AI) are reshaping organizational operations and strategic decision-making, with significant implications for project management (PM). As a core organizational function, PM plays a pivotal role in achieving corporate objectives through the successful execution",
+   "url": "https://hdl.handle.net/10222/85596",
+   "date": "2025-12-11",
+   "type": "Academic paper",
+   "source": "DalSpace (Dalhousie University)",
+   "theme": "AI policy & governance",
+   "country": "Ghana",
+   "authors": "Daniel Otoo",
+   "keywords": [
+    "review",
+    "impact",
+    "artificial",
+    "intelligence"
+   ]
+  },
+  {
    "id": "76130653f2fa",
    "title": "Beyond the digital divide: rethinking science and technology engagement in South Africa",
    "desc": "Promoting engagement with science and technology (S&T) information through both traditional and digital media is essential for building a scientifically literate and engaged society. Drawing on findings from the 2022 South African Public Relationship with Science (SAPRS) Survey, this article examine",
@@ -7235,6 +7289,24 @@
     "digital",
     "transformation",
     "enhancing"
+   ]
+  },
+  {
+   "id": "f03f7cb74917",
+   "title": "The Perspective and Impact of Technology among Students and Teachers: An Insight into Artificial Intelligence in Africa and Tanzania",
+   "desc": "This study examines the perspectives and impacts of artificial intelligence (AI) integration among students and teachers within African educational institutions, using Tanzania as a representative case to explore broader regional dynamics. Through a comprehensive analysis of recent literature, polic",
+   "url": "https://doi.org/10.59765/jriie.9.3",
+   "date": "2025-07-12",
+   "type": "Academic paper",
+   "source": "Journal of Research Innovation and Implications in Education",
+   "theme": "AI policy & governance",
+   "country": "Tanzania",
+   "authors": "",
+   "keywords": [
+    "perspective",
+    "impact",
+    "technology",
+    "among"
    ]
   },
   {
@@ -9067,6 +9139,24 @@
     "emerging",
     "trends",
     "artificial"
+   ]
+  },
+  {
+   "id": "1191f10179e4",
+   "title": "New Frontiers in Conflict Prevention: Integrating Artificial Intelligence in Early Warning and Response Systems in Kenya",
+   "desc": "With the proliferation of intra-state conflicts in Kenya, traditional methods of detecting potential conflicts and recommending timely intervention measures have proved to be largely ineffective. This paper explores how integrating Artificial Intelligence (AI) in conflict early warning systems can e",
+   "url": "https://doi.org/10.47772/ijriss.2024.8110185",
+   "date": "2024-12-16",
+   "type": "Academic paper",
+   "source": "International Journal of Research and Innovation in Social Science",
+   "theme": "AI policy & governance",
+   "country": "Kenya",
+   "authors": "Solomon Kimaita, Eric J. Irungu",
+   "keywords": [
+    "frontiers",
+    "conflict",
+    "prevention",
+    "integrating"
    ]
   },
   {
