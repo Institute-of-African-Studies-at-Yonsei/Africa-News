@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-15 01:21 UTC",
- "count": 525,
+ "updated": "2026-12-16 00:59 UTC",
+ "count": 529,
  "resources": [
+  {
+   "id": "c16cfa708159",
+   "title": "South Africa’s AI policy ambitions face a funding question",
+   "desc": "South Africa’s revised National AI Policy is heading to Cabinet in March 2027, with funding, implementation costs and institutional responsibilities still to be spelled out. The government wants to back local AI startups and build the country’s AI capacity, but how much will it cost to turn that amb",
+   "url": "https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/",
+   "date": "2026-12-15",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "AI policy & governance",
+   "country": "South Africa",
+   "authors": "",
+   "keywords": [
+    "south",
+    "policy",
+    "ambitions",
+    "face"
+   ]
+  },
+  {
+   "id": "e2dde8405f1c",
+   "title": "Southern Africa’s digital expansion collides with high mobile data costs",
+   "desc": "Zimbabwe’s mobile data costs $5.10 per GB, compared with $0.99 in Africa’s 10 cheapest markets. As governments and telecoms operators pour money into network infrastructure, the region faces a bigger test: making internet access affordable for households and businesses.",
+   "url": "https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/",
+   "date": "2026-12-15",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Connectivity & telecoms",
+   "country": "Zimbabwe",
+   "authors": "",
+   "keywords": [
+    "southern",
+    "digital",
+    "expansion",
+    "collides"
+   ]
+  },
+  {
+   "id": "0a77aa5dc07f",
+   "title": "Africa is building data centres faster than it can staff them",
+   "desc": "Billions of dollars in AI and cloud data centre projects are sweeping across Nigeria, South Africa, Kenya, and Egypt—but building facilities is only half the battle. Industry leaders from Rack Centre, Africa Data Centres, and IBTC unpack the operational talent bottleneck threatening Africa’s infrast",
+   "url": "https://techcabal.com/2026/12/15/african-data-centres-talent-gap/",
+   "date": "2026-12-15",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Data centres & cloud",
+   "country": "Multiple countries",
+   "authors": "",
+   "keywords": [
+    "building",
+    "data",
+    "centres",
+    "faster"
+   ]
+  },
   {
    "id": "44328194dc40",
    "title": "Digital Leadership, Virtual Sustainability, and Cultural Sensitivity in Tanzanian Higher Education",
@@ -6211,6 +6265,24 @@
     "framework",
     "multilingual",
     "sentiment"
+   ]
+  },
+  {
+   "id": "0efb44b1433e",
+   "title": "THE USE OF ARTIFICIAL INTELLIGENCE (AI) IN THE MANAGEMENT OF UNIVERSITIES IN NIGERIA",
+   "desc": "University education remains a vital aspect of the educational sector. This level of education is designed to produce an individual who will be an expert in a chosen area of study, which will be a useful and acceptable instrument to the socio-economic development of any country in the world. To atta",
+   "url": "https://fjed.fuoye.edu.ng/index.php/public_html/article/view/139",
+   "date": "2025-12-02",
+   "type": "Academic paper",
+   "source": "FUOYE INTERNATIONAL JOURNAL OF EDUCATION",
+   "theme": "Skills & research",
+   "country": "Nigeria",
+   "authors": "Babatunde Nurudeen Balogun, Iyanuoluwa Samuel Adelakun, Ilesanmi Olusola Olajide, Idayat Olayinka Osundare",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "management",
+    "universities"
    ]
   },
   {
