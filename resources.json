@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-16 00:59 UTC",
- "count": 529,
+ "updated": "2026-12-17 00:45 UTC",
+ "count": 533,
  "resources": [
+  {
+   "id": "9aff7ee609f9",
+   "title": "Nigeria’s telco regulator to consider “cost-reflective tariffs” as economy stabilises",
+   "desc": "Nigeria’s telecom regulator plans to revisit cost-reflective tariffs to sustain investment and competition, but says any further hike must wait until the broader economy stabilises. NCC Executive Vice Chairman Aminu Maida also detailed how operators absorbed at least ₦20 billion monthly in extra die",
+   "url": "https://techcabal.com/2026/12/16/ncc-eyes-cost-reflective-tariffs/",
+   "date": "2026-12-16",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "AI policy & governance",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "nigeria",
+    "telco",
+    "regulator",
+    "consider"
+   ]
+  },
   {
    "id": "c16cfa708159",
    "title": "South Africa’s AI policy ambitions face a funding question",
@@ -54,6 +72,24 @@
     "data",
     "centres",
     "faster"
+   ]
+  },
+  {
+   "id": "e77de0f82fdd",
+   "title": "Artificial Intelligence Awareness and Adoption Readiness in Tanzanian Libraries: Influencing Factors Among Tanzania Library and Information Association Members",
+   "desc": "Tanzania’s national digital agenda, anchored in the 2023 National ICT Policy and the 2024–2034 Digital Economy Strategic Framework, designates artificial intelligence (AI) as a cornerstone technology for sector-wide transformation. Yet, the readiness of library professionals to operationalize this m",
+   "url": "https://doi.org/10.1080/10572317.2026.2737895",
+   "date": "2026-12-15",
+   "type": "Academic paper",
+   "source": "The International Information & Library Review",
+   "theme": "AI policy & governance",
+   "country": "Tanzania",
+   "authors": "Christian Mubofu, Vincent T. Msonge",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "awareness",
+    "adoption"
    ]
   },
   {
@@ -6466,6 +6502,24 @@
    ]
   },
   {
+   "id": "a68c14cd6ace",
+   "title": "Artificial Intelligence in the Wake of Competency-Based Curriculum in Kenya: A Conceptual Review",
+   "desc": "With the advent of Artificial Intelligence (AI), scholars in education believe that the roles of schools, teachers, and administrators will undergo significant changes. Major transformations can be anticipated in education systems and their processes, driven by the increased use of AI in education, ",
+   "url": "https://doi.org/10.24940/ijird/2025/v14/i8/aug25001",
+   "date": "2025-11-04",
+   "type": "Academic paper",
+   "source": "International Journal of Innovative Research and Development",
+   "theme": "AI policy & governance",
+   "country": "Kenya",
+   "authors": "Madeleine Sophie Barat Achieng",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "wake",
+    "competency"
+   ]
+  },
+  {
    "id": "17a764f10ed1",
    "title": "Cybersecurity Challenges and Policy Imperatives in Rwanda’s Digital Transformation Era",
    "desc": "Rwanda's digital transformation, powered by policies like the Smart Rwanda Master Plan and Vision 2050, has significantly improved service delivery and digital inclusion. However, this progress has introduced rising cybersecurity challenges, including data breaches, phishing, and digital misinformat",
@@ -7954,6 +8008,24 @@
     "digital",
     "divide",
     "agriculture"
+   ]
+  },
+  {
+   "id": "ae07ea200def",
+   "title": "BEHAVIORAL CYBERSECURITY AND ARTIFICIAL INTELLIGENCE RELATIONAL DYNAMICS IN AFRICAN CONTEXT",
+   "desc": "Digital technologies, social media platforms, mobile applications, artificial intelligence, and cyberspace issues are rapidly transforming daily life, government operations, and the future of Africa. Consequently, and as an emerging continent in a post-pandemic digital age, Africa’s socio-political ",
+   "url": "https://osf.io/w3xhr",
+   "date": "2025-04-24",
+   "type": "Academic paper",
+   "source": "OSF Preprints (OSF Preprints)",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Gbadebo Odularu",
+   "keywords": [
+    "behavioral",
+    "cybersecurity",
+    "artificial",
+    "intelligence"
    ]
   },
   {
