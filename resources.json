@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 00:45 UTC",
- "count": 533,
+ "updated": "2026-12-18 00:42 UTC",
+ "count": 534,
  "resources": [
   {
    "id": "9aff7ee609f9",
@@ -7469,6 +7469,24 @@
     "catalyst",
     "change",
     "tanzania"
+   ]
+  },
+  {
+   "id": "e656c51778e1",
+   "title": "Artificial intelligence in higher education South Africa: The role of ChatGPT in students' learning",
+   "desc": "We conducted this systematic review pertaining to the role of ChatGPT in higher education, with a particular focus on its impact in South African universities and on students' learning experiences. We reflect on students' use of ChatGPT's in their learning processes to provide accurate and helpful r",
+   "url": "https://doi.org/10.17159/2520-9868/i99a08",
+   "date": "2025-07-04",
+   "type": "Academic paper",
+   "source": "Journal of Education",
+   "theme": "AI policy & governance",
+   "country": "South Africa",
+   "authors": "Lerato Hlengiwe Sokhulu, Mzwandile Wiseman Zulu, Dailene Lott-Naidoo",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "higher",
+    "education"
    ]
   },
   {
