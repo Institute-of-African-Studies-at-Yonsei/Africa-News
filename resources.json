@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-18 00:42 UTC",
- "count": 534,
+ "updated": "2026-12-19 04:13 UTC",
+ "count": 535,
  "resources": [
+  {
+   "id": "df4dd8ccb63d",
+   "title": "Bridging the Digital Gender Divide in Girls’ Education in Uganda with a Contextualized Conceptual Framework for Girls’ Inclusive Digital Access",
+   "desc": "The gender digital divide (GDD) remains a significant concern for girls’ educational inclusion in Uganda. Beyond the availability of technological resources, girls’ digital participation is shaped by disparities in digital competencies, gendered social expectations, institutional practices, and broa",
+   "url": "https://doi.org/10.21203/rs.3.rs-11667484/v1",
+   "date": "2026-12-17",
+   "type": "Academic paper",
+   "source": "Research Square",
+   "theme": "AI policy & governance",
+   "country": "Uganda",
+   "authors": "Nicodemus Epaphras, Esther Samwel Kibga, Jane F. A. Rarieya, Constance Agasha",
+   "keywords": [
+    "bridging",
+    "digital",
+    "gender",
+    "divide"
+   ]
+  },
   {
    "id": "9aff7ee609f9",
    "title": "Nigeria’s telco regulator to consider “cost-reflective tariffs” as economy stabilises",
