@@ -5,9 +5,12 @@
     "type": "Report",
     "source": "World Bank",
     "date": "2026-01-01",
+    "publication_year": "Ongoing",
     "country": "Pan-African",
     "theme": "Digital public infrastructure",
-    "desc": "World Bank country-level development indicator database used in the indicator database. Coverage: Ongoing."
+    "desc": "World Development Indicators is the World Bank's cross-country database of economic, social, environmental, and development measures. It provides comparable annual series for countries and aggregates, including context for digital and AI indicators. The database is updated over time; consult each indicator's metadata for its definition, source, reference year, and country coverage.",
+    "citation": "World Bank. (n.d.). World Development Indicators [database].",
+    "keywords": ["World Bank", "development indicators", "country data", "economic indicators", "social indicators", "digital development"]
   },
   {
     "title": "ICT Development Index (IDI)",
@@ -15,9 +18,12 @@
     "type": "Report",
     "source": "International Telecommunication Union (ITU)",
     "date": "2026-01-01",
+    "publication_year": "Ongoing",
     "country": "Pan-African",
     "theme": "Connectivity & telecoms",
-    "desc": "ITU index and publications measuring universal and meaningful connectivity. Coverage: Ongoing."
+    "desc": "ITU's ICT Development Index (IDI) tracks countries' progress toward universal and meaningful connectivity. The source page links to edition materials, including the index framework, methodology, and country results. Compare results with the stated edition and read its technical notes, since the edition year and data-reference years may differ.",
+    "citation": "International Telecommunication Union. (n.d.). ICT Development Index [index and publications].",
+    "keywords": ["ITU", "ICT Development Index", "IDI", "connectivity", "internet access", "telecommunications"]
   },
   {
     "title": "ITU DataHub",
@@ -25,9 +31,12 @@
     "type": "Report",
     "source": "International Telecommunication Union (ITU)",
     "date": "2026-01-01",
+    "publication_year": "Ongoing",
     "country": "Pan-African",
     "theme": "Connectivity & telecoms",
-    "desc": "ITU ICT statistics and country data used for connectivity indicators. Coverage: Ongoing."
+    "desc": "ITU DataHub provides ICT statistics and country-level data published by the International Telecommunication Union. Users can explore and download series by indicator, country, and time period. Availability, reference years, and methodology vary by series, so check the accompanying metadata before comparing observations.",
+    "citation": "International Telecommunication Union. (n.d.). ITU DataHub [database].",
+    "keywords": ["ITU", "DataHub", "ICT statistics", "internet", "broadband", "mobile", "connectivity"]
   },
   {
     "title": "GSMA Mobile Connectivity Index",
@@ -35,9 +44,12 @@
     "type": "Report",
     "source": "GSMA",
     "date": "2026-01-01",
+    "publication_year": "Ongoing",
     "country": "Pan-African",
     "theme": "Connectivity & telecoms",
-    "desc": "Country-level mobile connectivity index and supporting data. Coverage: Ongoing."
+    "desc": "The GSMA Mobile Connectivity Index benchmarks the conditions that support mobile internet adoption and use. It combines measures covering infrastructure, affordability, consumer readiness, and content and services. Consult the current edition's methodology and country-coverage notes when interpreting scores or comparing years.",
+    "citation": "GSMA. (n.d.). GSMA Mobile Connectivity Index [index and data].",
+    "keywords": ["GSMA", "Mobile Connectivity Index", "mobile internet", "mobile broadband", "affordability", "digital access"]
   },
   {
     "title": "Digital Africa Index",
@@ -45,9 +57,12 @@
     "type": "Report",
     "source": "Digital Africa Index",
     "date": "2026-01-01",
+    "publication_year": "Ongoing",
     "country": "Pan-African",
     "theme": "Digital public infrastructure",
-    "desc": "Digital Africa Index source and country information. Coverage: Ongoing."
+    "desc": "The Digital Africa Index portal presents its index and country information for comparing digital development across African countries. The portal is the entry point for its published results and supporting materials. Check the linked documentation for the edition, indicators, methodology, and country coverage before comparing scores.",
+    "citation": "Digital Africa Index. (n.d.). Digital Africa Index [index portal].",
+    "keywords": ["Digital Africa Index", "digital development", "country comparison", "digital economy", "digital access"]
   },
   {
     "title": "United Nations E-Government Development Index (EGDI)",
@@ -55,9 +70,12 @@
     "type": "Report",
     "source": "United Nations",
     "date": "2024-01-01",
+    "publication_year": "2024",
     "country": "Pan-African",
     "theme": "AI policy & governance",
-    "desc": "UN index and publication resources assessing e-government development across countries."
+    "desc": "The UN E-Government Survey assesses national e-government development through the E-Government Development Index (EGDI), a composite measure of online services, telecommunications infrastructure, and human capital. The 2024 edition reports country results and analysis for UN Member States, including African countries. Consult the survey's technical notes and indicator tables when interpreting rankings; the index is not a direct measure of digital-service quality.",
+    "citation": "United Nations Department of Economic and Social Affairs. (2024). United Nations E-Government Survey 2024: Accelerating Digital Transformation for Sustainable Development.",
+    "keywords": ["United Nations", "EGDI", "e-government", "online services", "telecommunications infrastructure", "human capital", "UN E-Government Survey"]
   },
   {
     "title": "The Global Findex Database 2025",
@@ -65,9 +83,12 @@
     "type": "Report",
     "source": "World Bank",
     "date": "2025-01-01",
+    "publication_year": "2025",
     "country": "Pan-African",
     "theme": "Digital public infrastructure",
-    "desc": "World Bank Global Findex publication and database on financial inclusion and digital financial services."
+    "desc": "The Global Findex Database draws on nationally representative surveys of adults to track account ownership, payments, savings, borrowing, and financial resilience. The 2025 edition examines financial inclusion and connectivity in the digital economy and provides country-level data for comparison. Check the survey year, question wording, and country coverage in the source materials before comparing results across editions.",
+    "citation": "World Bank. (2025). The Global Findex Database 2025: Connectivity and Financial Inclusion in the Digital Economy.",
+    "keywords": ["World Bank", "Global Findex", "financial inclusion", "digital payments", "mobile money", "connectivity", "account ownership"]
   },
   {
     "title": "Government AI Readiness Index",
@@ -75,9 +96,12 @@
     "type": "Report",
     "source": "Oxford Insights",
     "date": "2025-01-01",
+    "publication_year": "2025",
     "country": "Pan-African",
     "theme": "AI policy & governance",
-    "desc": "Oxford Insights index assessing governments' readiness to implement AI in public services."
+    "desc": "The Oxford Insights Government AI Readiness Index evaluates governments' readiness to adopt and use artificial intelligence, with country scores and comparative results. Its report describes the assessment framework, indicators, and findings, including results for African countries. Interpret scores as an assessment of enabling conditions rather than observed outcomes, and consult the edition's methodology before comparing countries.",
+    "citation": "Oxford Insights. (2025). Government AI Readiness Index 2025.",
+    "keywords": ["Oxford Insights", "Government AI Readiness Index", "AI readiness", "artificial intelligence", "AI governance", "public services"]
   },
   {
     "title": "Afrobarometer Data and Publications",
@@ -85,9 +109,12 @@
     "type": "Report",
     "source": "Afrobarometer",
     "date": "2026-01-01",
+    "publication_year": "Ongoing",
     "country": "Pan-African",
     "theme": "AI policy & governance",
-    "desc": "Afrobarometer survey data and publications. Browse the site for country-level datasets, rounds, and publication dates. Coverage: Ongoing."
+    "desc": "Afrobarometer provides public-opinion survey data and publications from African countries. Its portal organizes material by survey round, country, and topic, with access to datasets and related publications. Questions and country coverage vary by round, so check the questionnaire and documentation before using results for comparisons.",
+    "citation": "Afrobarometer. (n.d.). Afrobarometer Data and Publications [data portal].",
+    "keywords": ["Afrobarometer", "public opinion", "survey data", "Africa", "country surveys", "digital access"]
   },
   {
     "title": "Global Digital Education Development Index (GDEI) 2026",
@@ -95,8 +122,11 @@
     "type": "Report",
     "source": "China National Academy of Educational Sciences (CNAES)",
     "date": "2026-05-16",
+    "publication_year": "2026",
     "country": "Pan-African",
     "theme": "Skills & research",
-    "desc": "Global index on digital education development, released at the 2026 World Digital Education Conference. Check the report methodology and country-level coverage before using it for Africa comparisons."
+    "desc": "The Global Digital Education Development Index (GDEI) 2026 presents a comparative assessment of digital education development. The cited source page is an official conference-related announcement from China's Ministry of Education and identifies the China National Academy of Educational Sciences (CNAES) with the index. Consult the linked source and any accompanying report for its methodology and country coverage before using it for comparisons involving Africa.",
+    "citation": "China National Academy of Educational Sciences. (2026). Global Digital Education Development Index (GDEI) 2026.",
+    "keywords": ["CNAES", "Global Digital Education Development Index", "GDEI", "digital education", "education technology", "digital learning"]
   }
 ]
