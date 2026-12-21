@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 03:56 UTC",
- "count": 535,
+ "updated": "2026-12-21 04:25 UTC",
+ "count": 536,
  "resources": [
   {
    "id": "df4dd8ccb63d",
@@ -7253,6 +7253,23 @@
     "recruitment",
     "platforms",
     "unemployment"
+   ]
+  },
+  {
+   "id": "9bd4deb519a7",
+   "title": "Toward an African Agenda for AI Safety",
+   "desc": "This paper maps Africa's distinctive AI risk profile, from deepfake fuelled electoral interference and data colonial dependency to compute scarcity, labour disruption and disproportionate exposure to climate driven environmental costs. While major benefits are promised to accrue, the availability, d",
+   "url": "https://doi.org/10.48550/arxiv.2508.13179",
+   "date": "2025-08-12",
+   "type": "Academic paper",
+   "source": "arXiv",
+   "theme": "AI policy & governance",
+   "country": "Pan-African",
+   "authors": "Samuel T. Segun, Rachel Adams, Ana Florido, Scott Timcke et al.",
+   "keywords": [
+    "toward",
+    "agenda",
+    "safety"
    ]
   },
   {
