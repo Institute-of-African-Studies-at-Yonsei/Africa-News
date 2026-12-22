@@ -22,6 +22,7 @@ jobs:
 
       - name: Collect news, papers and reports
         run: python fetch_resources.py
+      - run: python themes_config.py
 
       - name: Commit and push updated resources
         run: |
