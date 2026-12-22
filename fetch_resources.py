@@ -258,5 +258,6 @@ def main():
         json.dump({"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "count": len(res), "resources": res}, f, ensure_ascii=False, indent=1)
     print(f"Done: {added} new, {len(res)} total.")
 
+from themes_config import THEME_RULES, DEFAULT_THEME, theme_of, RELEVANT_RE, NEWS_QUERIES, PAPER_QUERIES
 if __name__ == "__main__":
     main()
