@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-21 04:25 UTC",
- "count": 536,
+ "updated": "2026-12-22 05:49 UTC",
+ "count": 537,
  "resources": [
+  {
+   "id": "241ba342d118",
+   "title": "Africa must build shared infrastructure to own its AI future",
+   "desc": "African nations can need to aggregate regional demand, overcome infrastructure deficits, and embed data sovereignty through cross-border AI investment.",
+   "url": "https://techcabal.com/2026/12/21/africa-needs-regional-corridors-scale-ai/",
+   "date": "2026-12-21",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Startups & investment",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "must",
+    "build",
+    "shared",
+    "infrastructure"
+   ]
+  },
   {
    "id": "df4dd8ccb63d",
    "title": "Bridging the Digital Gender Divide in Girls’ Education in Uganda with a Contextualized Conceptual Framework for Girls’ Inclusive Digital Access",
@@ -3333,7 +3351,7 @@
   {
    "id": "b858c91cc9b3",
    "title": "Global Digital Education Development Index (GDEI) 2026",
-   "desc": "Global index on digital education development, released at the 2026 World Digital Education Conference. Check the report methodology and country-level coverage before using it for Africa comparisons.",
+   "desc": "The Global Digital Education Development Index (GDEI) 2026 presents a comparative assessment of digital education development. The cited source page is an official conference-related announcement from China's Ministry of Education and identifies the China National Academy of Educational Sciences (CN",
    "url": "https://en.moe.gov.cn/features/2026WorldDigitalEducationConference/Achievements/202605/t20260516_1436742.html",
    "date": "2026-05-16",
    "type": "Report",
@@ -5739,7 +5757,7 @@
   {
    "id": "cefe8ed8d25a",
    "title": "World Development Indicators (WDI)",
-   "desc": "World Bank country-level development indicator database used in the indicator database. Coverage: Ongoing.",
+   "desc": "World Development Indicators is the World Bank's cross-country database of economic, social, environmental, and development measures. It provides comparable annual series for countries and aggregates, including context for digital and AI indicators. The database is updated over time; consult each in",
    "url": "https://databank.worldbank.org/source/world-development-indicators",
    "date": "2026-01-01",
    "type": "Report",
@@ -5756,7 +5774,7 @@
   {
    "id": "c46104de8313",
    "title": "ICT Development Index (IDI)",
-   "desc": "ITU index and publications measuring universal and meaningful connectivity. Coverage: Ongoing.",
+   "desc": "ITU's ICT Development Index (IDI) tracks countries' progress toward universal and meaningful connectivity. The source page links to edition materials, including the index framework, methodology, and country results. Compare results with the stated edition and read its technical notes, since the edit",
    "url": "https://www.itu.int/itu-d/reports/statistics/idi/",
    "date": "2026-01-01",
    "type": "Report",
@@ -5772,7 +5790,7 @@
   {
    "id": "e16f00c35d09",
    "title": "ITU DataHub",
-   "desc": "ITU ICT statistics and country data used for connectivity indicators. Coverage: Ongoing.",
+   "desc": "ITU DataHub provides ICT statistics and country-level data published by the International Telecommunication Union. Users can explore and download series by indicator, country, and time period. Availability, reference years, and methodology vary by series, so check the accompanying metadata before co",
    "url": "https://datahub.itu.int/",
    "date": "2026-01-01",
    "type": "Report",
@@ -5787,7 +5805,7 @@
   {
    "id": "2082d68eaaeb",
    "title": "GSMA Mobile Connectivity Index",
-   "desc": "Country-level mobile connectivity index and supporting data. Coverage: Ongoing.",
+   "desc": "The GSMA Mobile Connectivity Index benchmarks the conditions that support mobile internet adoption and use. It combines measures covering infrastructure, affordability, consumer readiness, and content and services. Consult the current edition's methodology and country-coverage notes when interpretin",
    "url": "https://www.mobileconnectivityindex.com/",
    "date": "2026-01-01",
    "type": "Report",
@@ -5805,7 +5823,7 @@
   {
    "id": "16843b37dae9",
    "title": "Digital Africa Index",
-   "desc": "Digital Africa Index source and country information. Coverage: Ongoing.",
+   "desc": "The Digital Africa Index portal presents its index and country information for comparing digital development across African countries. The portal is the entry point for its published results and supporting materials. Check the linked documentation for the edition, indicators, methodology, and countr",
    "url": "https://digital-africa-index.org/",
    "date": "2026-01-01",
    "type": "Report",
@@ -5821,7 +5839,7 @@
   {
    "id": "85822043333f",
    "title": "Afrobarometer Data and Publications",
-   "desc": "Afrobarometer survey data and publications. Browse the site for country-level datasets, rounds, and publication dates. Coverage: Ongoing.",
+   "desc": "Afrobarometer provides public-opinion survey data and publications from African countries. Its portal organizes material by survey round, country, and topic, with access to datasets and related publications. Questions and country coverage vary by round, so check the questionnaire and documentation b",
    "url": "https://www.afrobarometer.org/data/",
    "date": "2026-01-01",
    "type": "Report",
@@ -9038,7 +9056,7 @@
   {
    "id": "0e728704167b",
    "title": "The Global Findex Database 2025",
-   "desc": "World Bank Global Findex publication and database on financial inclusion and digital financial services.",
+   "desc": "The Global Findex Database draws on nationally representative surveys of adults to track account ownership, payments, savings, borrowing, and financial resilience. The 2025 edition examines financial inclusion and connectivity in the digital economy and provides country-level data for comparison. Ch",
    "url": "https://hdl.handle.net/10986/43438",
    "date": "2025-01-01",
    "type": "Report",
@@ -9055,7 +9073,7 @@
   {
    "id": "232d181b715c",
    "title": "Government AI Readiness Index",
-   "desc": "Oxford Insights index assessing governments' readiness to implement AI in public services.",
+   "desc": "The Oxford Insights Government AI Readiness Index evaluates governments' readiness to adopt and use artificial intelligence, with country scores and comparative results. Its report describes the assessment framework, indicators, and findings, including results for African countries. Interpret scores",
    "url": "https://oxfordinsights.com/ai-readiness/ai-readiness-index/",
    "date": "2025-01-01",
    "type": "Report",
@@ -9611,7 +9629,7 @@
   {
    "id": "d58ae36b77ff",
    "title": "United Nations E-Government Development Index (EGDI)",
-   "desc": "UN index and publication resources assessing e-government development across countries.",
+   "desc": "The UN E-Government Survey assesses national e-government development through the E-Government Development Index (EGDI), a composite measure of online services, telecommunications infrastructure, and human capital. The 2024 edition reports country results and analysis for UN Member States, including",
    "url": "https://publicadministration.un.org/egovkb/en-us/About/Overview/E-Government-Development-Index",
    "date": "2024-01-01",
    "type": "Report",
