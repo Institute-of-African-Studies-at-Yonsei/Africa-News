@@ -1,3 +1,4 @@
 Country_ID,Category,Title,Year,URL,Note_KO,Added
 GMB,data_policy,Government Open Data Strategy 2024-2027,2024,https://gmcsirt.gm/documents/Final-Government-Open-Data-Strategy-2024-2027.pdf,오픈데이터 전략. GM-CSIRT 게시본,2026-12-23
 GMB,data_policy,Data Protection and Privacy Policy and Strategy,2019,https://gmcsirt.gm/documents/Data-Protection-and-Privacy-Policy-and-Strategy-August-2019-Final.pdf,2019-08 최종본. 개인정보 탭은 법만 넣으므로 보류. GM-CSIRT 게시본,2026-12-23
+LBR,cybersecurity_regulation,LTA Cybersecurity Regulations (LTA-REG-0013-2026),2026,https://lta.gov.lr/wp-content/uploads/2026/02/Cybersecurity-Regulations.pdf,통신규제청(LTA)이 2007년 통신법에 따라 만든 통신사업자 대상 사이버보안 규정. 법률이 아닌 하위 규정이라 보류,2026-12-23
