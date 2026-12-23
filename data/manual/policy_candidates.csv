@@ -2,3 +2,5 @@ Country_ID,Category,Title,Year,URL,Note_KO,Added
 GMB,data_policy,Government Open Data Strategy 2024-2027,2024,https://gmcsirt.gm/documents/Final-Government-Open-Data-Strategy-2024-2027.pdf,오픈데이터 전략. GM-CSIRT 게시본,2026-12-23
 GMB,data_policy,Data Protection and Privacy Policy and Strategy,2019,https://gmcsirt.gm/documents/Data-Protection-and-Privacy-Policy-and-Strategy-August-2019-Final.pdf,2019-08 최종본. 개인정보 탭은 법만 넣으므로 보류. GM-CSIRT 게시본,2026-12-23
 LBR,cybersecurity_regulation,LTA Cybersecurity Regulations (LTA-REG-0013-2026),2026,https://lta.gov.lr/wp-content/uploads/2026/02/Cybersecurity-Regulations.pdf,통신규제청(LTA)이 2007년 통신법에 따라 만든 통신사업자 대상 사이버보안 규정. 법률이 아닌 하위 규정이라 보류,2026-12-23
+ECCAS,data_policy,Cadre régional de gouvernance des données (CEEAC),2026,https://fr.allafrica.com/stories/202610210141.html,2026-10 지역 데이터 거버넌스 공통 프레임워크 검증 회의(AllAfrica 보도),2026-12-23
+CEMAC,cybersecurity_law,Projets de Directives CEMAC sur la cybersécurité (HIPSSA),2013,https://www.itu.int:443/en/ITU-D/Projects/ITU-EC-ACP/HIPSSA/Documents/REGIONAL%20documents/projets_des_lois_types-directives_cybersecurite_CEEAC_CEMAC.pdf,ITU HIPSSA가 작성한 CEMAC 지침 초안(2013). 채택 여부 확인 못해 보류,2026-12-23
