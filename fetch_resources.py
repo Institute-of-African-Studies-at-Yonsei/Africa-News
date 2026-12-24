@@ -242,12 +242,17 @@ def main():
     n_before = len(existing)
     new = collect_news() + collect_papers()
     for r in new: existing.setdefault(r["id"], r)
-    for m in load(MANUAL, []):  # hand-picked resources: explicit tags override auto-tagging
+    manual = load(MANUAL, [])
+    hidden = {m["url"] for m in manual if m.get("hidden") and m.get("url")}
+    for m in manual:  # hand-picked resources: explicit tags override auto-tagging
+        if m.get("hidden") or not (m.get("title") and m.get("url")):
+            continue  # "hidden" stubs only exist to remove an entry; incomplete rows are skipped
         d = parse_date(m.get("date", "")) or NOW
         r = make(m["title"], m.get("desc", ""), m["url"], d, m.get("type", "Report"), m.get("source", ""), m.get("authors", ""))
         r.update({k: m[k] for k in ("theme", "country") if k in m})
         existing[r["id"]] = r  # manual entries always win
     added = len(existing) - n_before
+    existing = {k: v for k, v in existing.items() if v["url"] not in hidden}  # drop entries marked hidden
     start_date = NEWS_START_DATE.strftime("%Y-%m-%d")
     # Keep only qualifying news published from 2026-01-01 onward; this also
     # removes pre-2026 news and old items that fail the current relevance rules.
@@ -258,25 +263,27 @@ def main():
         json.dump({"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "count": len(res), "resources": res}, f, ensure_ascii=False, indent=1)
     print(f"Done: {added} new, {len(res)} total.")
 
+# ── Theme keywords, extra searches and sector-aware filters (see themes.json / themes_config.py) ──
 from themes_config import (THEME_RULES, DEFAULT_THEME, theme_of, RELEVANT_RE, EXCLUDE_RE, THEME_CORE_RE,
                            EXTRA_FIELDS, EXTRA_NEWS_QUERIES, EXTRA_PAPER_QUERIES)
-NEWS_QUERIES = NEWS_QUERIES + EXTRA_NEWS_QUERIES      # keeps your queries, adds the new ones
+NEWS_QUERIES = NEWS_QUERIES + EXTRA_NEWS_QUERIES      # keeps the queries above, adds the new ones
 PAPER_QUERIES = PAPER_QUERIES + EXTRA_PAPER_QUERIES
 
-# Keep your strict rules, but also admit items with a specific phrase from the new themes
+# Keep the strict news rule, but also admit items with a specific phrase from the new themes
 # (digital literacy, fintech, digital health, agritech, tech hubs...).
 _strict_news_in_scope = news_in_scope
 def news_in_scope(text):
     if EXCLUDE_RE.search(text): return False
     return bool(THEME_CORE_RE.search(text)) or _strict_news_in_scope(text)
 
-# Same idea for papers: Medicine, Agriculture, Environment, Energy, Engineering and Economics
-# papers are allowed only when they contain one of those specific phrases.
+# Same idea for papers: Medicine, Agriculture, Environment, Energy, Engineering and Economics papers
+# are admitted only when they contain one of those specific phrases.
 _strict_field_check = primary_topic_in_scope
 def primary_topic_in_scope(work):
     if _strict_field_check(work): return True
     field = ((work.get("primary_topic") or {}).get("field") or {}).get("display_name", "").strip().casefold()
     text = f'{clean(work.get("title"))} {clean(abstract_of(work.get("abstract_inverted_index")))}'
     return field in EXTRA_FIELDS and bool(THEME_CORE_RE.search(text))
+
 if __name__ == "__main__":
     main()
