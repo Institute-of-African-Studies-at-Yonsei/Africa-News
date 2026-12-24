@@ -46,7 +46,10 @@ NEWS_QUERIES = [
     'Africa "digital ID" OR "e-government" OR "digital government"',
     'Africa "mobile money" OR fintech OR "digital payments"',
     'Africa "data protection" OR cybersecurity OR "AI regulation" OR "AI policy"',
-    'Africa "digital health" OR agritech OR edtech OR "climate tech"',
+    'Africa "digital health" OR telemedicine OR "health AI"',
+    'Africa agritech OR "digital agriculture" OR "precision agriculture" OR AI farmers',
+    'Africa edtech OR "e-learning" OR "AI in education"',
+    'Africa "climate tech" OR "smart grid" OR "mini-grid" OR solar digital',
     'Africa "tech hub" OR "tech startup" OR "venture capital" AI OR digital',
     'Africa "African Development Bank" OR "World Bank" OR "digital ODA" digital OR AI',
 ]

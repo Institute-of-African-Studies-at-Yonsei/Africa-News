@@ -1,41 +1,619 @@
 [
- {"name":"Digital education & research","ko":"디지털 교육 및 연구",
-  "desc":"Digital literacy, vocational training, STEM and AI higher education, and local R&D partnerships.",
-  "keywords":["Digital literacy","Digital skills","TVET","STEM education","AI higher education","Local R&D collaboration","AI talent"],
-  "terms":["digital literacy","digital skill*","digital education","TVET","technical and vocational","vocational training","vocational education","STEM","higher education","universit*","curricul*","coding","upskill*","reskill*","AI talent","AI skills","AI education","AI literacy","computer science","R&D","research and development","research collaborat*","research partnership*","research cent*","research hub*","AI lab*","scholarship*"],
-  "core":["digital literacy","digital skill*","digital education","AI talent","AI skills","AI education","AI literacy","AI lab*"]},
- {"name":"Digital public infrastructure & governance","ko":"디지털 공공인프라 및 거버넌스",
-  "desc":"Digital ID, mobile payments, e-government, data protection, AI regulation and ethics, and cybersecurity.",
-  "keywords":["Digital ID","Mobile payments & fintech","E-government","Data protection","AI regulation & ethics","Cybersecurity"],
-  "terms":["digital ID","digital identity","national ID","biometric*","mobile money","mobile payment*","digital payment*","fintech","e-government","egovernment","e-governance","digital government","digital public infrastructure","DPI","interoperab*","data protection","data privacy","data sovereignty","data governance","privacy law*","AI regulation","AI governance","AI policy","AI strateg*","AI act","AI law*","AI ethics","responsible AI","algorithmic","cybersecurity","cyber security","cybercrime","cyber attack*","digital rights","Malabo Convention"],
-  "core":["digital ID","digital identity","mobile money","mobile payment*","digital payment*","fintech","e-government","egovernment","e-governance","digital government","digital public infrastructure","data protection","data privacy","data sovereignty","data governance","AI regulation","AI governance","AI policy","AI strateg*","AI ethics","responsible AI","cybersecurity","cyber security","cybercrime","digital rights","Malabo Convention"]},
- {"name":"Connectivity & telecoms","ko":"연결성 및 통신",
-  "desc":"Broadband, mobile networks, submarine cables, satellite internet, and the digital divide.",
-  "keywords":["Broadband","Fibre","Submarine cables","5G","Satellite internet","Spectrum","Digital divide"],
-  "terms":["broadband","fiber","fibre","submarine cable*","subsea cable*","undersea cable*","5G","4G","spectrum","telecom*","mobile network*","mobile operator*","mobile internet","satellite*","Starlink","internet access","internet penetration","connectivity","digital divide","usage gap","last mile","rural connectivity","internet exchange","IXP"],
-  "core":["broadband","fiber","fibre","submarine cable*","subsea cable*","undersea cable*","5G","4G","spectrum","telecom*","mobile internet","Starlink","connectivity","digital divide","usage gap","internet access"]},
- {"name":"Data centres, cloud & compute","ko":"데이터센터·클라우드·컴퓨팅",
-  "desc":"Data centres, cloud services, GPUs and computing capacity, and the chips behind them.",
-  "keywords":["Data centres","Cloud computing","Hyperscalers","Sovereign cloud","GPUs & compute","Edge computing","Semiconductors"],
-  "terms":["data centre*","data center*","datacenter*","datacentre*","cloud computing","cloud service*","cloud region*","cloud infrastructure","cloud provider*","hyperscal*","colocation","sovereign cloud","edge computing","supercomput*","high-performance computing","HPC","GPU","GPUs","compute capacity","computing capacity","AI compute","semiconductor*","AWS","Azure","Google Cloud","Equinix","Teraco","Raxio"],
-  "core":["data centre*","data center*","datacenter*","datacentre*","cloud computing","cloud service*","cloud infrastructure","hyperscal*","colocation","sovereign cloud","edge computing","supercomput*","GPU","GPUs","semiconductor*","AI compute"]},
- {"name":"Sectoral digital transformation","ko":"핵심 산업별 디지털 전환",
-  "desc":"Digital health, agritech, edtech, and climate and energy technology across key sectors.",
-  "keywords":["Digital health","Telemedicine","AgriTech","Precision agriculture","EdTech","Climate tech","Smart grids & solar"],
-  "terms":["digital health","e-health","ehealth","telemedicine","telehealth","mHealth","health tech","healthtech","AI diagnos*","electronic health record*","agritech","agri-tech","agtech","digital agriculture","precision agriculture","smart farming","e-agriculture","edtech","ed-tech","e-learning","online learning","educational technology","digital learning","climate tech","cleantech","clean tech","smart grid*","mini-grid*","pay-as-you-go solar","renewable energy","solar","climate adaptation","early warning"],
-  "core":["digital health","e-health","ehealth","telemedicine","telehealth","mHealth","healthtech","health tech","agritech","agri-tech","agtech","digital agriculture","precision agriculture","smart farming","edtech","ed-tech","e-learning","educational technology","digital learning","climate tech","cleantech","smart grid*","pay-as-you-go solar"]},
- {"name":"Innovation ecosystem & international cooperation","ko":"혁신 생태계 및 국제협력",
-  "desc":"Startups and tech hubs, investment trends, and development-bank and donor support for Africa's digital sector.",
-  "keywords":["Startups","Tech hubs","Venture capital","AfDB & World Bank","Digital ODA","Development finance","Korea–Africa cooperation"],
-  "terms":["startup*","start-up*","tech hub*","innovation hub*","incubator*","accelerator*","venture capital","VC funding","seed funding","Series A","funding round","unicorn*","investor*","investment","African Development Bank","AfDB","World Bank","IFC","IMF","multilateral development bank*","development bank*","development finance","development partner*","donor*","ODA","official development assistance","Team Europe","Global Gateway","USAID","JICA","KOICA","GIZ","FCDO","EU-Africa","China-Africa","Digital Silk Road","Smart Africa","Digital Economy for Africa","DE4A","Korea-Africa","Korea Africa"],
-  "core":["tech hub*","tech startup*","Digital Silk Road","Smart Africa","Digital Economy for Africa"]},
- {"name":"AI development & applications","ko":"AI 개발 및 활용",
-  "desc":"AI research and industry in Africa: labs, language technology, generative AI, and AI use cases.",
-  "keywords":["Generative AI","Large language models","African-language NLP","AI research labs","Machine learning","Computer vision","AI adoption"],
-  "terms":["generative AI","GenAI","large language model*","LLM","LLMs","foundation model*","chatbot*","ChatGPT","machine learning","deep learning","neural network*","natural language processing","NLP","African languages","low-resource language*","computer vision","AI model*","AI adoption","AI startup*","artificial intelligence","AI"],
-  "core":["generative AI","GenAI","large language model*","LLM","LLMs","foundation model*","machine learning","deep learning","natural language processing","computer vision","AI"]},
- {"name":"Data & indicators","ko":"데이터 및 지표",
-  "desc":"Cross-cutting datasets, indices and surveys used to benchmark digital and AI development.",
-  "keywords":["Country statistics","Composite indices","Surveys","Open data","Benchmarks"],
-  "auto":false}
+ {
+  "name": "Digital education & research",
+  "ko": "디지털 교육 및 연구",
+  "desc": "Digital literacy, vocational training, STEM and AI higher education, and local R&D partnerships.",
+  "keywords": [
+   "Digital literacy",
+   "Digital skills",
+   {
+    "l": "TVET",
+    "q": "tvet|vocational"
+   },
+   {
+    "l": "STEM education",
+    "q": "stem education|computer science|coding"
+   },
+   {
+    "l": "AI higher education",
+    "q": "higher education|universit"
+   },
+   {
+    "l": "Local R&D collaboration",
+    "q": "r&d|research collaboration|research partnership|research cent"
+   },
+   {
+    "l": "AI talent",
+    "q": "ai talent|ai skills|ai education|ai literacy"
+   }
+  ],
+  "terms": [
+   "digital literacy",
+   "digital skill*",
+   "digital education",
+   "TVET",
+   "technical and vocational",
+   "vocational training",
+   "vocational education",
+   "STEM",
+   "higher education",
+   "universit*",
+   "curricul*",
+   "coding",
+   "upskill*",
+   "reskill*",
+   "AI talent",
+   "AI skills",
+   "AI education",
+   "AI literacy",
+   "computer science",
+   "R&D",
+   "research and development",
+   "research collaborat*",
+   "research partnership*",
+   "research cent*",
+   "research hub*",
+   "AI lab*",
+   "scholarship*"
+  ],
+  "core": [
+   "digital literacy",
+   "digital skill*",
+   "digital education",
+   "AI talent",
+   "AI skills",
+   "AI education",
+   "AI literacy",
+   "AI lab*"
+  ]
+ },
+ {
+  "name": "Digital public infrastructure & governance",
+  "ko": "디지털 공공인프라 및 거버넌스",
+  "desc": "Digital ID, mobile payments, e-government, data protection, AI regulation and ethics, and cybersecurity.",
+  "keywords": [
+   {
+    "l": "Digital ID",
+    "q": "digital id|national id|biometric"
+   },
+   {
+    "l": "Mobile payments & fintech",
+    "q": "mobile money|mobile payment|digital payment|fintech"
+   },
+   {
+    "l": "E-government",
+    "q": "e-government|egovernment|digital government|e-governance"
+   },
+   {
+    "l": "Data protection",
+    "q": "data protection|data privacy|privacy"
+   },
+   {
+    "l": "AI regulation & ethics",
+    "q": "ai regulation|ai governance|ai policy|ai ethics|responsible ai|ai law|ai act"
+   },
+   {
+    "l": "Cybersecurity",
+    "q": "cyber"
+   }
+  ],
+  "terms": [
+   "digital ID",
+   "digital identity",
+   "national ID",
+   "biometric*",
+   "mobile money",
+   "mobile payment*",
+   "digital payment*",
+   "fintech",
+   "e-government",
+   "egovernment",
+   "e-governance",
+   "digital government",
+   "digital public infrastructure",
+   "DPI",
+   "interoperab*",
+   "data protection",
+   "data privacy",
+   "data sovereignty",
+   "data governance",
+   "privacy law*",
+   "AI regulation",
+   "AI governance",
+   "AI policy",
+   "AI strateg*",
+   "AI act",
+   "AI law*",
+   "AI ethics",
+   "responsible AI",
+   "algorithmic",
+   "cybersecurity",
+   "cyber security",
+   "cybercrime",
+   "cyber attack*",
+   "digital rights",
+   "Malabo Convention"
+  ],
+  "core": [
+   "digital ID",
+   "digital identity",
+   "mobile money",
+   "mobile payment*",
+   "digital payment*",
+   "fintech",
+   "e-government",
+   "egovernment",
+   "e-governance",
+   "digital government",
+   "digital public infrastructure",
+   "data protection",
+   "data privacy",
+   "data sovereignty",
+   "data governance",
+   "AI regulation",
+   "AI governance",
+   "AI policy",
+   "AI strateg*",
+   "AI ethics",
+   "responsible AI",
+   "cybersecurity",
+   "cyber security",
+   "cybercrime",
+   "digital rights",
+   "Malabo Convention"
+  ]
+ },
+ {
+  "name": "Connectivity & telecoms",
+  "ko": "연결성 및 통신",
+  "desc": "Broadband, mobile networks, submarine cables, satellite internet, and the digital divide.",
+  "keywords": [
+   "Broadband",
+   {
+    "l": "Fibre",
+    "q": "fibre|fiber"
+   },
+   {
+    "l": "Submarine cables",
+    "q": "submarine cable|subsea cable|undersea cable"
+   },
+   {
+    "l": "5G",
+    "q": "5g"
+   },
+   {
+    "l": "Satellite internet",
+    "q": "satellite|starlink"
+   },
+   "Spectrum",
+   {
+    "l": "Digital divide",
+    "q": "digital divide|usage gap|internet access"
+   }
+  ],
+  "terms": [
+   "broadband",
+   "fiber",
+   "fibre",
+   "submarine cable*",
+   "subsea cable*",
+   "undersea cable*",
+   "5G",
+   "4G",
+   "spectrum",
+   "telecom*",
+   "mobile network*",
+   "mobile operator*",
+   "mobile internet",
+   "satellite*",
+   "Starlink",
+   "internet access",
+   "internet penetration",
+   "connectivity",
+   "digital divide",
+   "usage gap",
+   "last mile",
+   "rural connectivity",
+   "internet exchange",
+   "IXP"
+  ],
+  "core": [
+   "broadband",
+   "fiber",
+   "fibre",
+   "submarine cable*",
+   "subsea cable*",
+   "undersea cable*",
+   "5G",
+   "4G",
+   "spectrum",
+   "telecom*",
+   "mobile internet",
+   "Starlink",
+   "connectivity",
+   "digital divide",
+   "usage gap",
+   "internet access"
+  ]
+ },
+ {
+  "name": "Data centres, cloud & compute",
+  "ko": "데이터센터·클라우드·컴퓨팅",
+  "desc": "Data centres, cloud services, GPUs and computing capacity, and the chips behind them.",
+  "keywords": [
+   {
+    "l": "Data centres",
+    "q": "data centre|data center|datacenter|datacentre"
+   },
+   {
+    "l": "Cloud computing",
+    "q": "cloud"
+   },
+   {
+    "l": "Hyperscalers",
+    "q": "hyperscal|amazon web|azure|google cloud|equinix|teraco"
+   },
+   {
+    "l": "Sovereign cloud",
+    "q": "sovereign cloud|data sovereignty|data locali"
+   },
+   {
+    "l": "GPUs & compute",
+    "q": "gpu|compute|computing|supercomput"
+   },
+   {
+    "l": "Edge computing",
+    "q": "edge computing"
+   },
+   {
+    "l": "Semiconductors",
+    "q": "semiconductor|chip"
+   }
+  ],
+  "terms": [
+   "data centre*",
+   "data center*",
+   "datacenter*",
+   "datacentre*",
+   "cloud computing",
+   "cloud service*",
+   "cloud region*",
+   "cloud infrastructure",
+   "cloud provider*",
+   "hyperscal*",
+   "colocation",
+   "sovereign cloud",
+   "edge computing",
+   "supercomput*",
+   "high-performance computing",
+   "HPC",
+   "GPU",
+   "GPUs",
+   "compute capacity",
+   "computing capacity",
+   "AI compute",
+   "semiconductor*",
+   "AWS",
+   "Azure",
+   "Google Cloud",
+   "Equinix",
+   "Teraco",
+   "Raxio"
+  ],
+  "core": [
+   "data centre*",
+   "data center*",
+   "datacenter*",
+   "datacentre*",
+   "cloud computing",
+   "cloud service*",
+   "cloud infrastructure",
+   "hyperscal*",
+   "colocation",
+   "sovereign cloud",
+   "edge computing",
+   "supercomput*",
+   "GPU",
+   "GPUs",
+   "semiconductor*",
+   "AI compute"
+  ]
+ },
+ {
+  "name": "Sectoral digital transformation",
+  "ko": "핵심 산업별 디지털 전환",
+  "desc": "Digital health, agritech, edtech, and climate and energy technology across key sectors.",
+  "keywords": [
+   {
+    "l": "Digital health",
+    "q": "health|medical|hospital|patient|clinic"
+   },
+   {
+    "l": "Telemedicine",
+    "q": "telemedicine|telehealth|mhealth"
+   },
+   {
+    "l": "AgriTech",
+    "q": "agri|farm|crop"
+   },
+   {
+    "l": "Food security",
+    "q": "food security|hunger|food system|food"
+   },
+   {
+    "l": "EdTech",
+    "q": "edtech|e-learning|online learning|school|classroom|learner"
+   },
+   {
+    "l": "Climate tech",
+    "q": "climate|carbon|emission"
+   },
+   {
+    "l": "Solar & smart grids",
+    "q": "solar|grid|renewable|electrification|energy access"
+   }
+  ],
+  "terms": [
+   "digital health",
+   "e-health",
+   "ehealth",
+   "telemedicine",
+   "telehealth",
+   "mHealth",
+   "health tech",
+   "healthtech",
+   "AI diagnos*",
+   "electronic health record*",
+   "agritech",
+   "agri-tech",
+   "agtech",
+   "digital agriculture",
+   "precision agriculture",
+   "smart farming",
+   "e-agriculture",
+   "edtech",
+   "ed-tech",
+   "e-learning",
+   "online learning",
+   "educational technology",
+   "digital learning",
+   "climate tech",
+   "cleantech",
+   "clean tech",
+   "smart grid*",
+   "mini-grid*",
+   "pay-as-you-go solar",
+   "renewable energy",
+   "solar",
+   "climate adaptation",
+   "early warning",
+   "health",
+   "healthcare",
+   "hospital*",
+   "clinic*",
+   "patient*",
+   "medical",
+   "agricultur*",
+   "farm*",
+   "crop*",
+   "irrigation",
+   "food security",
+   "smallholder*",
+   "school*",
+   "classroom*",
+   "learner*",
+   "climate",
+   "carbon",
+   "emission*",
+   "renewable*",
+   "electrification",
+   "energy access",
+   "clean energy",
+   "power grid",
+   "off-grid"
+  ],
+  "core": [
+   "digital health",
+   "e-health",
+   "ehealth",
+   "telemedicine",
+   "telehealth",
+   "mHealth",
+   "healthtech",
+   "health tech",
+   "agritech",
+   "agri-tech",
+   "agtech",
+   "digital agriculture",
+   "precision agriculture",
+   "smart farming",
+   "edtech",
+   "ed-tech",
+   "e-learning",
+   "educational technology",
+   "digital learning",
+   "climate tech",
+   "cleantech",
+   "smart grid*",
+   "pay-as-you-go solar"
+  ]
+ },
+ {
+  "name": "Innovation ecosystem & international cooperation",
+  "ko": "혁신 생태계 및 국제협력",
+  "desc": "Startups and tech hubs, investment trends, and development-bank and donor support for Africa's digital sector.",
+  "keywords": [
+   {
+    "l": "Startups",
+    "q": "startup|start-up"
+   },
+   {
+    "l": "Tech hubs",
+    "q": "tech hub|innovation hub|incubator|accelerator"
+   },
+   {
+    "l": "Venture capital",
+    "q": "venture capital|funding round|seed funding|series a"
+   },
+   {
+    "l": "AfDB & World Bank",
+    "q": "afdb|african development bank|world bank|ifc"
+   },
+   {
+    "l": "Digital ODA",
+    "q": "official development assistance|donor|development partner|usaid|jica|koica"
+   },
+   {
+    "l": "Development finance",
+    "q": "development finance|development bank|multilateral"
+   },
+   {
+    "l": "Korea–Africa cooperation",
+    "q": "korea|koica"
+   }
+  ],
+  "terms": [
+   "startup*",
+   "start-up*",
+   "tech hub*",
+   "innovation hub*",
+   "incubator*",
+   "accelerator*",
+   "venture capital",
+   "VC funding",
+   "seed funding",
+   "Series A",
+   "funding round",
+   "unicorn*",
+   "investor*",
+   "investment",
+   "African Development Bank",
+   "AfDB",
+   "World Bank",
+   "IFC",
+   "IMF",
+   "multilateral development bank*",
+   "development bank*",
+   "development finance",
+   "development partner*",
+   "donor*",
+   "ODA",
+   "official development assistance",
+   "Team Europe",
+   "Global Gateway",
+   "USAID",
+   "JICA",
+   "KOICA",
+   "GIZ",
+   "FCDO",
+   "EU-Africa",
+   "China-Africa",
+   "Digital Silk Road",
+   "Smart Africa",
+   "Digital Economy for Africa",
+   "DE4A",
+   "Korea-Africa",
+   "Korea Africa"
+  ],
+  "core": [
+   "tech hub*",
+   "tech startup*",
+   "Digital Silk Road",
+   "Smart Africa",
+   "Digital Economy for Africa"
+  ]
+ },
+ {
+  "name": "AI development & applications",
+  "ko": "AI 개발 및 활용",
+  "desc": "AI research and industry in Africa: labs, language technology, generative AI, and AI use cases.",
+  "keywords": [
+   {
+    "l": "Generative AI",
+    "q": "generative|genai|chatgpt"
+   },
+   {
+    "l": "Large language models",
+    "q": "large language model|llm"
+   },
+   {
+    "l": "African-language NLP",
+    "q": "african language|nlp|natural language|low-resource language|swahili|yoruba|hausa|amharic"
+   },
+   {
+    "l": "AI research labs",
+    "q": "ai lab|research lab|ai research"
+   },
+   "Machine learning",
+   "Computer vision",
+   {
+    "l": "AI adoption",
+    "q": "ai adoption|adoption of ai"
+   }
+  ],
+  "terms": [
+   "generative AI",
+   "GenAI",
+   "large language model*",
+   "LLM",
+   "LLMs",
+   "foundation model*",
+   "chatbot*",
+   "ChatGPT",
+   "machine learning",
+   "deep learning",
+   "neural network*",
+   "natural language processing",
+   "NLP",
+   "African languages",
+   "low-resource language*",
+   "computer vision",
+   "AI model*",
+   "AI adoption",
+   "AI startup*",
+   "artificial intelligence",
+   "AI"
+  ],
+  "core": [
+   "generative AI",
+   "GenAI",
+   "large language model*",
+   "LLM",
+   "LLMs",
+   "foundation model*",
+   "machine learning",
+   "deep learning",
+   "natural language processing",
+   "computer vision",
+   "AI"
+  ]
+ },
+ {
+  "name": "Data & indicators",
+  "ko": "데이터 및 지표",
+  "desc": "Cross-cutting datasets, indices and surveys used to benchmark digital and AI development.",
+  "keywords": [
+   {
+    "l": "Country statistics",
+    "q": "statistic|indicators"
+   },
+   {
+    "l": "Composite indices",
+    "q": "index|indices"
+   },
+   {
+    "l": "Surveys",
+    "q": "survey"
+   },
+   {
+    "l": "Open data",
+    "q": "open data|dataset|database"
+   },
+   {
+    "l": "Benchmarks",
+    "q": "benchmark"
+   }
+  ],
+  "auto": false
+ }
 ]
