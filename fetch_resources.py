@@ -259,5 +259,6 @@ def main():
     print(f"Done: {added} new, {len(res)} total.")
 
 from themes_config import THEME_RULES, DEFAULT_THEME, theme_of, RELEVANT_RE, NEWS_QUERIES, PAPER_QUERIES
+from themes_config import ...
 if __name__ == "__main__":
     main()
