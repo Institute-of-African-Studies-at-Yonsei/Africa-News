@@ -161,6 +161,7 @@ def keywords_of(title):
     return [x for x in w if len(x) > 3 and x not in STOP][:4]
 
 def make(title, desc, url, date, rtype, source, authors=""):
+    url = canonical_url(url)
     text = f"{title} {desc}"
     return {"id": hashlib.sha1(url.encode()).hexdigest()[:12], "title": title, "desc": desc[:300],
             "url": url, "date": date.strftime("%Y-%m-%d"), "type": rtype, "source": source,
@@ -229,8 +230,82 @@ def collect_papers():
                     and primary_topic_in_scope(w)): continue
             authors = ", ".join(a["author"]["display_name"] for a in w.get("authorships", [])[:4])
             if len(w.get("authorships", [])) > 4: authors += " et al."
-            out.append(make(title, abs_, url, d, "Academic paper", (loc.get("source") or {}).get("display_name") or "OpenAlex", authors))
+            rec = make(title, abs_, url, d, "Academic paper", (loc.get("source") or {}).get("display_name") or "OpenAlex", authors)
+            rec["citation_count"], rec["openalex_id"] = w.get("cited_by_count", 0), w.get("id", "")
+            out.append(rec)
     return out
+
+# ── Duplicates ──────────────────────────────────────────────────────────────
+def norm_title(t):
+    return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
+
+def canonical_url(u):
+    """One spelling per link: DOIs lower-cased, tracking parameters, fragments and trailing slashes removed."""
+    u = (u or "").strip()
+    m = re.match(r"https?://(?:dx\.)?doi\.org/(.+)", u, re.I)
+    if m: return "https://doi.org/" + m.group(1).lower()
+    try: p = urllib.parse.urlsplit(u)
+    except ValueError: return u
+    q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query)
+         if not (k.lower().startswith("utm_") or k.lower() in ("fbclid", "gclid", "ref", "ref_src"))]
+    return urllib.parse.urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip("/") or "/", urllib.parse.urlencode(q), ""))
+
+def _is_repository(source):
+    s = (source or "").lower()
+    return bool(re.match(r"hal\b", s)) or any(w in s for w in ("zenodo", "arxiv", "ssrn", "research square", "preprints",
+            "osf", "figshare", "techrxiv", "researchgate", "openalex", "repository", "semantic scholar"))
+
+def _score(r):
+    """Which copy to keep: hand-picked > has a DOI > more citations > journal rather than repository > longer summary."""
+    return (bool(r.get("manual")), r.get("url", "").startswith("https://doi.org/"), r.get("citation_count") or 0,
+            not _is_repository(r.get("source")), len(r.get("desc", "")))
+
+def _title_key(r):
+    if r.get("type") != "Academic paper": return None
+    t = norm_title(r.get("title"))
+    if not t: return None
+    if len(t) >= 30: return t
+    first = (r.get("authors") or "").split(",")[0].split()  # short titles also need the same year and first author
+    return f'{t}|{r.get("date", "")[:4]}|{first[-1].lower() if first else ""}'
+
+def _collapse(items, keyfn):
+    best, loose = {}, []
+    for r in items:
+        k = keyfn(r)
+        if k is None: loose.append(r)
+        elif k not in best or _score(r) > _score(best[k]): best[k] = r
+    return loose + list(best.values())
+
+def dedupe(resources):
+    """Remove duplicates (same link, or the same paper held in several repositories). Runs on every update."""
+    resources = _collapse(resources, lambda r: canonical_url(r["url"]) if r.get("url") else None)
+    return _collapse(resources, _title_key)
+
+# ── Citation counts (OpenAlex) ───────────────────────────────────────────────
+def refresh_citations(papers):
+    """Update citation counts for every paper identified by DOI or OpenAlex ID, 50 per request."""
+    groups = {"doi": {}, "openalex": {}}
+    for r in papers:
+        u = r.get("url", "")
+        if u.startswith("https://doi.org/"):
+            d = u[len("https://doi.org/"):].lower()
+            if "," not in d and "|" not in d: groups["doi"].setdefault(d, []).append(r)
+        elif r.get("openalex_id"):
+            groups["openalex"].setdefault(r["openalex_id"].rsplit("/", 1)[-1], []).append(r)
+    for kind, table in groups.items():
+        keys = list(table)
+        for i in range(0, len(keys), 50):
+            chunk = keys[i:i + 50]
+            vals = ["https://doi.org/" + k for k in chunk] if kind == "doi" else chunk
+            params = {"filter": f"{kind}:" + "|".join(vals), "select": "id,doi,cited_by_count", "per-page": 50}
+            if CONTACT_EMAIL: params["mailto"] = CONTACT_EMAIL
+            data = get("https://api.openalex.org/works?" + urllib.parse.urlencode(params))
+            try: results = json.loads(data).get("results", []) if data else []
+            except ValueError: results = []
+            for w in results:
+                key = ((w.get("doi") or "")[len("https://doi.org/"):].lower() if kind == "doi"
+                       else (w.get("id") or "").rsplit("/", 1)[-1])
+                for r in table.get(key, []): r["citation_count"] = w.get("cited_by_count", 0)
 
 def load(path, default):
     try:
@@ -241,7 +316,10 @@ def main():
     existing = {r["id"]: r for r in load(OUTPUT, {}).get("resources", [])}
     n_before = len(existing)
     new = collect_news() + collect_papers()
-    for r in new: existing.setdefault(r["id"], r)
+    for r in new:
+        old = existing.setdefault(r["id"], r)
+        if old is not r and r["type"] == "Academic paper":  # papers seen again: refresh citation data
+            old.update({k: r[k] for k in ("citation_count", "openalex_id") if r.get(k) is not None})
     manual = load(MANUAL, [])
     hidden = {m["url"] for m in manual if m.get("hidden") and m.get("url")}
     for m in manual:  # hand-picked resources: explicit tags override auto-tagging
@@ -250,6 +328,7 @@ def main():
         d = parse_date(m.get("date", "")) or NOW
         r = make(m["title"], m.get("desc", ""), m["url"], d, m.get("type", "Report"), m.get("source", ""), m.get("authors", ""))
         r.update({k: m[k] for k in ("theme", "country") if k in m})
+        r["manual"] = True
         existing[r["id"]] = r  # manual entries always win
     added = len(existing) - n_before
     existing = {k: v for k, v in existing.items() if v["url"] not in hidden}  # drop entries marked hidden
@@ -258,6 +337,8 @@ def main():
     # removes pre-2026 news and old items that fail the current relevance rules.
     res = [r for r in existing.values()
            if r["type"] != "News" or (r["date"] >= start_date and news_in_scope(f"{r.get('title', '')} {r.get('desc', '')}"))]
+    res = dedupe(res)
+    refresh_citations([r for r in res if r["type"] == "Academic paper"])
     res.sort(key=lambda r: r["date"], reverse=True)
     with open(OUTPUT, "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "count": len(res), "resources": res}, f, ensure_ascii=False, indent=1)
