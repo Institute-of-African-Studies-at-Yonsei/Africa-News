@@ -615,5 +615,38 @@
    }
   ],
   "auto": false
+ },
+ {
+  "name": "Gender",
+  "ko": "젠더",
+  "desc": "Anything in the database that addresses gender, women or girls, whatever its main theme.",
+  "keywords": [
+   {
+    "l": "Gender digital divide",
+    "q": "gender digital|digital gender|mobile gender gap|gender gap"
+   },
+   {
+    "l": "Women in tech & STEM",
+    "q": "women in tech|women in stem|girls in stem|women in ai|female"
+   },
+   {
+    "l": "Women entrepreneurs",
+    "q": "women entrepreneur|women-led|female entrepreneur|women-owned"
+   },
+   {
+    "l": "Women's financial inclusion",
+    "q": "women financial inclusion|women mobile money|women fintech|women banking"
+   },
+   {
+    "l": "Online safety & violence",
+    "q": "violence against women|gender-based violence|technology-facilitated|online harassment"
+   },
+   {
+    "l": "Feminism & equality",
+    "q": "feminis|gender equality|gender equity"
+   }
+  ],
+  "match": "\\b(gender(ed)?|women|woman|girls?|female|feminis[mt]s?)\\b",
+  "auto": false
  }
 ]

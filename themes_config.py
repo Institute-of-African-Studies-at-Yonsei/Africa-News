@@ -29,29 +29,13 @@ def theme_of(text):
 
 THEME_RULES = [(t["name"], "|".join(_rx(x) for x in t.get("terms", []))) for t in THEMES if t.get("auto", True)]
 
-# ── FOCUS: gender ── supports the optional Focus filter (focus.js). Delete this block (and the three
-# "+ FOCUS_..." additions further down) if you drop that filter.
-FOCUS_CORE = ["gender digital divide", "digital gender divide", "digital gender gap", "mobile gender gap", "women in tech*",
-              "women in STEM", "women in AI", "girls in STEM", "girls in coding", "technology-facilitated gender",
-              "online gender-based violence", "online violence against women"]
-FOCUS_NEWS_QUERIES = [
-    'Africa "gender digital divide" OR "women in tech" OR "women in STEM" OR "women in AI"',
-    'Africa women OR girls AI OR digital OR "mobile money" OR fintech',
-    'Africa "online violence" women OR "technology-facilitated" gender',
-]
-FOCUS_PAPER_QUERIES = [
-    '"gender digital divide" AND Africa', '(women OR gender) AND ("artificial intelligence" OR AI) AND Africa',
-    '("women entrepreneurs" OR "women-led") AND (digital OR "mobile money") AND Africa',
-    '"online violence" AND women AND Africa', '("women in STEM" OR "girls in STEM") AND Africa',
-]
-
 # An item is relevant if it mentions a general digital/AI word OR a theme's self-sufficient ("core") term.
 # Weak terms (TVET, STEM, startups, World Bank...) only help choose the theme; they never admit an item on their own.
 _BASE = ["AI", "artificial intelligence", "machine learning", "generative*", "LLM", "LLMs", "cloud computing", "hyperscal*",
          "broadband", "fiber", "fibre", "submarine cable*", "subsea cable*", "5G", "4G", "spectrum", "telecom*", "satellite*",
          "Starlink", "internet", "connectivity", "digital*", "semiconductor*", "GPU", "GPUs", "comput*", "fintech",
          "mobile money", "cyber*", "technology cooperation"]
-_CORE = [c for t in THEMES if t.get("auto", True) for c in t.get("core", [])] + FOCUS_CORE
+_CORE = [c for t in THEMES if t.get("auto", True) for c in t.get("core", [])]
 RELEVANT_RE = re.compile(r"^(?!.*\bafrican[- ]americans?\b)(?=.*(?:" + "|".join(_rx(x) for x in _BASE + _CORE) + "))", re.I | re.S)
 
 # Specific phrases of the four professor-driven themes (education, public infrastructure & governance, sectors, innovation).
@@ -59,7 +43,7 @@ RELEVANT_RE = re.compile(r"^(?!.*\bafrican[- ]americans?\b)(?=.*(?:" + "|".join(
 EXCLUDE_RE = re.compile(r"\bafrican[- ]americans?\b", re.I)
 _NEW = {"Digital education & research", "Digital public infrastructure & governance",
         "Sectoral digital transformation", "Innovation ecosystem & international cooperation"}
-THEME_CORE_RE = re.compile("|".join(_rx(x) for x in [c for t in THEMES if t["name"] in _NEW for c in t.get("core", [])] + FOCUS_CORE), re.I)
+THEME_CORE_RE = re.compile("|".join(_rx(x) for t in THEMES if t["name"] in _NEW for x in t.get("core", [])), re.I)
 # OpenAlex fields normally excluded by fetch_resources.py, allowed only when THEME_CORE_RE also matches
 EXTRA_FIELDS = {"engineering", "energy", "medicine", "health professions", "agricultural and biological sciences",
                 "environmental science", "economics, econometrics and finance", "business, management and accounting",
@@ -96,8 +80,8 @@ PAPER_QUERIES = [
     '("tech hubs" OR "startup ecosystem") AND Africa', '("development finance" OR "official development assistance") AND digital AND Africa',
 ]
 
-EXTRA_NEWS_QUERIES = NEWS_QUERIES[4:] + FOCUS_NEWS_QUERIES    # everything after the 4 original queries
-EXTRA_PAPER_QUERIES = PAPER_QUERIES[8:] + FOCUS_PAPER_QUERIES  # everything after the 8 original queries
+EXTRA_NEWS_QUERIES = NEWS_QUERIES[4:]    # everything after the 4 original queries
+EXTRA_PAPER_QUERIES = PAPER_QUERIES[8:]  # everything after the 8 original queries
 
 def retag(path="resources.json", manual="manual_resources.json"):
     """Re-apply the current theme rules to everything in resources.json, except entries whose theme is set by hand."""
