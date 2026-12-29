@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28 05:06 UTC",
- "count": 860,
+ "updated": "2026-12-29 06:14 UTC",
+ "count": 865,
  "resources": [
   {
    "id": "cefe8ed8d25a",
    "title": "World Development Indicators (WDI)",
    "desc": "The World Bank's cross-country database of economic, social, environmental and development indicators, with comparable annual series for countries and aggregates, including digital-related measures.",
    "url": "https://databank.worldbank.org/source/world-development-indicators",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "type": "Dataset / Index",
    "source": "World Bank",
    "theme": "Data & indicators",
@@ -25,7 +25,7 @@
    "title": "ICT Development Index (IDI)",
    "desc": "ITU's index tracking countries' progress toward universal and meaningful connectivity, with the framework, methodology and country results for each edition.",
    "url": "https://www.itu.int/itu-d/reports/statistics/idi",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -42,7 +42,7 @@
    "title": "ITU DataHub",
    "desc": "ITU's portal for ICT statistics and country-level data, which can be explored and downloaded by indicator, country and time period.",
    "url": "https://datahub.itu.int/",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -58,7 +58,7 @@
    "title": "GSMA Mobile Connectivity Index",
    "desc": "Benchmarks the conditions that support mobile internet adoption and use, across infrastructure, affordability, consumer readiness, and content and services.",
    "url": "https://www.mobileconnectivityindex.com/",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "type": "Dataset / Index",
    "source": "GSMA",
    "theme": "Connectivity & telecoms",
@@ -77,7 +77,7 @@
    "title": "Afrobarometer Data and Publications",
    "desc": "Public-opinion survey data and publications from African countries, organised by survey round, country and topic.",
    "url": "https://www.afrobarometer.org/data",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "type": "Dataset / Index",
    "source": "Afrobarometer",
    "theme": "General",
@@ -89,6 +89,24 @@
     "publications"
    ],
    "manual": true
+  },
+  {
+   "id": "eccb98b1ca37",
+   "title": "MTN Nigeria to pay $540 million for MAFAB’s spectrum",
+   "desc": "MTN Nigeria said it will pay up to ₦754 billion ($539.55 million) to acquire spectrum licences from MAFAB Communications Limited, five years after both companies won the country’s first 5G spectrum auction",
+   "url": "https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum",
+   "date": "2026-12-28",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Connectivity & telecoms",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "nigeria",
+    "million",
+    "mafab",
+    "spectrum"
+   ]
   },
   {
    "id": "13d23010acd6",
@@ -263,6 +281,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7252740097"
+  },
+  {
+   "id": "5362c8caf143",
+   "title": "Sovereign private cloud and public systems in Central Africa: A critical state-of-the-art review, challenges, and perspectives",
+   "desc": "Digital transformation is reshaping public administration by making digital infrastructures central to coordination, continuity, and public authority. In this context, cloud computing is often presented as a neutral instrument of efficiency and modernization. Yet dominant cloud models generally rest",
+   "url": "https://doi.org/10.35992/pdm.v8i2.4815",
+   "date": "2026-12-17",
+   "type": "Academic paper",
+   "source": "Project Design and Management",
+   "theme": "Data centres, cloud & compute",
+   "country": "Pan-African",
+   "authors": "Eric Bayiha Bayiha, Antoinette Song",
+   "keywords": [
+    "sovereign",
+    "private",
+    "cloud",
+    "public"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7252680193"
   },
   {
    "id": "9aff7ee609f9",
@@ -2621,7 +2659,7 @@
     "digital",
     "currencies"
    ],
-   "citation_count": 9,
+   "citation_count": 8,
    "openalex_id": "https://openalex.org/W7218986013"
   },
   {
@@ -4843,7 +4881,7 @@
     "generative",
     "artificial"
    ],
-   "citation_count": 106,
+   "citation_count": 107,
    "openalex_id": "https://openalex.org/W7167915571"
   },
   {
@@ -5991,7 +6029,8 @@
     "learning",
     "based"
    ],
-   "citation_count": 2
+   "citation_count": 2,
+   "openalex_id": "https://openalex.org/W7162253433"
   },
   {
    "id": "d9e7315899fd",
@@ -7102,6 +7141,26 @@
    "openalex_id": "https://openalex.org/W7154589229"
   },
   {
+   "id": "72bff0d25852",
+   "title": "Transforming Hematology Care in Africa: Strategies for Enhanced Diagnosis and Treatment",
+   "desc": "Background: Hematologic disorders contribute significantly to morbidity and mortality across Africa. Challenges include delayed diagnosis, limited access to essential therapies, workforce shortages, and fragmented blood transfusion services. Although global advances in diagnostics and therapeutics e",
+   "url": "https://doi.org/10.1002/hsr2.72396",
+   "date": "2026-04-15",
+   "type": "Academic paper",
+   "source": "Health Science Reports",
+   "theme": "General",
+   "country": "Multiple countries",
+   "authors": "Emmanuel Ifeanyi Obeagu",
+   "keywords": [
+    "transforming",
+    "hematology",
+    "care",
+    "strategies"
+   ],
+   "citation_count": 2,
+   "openalex_id": "https://openalex.org/W7154591354"
+  },
+  {
    "id": "2e7ad6f9bf1f",
    "title": "Adapting and validating an artificial intelligence literacy scale for Ethiopian higher education using structural equation modeling",
    "desc": "This study adapts and validates the Artificial Intelligence Literacy Scale (AILS) for higher education faculty in Ethiopia. After expert review and a pilot test with 40 participants identified four items with weak factor loadings, the research team revised those items to improve clarity and contextu",
@@ -7511,7 +7570,7 @@
     "artificial",
     "intelligence"
    ],
-   "citation_count": 153,
+   "citation_count": 155,
    "openalex_id": "https://openalex.org/W7147106924"
   },
   {
@@ -8403,6 +8462,26 @@
    ],
    "citation_count": 5,
    "openalex_id": "https://openalex.org/W7128599450"
+  },
+  {
+   "id": "d8131e05ed88",
+   "title": "Artificial Intelligence in Education: Potential Applications and Ethical Considerations for Future Classroom",
+   "desc": "Purpose and objectives of this study include exploring the application of AI in education and learning, considering ethical challenges associated with its incorporation into future classrooms. The objectives of this study are to determine and classify AI technology employed within learning interface",
+   "url": "https://doi.org/10.22158/wjer.v13n1p117",
+   "date": "2026-02-03",
+   "type": "Academic paper",
+   "source": "World Journal of Educational Research",
+   "theme": "AI development & applications",
+   "country": "Pan-African",
+   "authors": "Ogagaoghene Uzezi Idhalama, Oyaziwo Omon Aluede, Ma’aruf Nuhu Batagarawa",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "education",
+    "potential"
+   ],
+   "citation_count": 3,
+   "openalex_id": "https://openalex.org/W7127389370"
   },
   {
    "id": "1924fa08769a",
@@ -10316,6 +10395,26 @@
    "openalex_id": "https://openalex.org/W7117708353"
   },
   {
+   "id": "77931bfb5492",
+   "title": "From Basic Literacy to Digital Literacy: Building Foundational Skills for the 21st Century in Africa",
+   "desc": "This study examines structural barriers hindering Africa’s effective adoption and integration of Artificial Intelligence (AI) to enhance human capital efficiency. Similar to past industrial revolutions, the fourth industrial revolution—driven by AI—acts as a technological engine of growth in the Sol",
+   "url": "https://doi.org/10.68327/yrwr4979",
+   "date": "2025-12-31",
+   "type": "Academic paper",
+   "source": "ASRIC Journal on Engineering Sciences",
+   "theme": "AI development & applications",
+   "country": "Pan-African",
+   "authors": "Kaffo Jean Faustin, Landry Kengne",
+   "keywords": [
+    "basic",
+    "literacy",
+    "digital",
+    "literacy"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7254852017"
+  },
+  {
    "id": "bf0aab712f1b",
    "title": "Broadband Network, Governance and Inclusive Growth: New Evidence from Selected Asian and African Economies",
    "desc": "This study examined the link between broadband networks, governance, and inclusive growth in Africa and Asia.The motivation arises from the unequal distribution of high-speed broadband in many low-income countries, which risks widening income inequality and increasing poverty.Using panel least squar",
@@ -10569,7 +10668,7 @@
     "cross",
     "border"
    ],
-   "citation_count": 4,
+   "citation_count": 3,
    "openalex_id": "https://openalex.org/W7117418719"
   },
   {
@@ -15584,7 +15683,8 @@
     "intelligence",
     "human"
    ],
-   "citation_count": 0
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W4417195978"
   },
   {
    "id": "e8b23b376d59",
@@ -16417,7 +16517,7 @@
     "focused",
     "digital"
    ],
-   "citation_count": 52,
+   "citation_count": 53,
    "openalex_id": "https://openalex.org/W7140124413"
   },
   {
