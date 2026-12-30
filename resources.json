@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29 06:14 UTC",
- "count": 865,
+ "updated": "2026-12-30 05:19 UTC",
+ "count": 873,
  "resources": [
   {
    "id": "cefe8ed8d25a",
    "title": "World Development Indicators (WDI)",
    "desc": "The World Bank's cross-country database of economic, social, environmental and development indicators, with comparable annual series for countries and aggregates, including digital-related measures.",
    "url": "https://databank.worldbank.org/source/world-development-indicators",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "type": "Dataset / Index",
    "source": "World Bank",
    "theme": "Data & indicators",
@@ -25,7 +25,7 @@
    "title": "ICT Development Index (IDI)",
    "desc": "ITU's index tracking countries' progress toward universal and meaningful connectivity, with the framework, methodology and country results for each edition.",
    "url": "https://www.itu.int/itu-d/reports/statistics/idi",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -42,7 +42,7 @@
    "title": "ITU DataHub",
    "desc": "ITU's portal for ICT statistics and country-level data, which can be explored and downloaded by indicator, country and time period.",
    "url": "https://datahub.itu.int/",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -58,7 +58,7 @@
    "title": "GSMA Mobile Connectivity Index",
    "desc": "Benchmarks the conditions that support mobile internet adoption and use, across infrastructure, affordability, consumer readiness, and content and services.",
    "url": "https://www.mobileconnectivityindex.com/",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "type": "Dataset / Index",
    "source": "GSMA",
    "theme": "Connectivity & telecoms",
@@ -77,7 +77,7 @@
    "title": "Afrobarometer Data and Publications",
    "desc": "Public-opinion survey data and publications from African countries, organised by survey round, country and topic.",
    "url": "https://www.afrobarometer.org/data",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "type": "Dataset / Index",
    "source": "Afrobarometer",
    "theme": "General",
@@ -89,6 +89,26 @@
     "publications"
    ],
    "manual": true
+  },
+  {
+   "id": "d90d8644d4bf",
+   "title": "Effects of Digitalization on Agricultural Production in Africa",
+   "desc": "This study investigates the dynamic relationship between digital development and agricultural production across 28 African countries during 1995–2023. Digital development is measured separately by mobile cellular subscriptions and Internet use. Using panel ARDL-PMG, which distinguishes short- and lo",
+   "url": "https://doi.org/10.7160/aol.2026.180401",
+   "date": "2026-12-30",
+   "type": "Academic paper",
+   "source": "Agris on-line Papers in Economics and Informatics",
+   "theme": "Sectoral digital transformation",
+   "country": "Pan-African",
+   "authors": "Houda ELHAJOUI, Anouar Ghazi",
+   "keywords": [
+    "effects",
+    "digitalization",
+    "agricultural",
+    "production"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7254918986"
   },
   {
    "id": "eccb98b1ca37",
@@ -1247,16 +1267,16 @@
    "openalex_id": "https://openalex.org/W7238301027"
   },
   {
-   "id": "935f88bf607c",
+   "id": "e2aa2a70aacc",
    "title": "ICT Infrastructure, Digital Market Access, and the Productivity of Informal Enterprises in Nigeria: The Mediating Role of Digital Transaction Efficiency",
    "desc": "Nigeria is dominated by informal enterprises and their productivity is low. In this study, the relationships between ICT infrastructure, digital market access and productivity of informal enterprises in Nigeria were examined as well as whether digital transaction efficiency mediates between the rela",
-   "url": "https://doi.org/10.5281/zenodo.24444150",
+   "url": "https://doi.org/10.66694/siar.gjsslr20264004",
    "date": "2026-11-22",
    "type": "Academic paper",
-   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "SIAR-Global Journal of Social Sciences & Legal Review",
    "theme": "General",
    "country": "Nigeria",
-   "authors": "PhD Kingdom Mienebimo, Stephen Zion Ekainsai",
+   "authors": "Kingdom Mienebimo, Stephen Zion Ekainsai",
    "keywords": [
     "infrastructure",
     "digital",
@@ -1264,7 +1284,7 @@
     "access"
    ],
    "citation_count": 0,
-   "openalex_id": "https://openalex.org/W7237651549"
+   "openalex_id": "https://openalex.org/W7237541309"
   },
   {
    "id": "cd72c4344dac",
@@ -1502,6 +1522,26 @@
    "openalex_id": "https://openalex.org/W7238732907"
   },
   {
+   "id": "e7121f255653",
+   "title": "Artificial Intelligence and the Decline of Source Verification Practices in Higher Education in Western Uganda",
+   "desc": "The increasing embrace and utilization of artificial intelligence (AI) within higher education has expressively altered the ways academic knowledge is created, retrieved, and shared. AI-powered tools have become common resources for both students and teachers. The tools generate clear explanations, ",
+   "url": "https://doi.org/10.11648/j.sdai.20260104.11",
+   "date": "2026-11-12",
+   "type": "Academic paper",
+   "source": "Science Discovery Artificial Intelligence",
+   "theme": "AI development & applications",
+   "country": "Uganda",
+   "authors": "Kimulya Adorable",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "decline",
+    "source"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7225882916"
+  },
+  {
    "id": "c11955f8ac0d",
    "title": "Artificial Intelligence, Language Policy, and the Future of Indigenous Nigerian Languages in Multilingual Nigeria",
    "desc": "Artificial intelligence (AI) is transforming the nature of communication, education, governance and the production of knowledge, offering unprecedented opportunities and challenges for multilingual societies. Although AI-based technologies have enabled digital participation for a large number of wel",
@@ -1518,7 +1558,8 @@
     "language",
     "policy"
    ],
-   "citation_count": 0
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7225616310"
   },
   {
    "id": "aab62d59771d",
@@ -1557,7 +1598,8 @@
     "inclusion",
     "smart"
    ],
-   "citation_count": 0
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7225630183"
   },
   {
    "id": "a14d4d651eca",
@@ -2445,6 +2487,26 @@
    "openalex_id": "https://openalex.org/W7221345536"
   },
   {
+   "id": "32a40bfb9c4c",
+   "title": "Artificial Intelligence in Pension Fund Management: Legal Implications for Uganda",
+   "desc": "Artificial Intelligence (AI) is increasingly transforming the management of financial institutions through automated decision-making, predictive analytics, fraud detection, risk assessment, customer service and investment management. Pension funds, which manage substantial amounts of members’ long-t",
+   "url": "https://doi.org/10.5281/zenodo.25723199",
+   "date": "2026-10-09",
+   "type": "Academic paper",
+   "source": "East African Journal of Law, Policy and Globalization",
+   "theme": "AI development & applications",
+   "country": "Uganda",
+   "authors": "Ahmeed Adedeji Onikosi",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "pension",
+    "fund"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7254861950"
+  },
+  {
    "id": "34d34b037bd6",
    "title": "Building Africa's Digital & AI Foundation: Data Infrastructure & Trust",
    "desc": "Building Africa's Digital Foundation: Data, Infrastructure and Trust is the inaugural whitepaper in a thought leadership series exploring the forces shaping Africa's digital and artificial intelligence future. Written from the perspective of a telecommunications and data transformation leader, the p",
@@ -2814,7 +2876,7 @@
     "teachers",
     "digital"
    ],
-   "citation_count": 3,
+   "citation_count": 4,
    "openalex_id": "https://openalex.org/W7214596561"
   },
   {
@@ -4881,7 +4943,7 @@
     "generative",
     "artificial"
    ],
-   "citation_count": 107,
+   "citation_count": 109,
    "openalex_id": "https://openalex.org/W7167915571"
   },
   {
@@ -5418,6 +5480,24 @@
    ],
    "citation_count": 1,
    "openalex_id": "https://openalex.org/W7167625216"
+  },
+  {
+   "id": "b9990b0eee66",
+   "title": "Exclusive / Flutterwave aims to become Africa’s go-to fintech firm",
+   "desc": "Exclusive / Flutterwave aims to become Africa’s go-to fintech firm Semafor",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXU1Q1k1RHV3ZHE3NHYyLWZQazVQaTZhcTFuYmM5Tk9xOGduM3N1NlZLd045WndyS3p1d1ZzRGZSOEU0eWVITEFZalBGc1p6RWQwcFc0MkxaOWlCUUdkXzlweHoySkZ3Z21IRF85bWExMVE4QkRTcHg5b252eGp2cmxqN19sYkpheWl0NjJVeG9VRjhyd05FVTJPOVRYd0ZtcVdmVWFlREw5TlNSV2hfYQ?oc=5",
+   "date": "2026-06-17",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "exclusive",
+    "flutterwave",
+    "aims",
+    "become"
+   ]
   },
   {
    "id": "121a4600c287",
@@ -7890,7 +7970,8 @@
     "artificial",
     "intelligence"
    ],
-   "citation_count": 2
+   "citation_count": 2,
+   "openalex_id": "https://openalex.org/W7135193935"
   },
   {
    "id": "26ac5cbba916",
@@ -8975,7 +9056,8 @@
     "creative",
     "practice"
    ],
-   "citation_count": 0
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7120992991"
   },
   {
    "id": "8682fc7b1f7b",
@@ -9677,7 +9759,8 @@
     "intellectual",
     "property"
    ],
-   "citation_count": 0
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7157584897"
   },
   {
    "id": "6ec6f2c72e8b",
@@ -9855,7 +9938,7 @@
     "intelligence",
     "anxiety"
    ],
-   "citation_count": 15,
+   "citation_count": 16,
    "openalex_id": "https://openalex.org/W7125972347"
   },
   {
@@ -10071,7 +10154,7 @@
     "teacher",
     "competence"
    ],
-   "citation_count": 0,
+   "citation_count": 1,
    "openalex_id": "https://openalex.org/W7203793079"
   },
   {
@@ -10335,6 +10418,26 @@
    "openalex_id": "https://openalex.org/W7150046617"
   },
   {
+   "id": "6f4b7aa70cf3",
+   "title": "Decolonizing Algorithm Governance in Africa: A Systematic Review of Platform Power, Communication Policy, and Public Interest in Digital Media",
+   "desc": "",
+   "url": "https://doi.org/10.2139/ssrn.7478278",
+   "date": "2026-01-01",
+   "type": "Academic paper",
+   "source": "SSRN Electronic Journal",
+   "theme": "General",
+   "country": "Pan-African",
+   "authors": "Princess Onyeoma Osife-Kurex, Lilian Ofesi Ipori, Julius Victory Oghenetega, Ogumeyo Ajirioghene",
+   "keywords": [
+    "decolonizing",
+    "algorithm",
+    "governance",
+    "systematic"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7213440744"
+  },
+  {
    "id": "d4aa52919916",
    "title": "Artificial Intelligence and Peace Education in Africa: Potential and Challenges",
    "desc": "The study examines Artificial Intelligence and peace education in Africa: potential and challenges.The research utilized secondary sources of data. Transformative Learning Theory was used to guide the study. The empirical studies identify significant barriers to AI adoption in Africa, including low ",
@@ -10413,6 +10516,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7254852017"
+  },
+  {
+   "id": "39c5d87749d0",
+   "title": "A Review of Africa's Paths for Inclusive Innovation in Indigenous Knowledge Systems and Artificial Intelligence",
+   "desc": "Across the world, emerging technologies and artificial intelligence (AI) are transforming governance, agriculture, healthcare, and education. However, the widespread adoption of such innovations in Africa is often constrained by socioeconomic, cultural, and infrastructural barriers. This review expl",
+   "url": "https://doi.org/10.68327/dnjj3726",
+   "date": "2025-12-31",
+   "type": "Academic paper",
+   "source": "ASRIC Journal on Engineering Sciences",
+   "theme": "AI development & applications",
+   "country": "Pan-African",
+   "authors": "Olumayowa J. Iyanda, Iretiayo Adelaiye, Ayomide Afolabi, Victory Adelaiye",
+   "keywords": [
+    "review",
+    "paths",
+    "inclusive",
+    "innovation"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7254845466"
   },
   {
    "id": "bf0aab712f1b",
@@ -10531,6 +10654,26 @@
    ],
    "citation_count": 15,
    "openalex_id": "https://openalex.org/W7117563279"
+  },
+  {
+   "id": "049070da531d",
+   "title": "The Transformative Role of Artificial Intelligence in Enhancing Transparency and Efficiency in Music Royalty Distribution in Kenya",
+   "desc": "This study aims to explore the capacity of Artificial Intelligence (AI) to restructure the music royalty framework in Kenya. The research specifically investigates whether the deployment of AI can alleviate existing systemic issues within Kenya's music royalty distribution. Aligned with the Kenya Vi",
+   "url": "https://doi.org/10.58721/jvpa.v3i1.1517",
+   "date": "2025-12-30",
+   "type": "Academic paper",
+   "source": "Journal of Visual and Performing Arts",
+   "theme": "AI development & applications",
+   "country": "Kenya",
+   "authors": "Michael Jozee Ndongo, Amon Kipyegon Kirui, PhD",
+   "keywords": [
+    "transformative",
+    "role",
+    "artificial",
+    "intelligence"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7117536337"
   },
   {
    "id": "18e09d344300",
@@ -13132,7 +13275,7 @@
     "integration",
     "academic"
    ],
-   "citation_count": 15,
+   "citation_count": 16,
    "openalex_id": "https://openalex.org/W4413254723"
   },
   {
@@ -13570,7 +13713,7 @@
     "south",
     "universities"
    ],
-   "citation_count": 96,
+   "citation_count": 97,
    "openalex_id": "https://openalex.org/W4412618473"
   },
   {
@@ -14088,7 +14231,7 @@
     "divide",
     "exploring"
    ],
-   "citation_count": 195,
+   "citation_count": 196,
    "openalex_id": "https://openalex.org/W4411152050"
   },
   {
@@ -14599,8 +14742,28 @@
     "identity",
     "systems"
    ],
-   "citation_count": 12,
+   "citation_count": 13,
    "openalex_id": "https://openalex.org/W4410186820"
+  },
+  {
+   "id": "6a26151415e7",
+   "title": "An Empirical Examination of the Factors Affecting the Adoption of Digital Payments: The Case of Egypt",
+   "desc": "Financial inclusion is a crucial element of sustainability, especially in emerging economies with policies that entail providing equitable access to financial services for individuals and businesses to expand the opportunities for vulnerable individuals, small investment projects and diversify finan",
+   "url": "https://doi.org/10.2991/978-94-6463-714-4_11",
+   "date": "2025-05-04",
+   "type": "Academic paper",
+   "source": "Atlantis Highlights in Economics, Business and Management",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Egypt",
+   "authors": "Rana Waiel El-Masry, Hebatallah Ghoneim",
+   "keywords": [
+    "empirical",
+    "examination",
+    "factors",
+    "affecting"
+   ],
+   "citation_count": 3,
+   "openalex_id": "https://openalex.org/W4410061935"
   },
   {
    "id": "cac24343c6d8",
@@ -15090,7 +15253,7 @@
     "practice",
     "world"
    ],
-   "citation_count": 43,
+   "citation_count": 44,
    "openalex_id": "https://openalex.org/W4408145087"
   },
   {
@@ -15249,7 +15412,7 @@
     "learning",
     "improve"
    ],
-   "citation_count": 6,
+   "citation_count": 7,
    "openalex_id": "https://openalex.org/W4407956087"
   },
   {
@@ -16079,7 +16242,8 @@
     "digital",
     "technology"
    ],
-   "citation_count": 0
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W4410107234"
   },
   {
    "id": "c56738b1d9cb",
@@ -16617,7 +16781,7 @@
     "intelligence",
     "tools"
    ],
-   "citation_count": 22,
+   "citation_count": 23,
    "openalex_id": "https://openalex.org/W4405885213"
   },
   {
@@ -16867,7 +17031,7 @@
     "intelligence",
     "towards"
    ],
-   "citation_count": 73
+   "citation_count": 76
   },
   {
    "id": "2792458c6353",
@@ -16886,7 +17050,7 @@
     "digital",
     "colonialism"
    ],
-   "citation_count": 101
+   "citation_count": 102
   },
   {
    "id": "5d3d776ee46f",
@@ -17019,7 +17183,7 @@
     "policy",
     "developing"
    ],
-   "citation_count": 55
+   "citation_count": 56
   },
   {
    "id": "d58ae36b77ff",
