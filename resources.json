@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30 05:19 UTC",
- "count": 873,
+ "updated": "2026-12-31 05:22 UTC",
+ "count": 884,
  "resources": [
   {
    "id": "cefe8ed8d25a",
    "title": "World Development Indicators (WDI)",
    "desc": "The World Bank's cross-country database of economic, social, environmental and development indicators, with comparable annual series for countries and aggregates, including digital-related measures.",
    "url": "https://databank.worldbank.org/source/world-development-indicators",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "type": "Dataset / Index",
    "source": "World Bank",
    "theme": "Data & indicators",
@@ -25,7 +25,7 @@
    "title": "ICT Development Index (IDI)",
    "desc": "ITU's index tracking countries' progress toward universal and meaningful connectivity, with the framework, methodology and country results for each edition.",
    "url": "https://www.itu.int/itu-d/reports/statistics/idi",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -42,7 +42,7 @@
    "title": "ITU DataHub",
    "desc": "ITU's portal for ICT statistics and country-level data, which can be explored and downloaded by indicator, country and time period.",
    "url": "https://datahub.itu.int/",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -58,7 +58,7 @@
    "title": "GSMA Mobile Connectivity Index",
    "desc": "Benchmarks the conditions that support mobile internet adoption and use, across infrastructure, affordability, consumer readiness, and content and services.",
    "url": "https://www.mobileconnectivityindex.com/",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "type": "Dataset / Index",
    "source": "GSMA",
    "theme": "Connectivity & telecoms",
@@ -77,7 +77,7 @@
    "title": "Afrobarometer Data and Publications",
    "desc": "Public-opinion survey data and publications from African countries, organised by survey round, country and topic.",
    "url": "https://www.afrobarometer.org/data",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "type": "Dataset / Index",
    "source": "Afrobarometer",
    "theme": "General",
@@ -241,6 +241,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7253870933"
+  },
+  {
+   "id": "1b6735d1a586",
+   "title": "Digital Infrastructure and Economic Convergence: Broadband, Submarine Cables, Compute, Digital Payments, and Complementary Foundations for Global Catch-Up Growth",
+   "desc": "This report examines digital infrastructure as a determinant of long-term economic convergence across ten interconnected dimensions: broadband penetration, mobile connectivity, digital infrastructure investment, international connectivity, digital financial inclusion, AI infrastructure, firm-level p",
+   "url": "https://doi.org/10.5281/zenodo.25464758",
+   "date": "2026-12-20",
+   "type": "Academic paper",
+   "source": "RePEc: Research Papers in Economics",
+   "theme": "Connectivity & telecoms",
+   "country": "Pan-African",
+   "authors": "Hunter Hughes",
+   "keywords": [
+    "digital",
+    "infrastructure",
+    "economic",
+    "convergence"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7253645717"
   },
   {
    "id": "4ed658132498",
@@ -511,6 +531,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7250402786"
+  },
+  {
+   "id": "9d29646e5f55",
+   "title": "A responsible artificial intelligence framework for managing case backlogs in Ugandan courts",
+   "desc": "Uganda’s courts face a persistent case-backlog problem, yet faster processing is not the same as justice. This article asks: under what legal, ethical, technical and institutional conditions may artificial intelligence support case-backlog management without weakening judicial independence, procedur",
+   "url": "https://doi.org/10.21203/rs.3.rs-11640587/v1",
+   "date": "2026-12-10",
+   "type": "Academic paper",
+   "source": "Research Square",
+   "theme": "AI development & applications",
+   "country": "Uganda",
+   "authors": "Javason Kamugisha",
+   "keywords": [
+    "responsible",
+    "artificial",
+    "intelligence",
+    "framework"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7250266265"
   },
   {
    "id": "628a594f489a",
@@ -1362,6 +1402,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7236836307"
+  },
+  {
+   "id": "a47af2b095dc",
+   "title": "Digital Transformation of Pension Administration in Uganda: Legal and Regulatory Challenges and the Imperative for Integrated Digital Pension Governance",
+   "desc": "The increasing adoption of digital technologies in pension administration has significantly transformed the management, regulation and delivery of pension services across contemporary social security systems. In Uganda, the transition towards digital pension administration presents considerable oppo",
+   "url": "https://doi.org/10.5281/zenodo.25720287",
+   "date": "2026-11-18",
+   "type": "Academic paper",
+   "source": "East African Journal of Law, Policy and Globalization",
+   "theme": "General",
+   "country": "Uganda",
+   "authors": "Ahmeed Adedeji Onikosi, Mercy Nafuna",
+   "keywords": [
+    "digital",
+    "transformation",
+    "pension",
+    "administration"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7254860818"
   },
   {
    "id": "20bb6edfb428",
@@ -4473,6 +4533,26 @@
    "openalex_id": "https://openalex.org/W7171445127"
   },
   {
+   "id": "12dca7f0e867",
+   "title": "Financial Inclusion in the Digital Age: Opportunities and Risks for African Economies: A Case Study of Kenya",
+   "desc": "This article examines the role of digital financial inclusion in shaping economic and social development in African economies, with a specific focus on Kenya. The rapid expansion of digital financial technologies such as mobile money, fintech platforms, digital lending services, and mobile banking h",
+   "url": "https://doi.org/10.37284/eajbe.9.3.5425",
+   "date": "2026-07-27",
+   "type": "Academic paper",
+   "source": "East African Journal of Business and Economics",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Kenya",
+   "authors": "Pauline Makandi Kithinji",
+   "keywords": [
+    "financial",
+    "inclusion",
+    "digital",
+    "opportunities"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7171398294"
+  },
+  {
    "id": "58b632b628a1",
    "title": "Cybersecurity Threats to Digital Financial Inclusion in Africa: Can Ethical AI Bridge the Trust Gap?",
    "desc": "",
@@ -4943,7 +5023,7 @@
     "generative",
     "artificial"
    ],
-   "citation_count": 109,
+   "citation_count": 111,
    "openalex_id": "https://openalex.org/W7167915571"
   },
   {
@@ -6073,6 +6153,24 @@
    "openalex_id": "https://openalex.org/W7162558999"
   },
   {
+   "id": "92d743f3cac2",
+   "title": "Kenya’s mobile money tax plans threaten M-Pesa growth",
+   "desc": "Kenya’s mobile money tax plans threaten M-Pesa growth Semafor",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONkppVHpDVzFOSndTQ1ZveTFieVkyaVBzOUtOcWJCaE1JT2lRblM0aUNrOGo1czhnUmpOSHZxRUJXckR5UGZJTUQ3VFBLWndocE13T1BzeE1ZbG9iOWt4ZEJZLVg2Qk5mYktZa1hKdUlfV1Bud2ZwUGRYdmZIV2Jhdjc0YzdMcG1zOXQ5aElkR2JOUVk5dzAxc0wwVU1pWUdXckhfNkFGUl9VellfUWFHaU53?oc=5",
+   "date": "2026-05-25",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Kenya",
+   "authors": "",
+   "keywords": [
+    "kenya",
+    "mobile",
+    "money",
+    "plans"
+   ]
+  },
+  {
    "id": "f0daf9db20a5",
    "title": "Reducing depletion, protecting natural resources in Africa: Beyond the direct role of e-government",
    "desc": "",
@@ -6089,7 +6187,7 @@
     "protecting",
     "natural"
    ],
-   "citation_count": 3,
+   "citation_count": 4,
    "openalex_id": "https://openalex.org/W7162335634"
   },
   {
@@ -7650,7 +7748,7 @@
     "artificial",
     "intelligence"
    ],
-   "citation_count": 155,
+   "citation_count": 156,
    "openalex_id": "https://openalex.org/W7147106924"
   },
   {
@@ -7712,6 +7810,24 @@
    ],
    "citation_count": 2,
    "openalex_id": "https://openalex.org/W7134265972"
+  },
+  {
+   "id": "35388af5c36e",
+   "title": "Africa’s mobile money market hits $1.4 trillion",
+   "desc": "Africa’s mobile money market hits $1.4 trillion Semafor",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWNNWEtpd21oNDdSbmZIY0RsYkw2bjJuQ0lubHNLT01WWjcwN1FQUFg3R2tyVHowbUxTV2Z6Rk03Wk1VQXlyX0hUQU5oVjFkVHFvcG4xMEdLcERFeWhkVTNWSnp4cTlYQ04zaUF2eDhwOVdqNjRGQkJ1cXZZNlRqRnU2TG9tTVhZRG1BTXYwbmw?oc=5",
+   "date": "2026-03-27",
+   "type": "News",
+   "source": "Semafor",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "mobile",
+    "money",
+    "market",
+    "hits"
+   ]
   },
   {
    "id": "b195e4cf9cd6",
@@ -8049,7 +8165,7 @@
     "ghana",
     "kazakhstan"
    ],
-   "citation_count": 4,
+   "citation_count": 5,
    "openalex_id": "https://openalex.org/W7134979734"
   },
   {
@@ -8565,6 +8681,26 @@
    "openalex_id": "https://openalex.org/W7127389370"
   },
   {
+   "id": "22876233e752",
+   "title": "SHIFTING MINDSETS – SHAPING MALI: CAN THE PROBLEM-BASED, BLENDED-LEARNING APPROACH OF EDTECH BE THE FUTURE OF ADULT EDUCATION AND TRAINING IN AFRICA",
+   "desc": "Young adults in Africa face a precarious labor market situation, as the demand for jobs far exceeds the supply. Previous training methods targeting formal employment have proven ineffective in this context. We propose that alternative training methods focusing on learners’ mindsets enable young adul",
+   "url": "http://groups.uni-paderborn.de/wp-wiwi/RePEc/pdf/dispap/DP170.pdf",
+   "date": "2026-02-01",
+   "type": "Academic paper",
+   "source": "RePEc: Research Papers in Economics",
+   "theme": "Sectoral digital transformation",
+   "country": "Mali",
+   "authors": "Enja Marie Herdejürgen, Sumaya Islam, Martin Schneider",
+   "keywords": [
+    "shifting",
+    "mindsets",
+    "shaping",
+    "mali"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7255119927"
+  },
+  {
    "id": "1924fa08769a",
    "title": "Digital Infrastructure for Tourism and Hospitality Competitiveness in Africa",
    "desc": "Tourism and hospitality are among the growing sectors in Africa, contributing significantly to economies. However, the continent’s competitiveness in the global tourism market increasingly depends on its capacity to adopt and leverage digital infrastructure. This study examines the nexus between dig",
@@ -8621,6 +8757,26 @@
     "conflict"
    ],
    "citation_count": 0
+  },
+  {
+   "id": "2b7c864705a5",
+   "title": "Innovations Across Emerging Markets: Multiple Models, Shared Lessons",
+   "desc": "Fintech is emerging as a key driver of financial inclusion and innovation across emerging and developing economies. Its rapid growth is underpinned by large unbanked and underbanked populations, rising internet penetration, a shift towards mobile-first consumer behaviour, younger demographic profile",
+   "url": "https://www.eria.org/uploads/fintech-innovations-across-emerging-markets.pdf",
+   "date": "2026-01-29",
+   "type": "Academic paper",
+   "source": "RePEc: Research Papers in Economics",
+   "theme": "Connectivity & telecoms",
+   "country": "Pan-African",
+   "authors": "Giulia Ajmone Marsan, Adelia Rahmawati",
+   "keywords": [
+    "innovations",
+    "across",
+    "emerging",
+    "markets"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7255145128"
   },
   {
    "id": "93984f2a82ea",
@@ -9155,7 +9311,7 @@
     "perceptions",
     "generative"
    ],
-   "citation_count": 14
+   "citation_count": 15
   },
   {
    "id": "dc42374cb4ba",
@@ -9938,7 +10094,7 @@
     "intelligence",
     "anxiety"
    ],
-   "citation_count": 16,
+   "citation_count": 17,
    "openalex_id": "https://openalex.org/W7125972347"
   },
   {
@@ -10438,6 +10594,26 @@
    "openalex_id": "https://openalex.org/W7213440744"
   },
   {
+   "id": "683d36ecd178",
+   "title": "FinTech regulation in Africa: Balancing innovation, financial inclusion, and systemic risk",
+   "desc": "This article examines the role of financial technology (FinTech) regulation in shaping development outcomes in Africa. While FinTech has expanded rapidly across the continent, driven by mobile money, digital lending, and innovative financial platforms, it has significantly improved financial inclusi",
+   "url": "https://doi.org/10.10520/ejc-defa_v11_n3_a5",
+   "date": "2026-01-01",
+   "type": "Academic paper",
+   "source": "RePEc: Research Papers in Economics",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Pan-African",
+   "authors": "David Mhlanga",
+   "keywords": [
+    "fintech",
+    "regulation",
+    "balancing",
+    "innovation"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7255069150"
+  },
+  {
    "id": "d4aa52919916",
    "title": "Artificial Intelligence and Peace Education in Africa: Potential and Challenges",
    "desc": "The study examines Artificial Intelligence and peace education in Africa: potential and challenges.The research utilized secondary sources of data. Transformative Learning Theory was used to guide the study. The empirical studies identify significant barriers to AI adoption in Africa, including low ",
@@ -10632,7 +10808,7 @@
     "intelligence",
     "adoption"
    ],
-   "citation_count": 6,
+   "citation_count": 7,
    "openalex_id": "https://openalex.org/W4417416741"
   },
   {
@@ -10811,7 +10987,7 @@
     "cross",
     "border"
    ],
-   "citation_count": 3,
+   "citation_count": 4,
    "openalex_id": "https://openalex.org/W7117418719"
   },
   {
@@ -11029,7 +11205,7 @@
     "adoption",
     "south"
    ],
-   "citation_count": 3,
+   "citation_count": 4,
    "openalex_id": "https://openalex.org/W7253974552"
   },
   {
@@ -11069,7 +11245,7 @@
     "higher",
     "education"
    ],
-   "citation_count": 67,
+   "citation_count": 68,
    "openalex_id": "https://openalex.org/W4417151498"
   },
   {
@@ -11522,7 +11698,7 @@
     "adoption",
     "higher"
    ],
-   "citation_count": 53,
+   "citation_count": 55,
    "openalex_id": "https://openalex.org/W4416336985"
   },
   {
@@ -11762,7 +11938,7 @@
     "rwanda",
     "economic"
    ],
-   "citation_count": 5,
+   "citation_count": 6,
    "openalex_id": "https://openalex.org/W7115931304"
   },
   {
@@ -12004,6 +12180,26 @@
    "openalex_id": "https://openalex.org/W7160753746"
   },
   {
+   "id": "2f2c2bccbb98",
+   "title": "Assessing the institutional readiness and capacity for AI adoption in public audit institutions in developing countries: evidence from Ghana",
+   "desc": "This study investigates the institutional readiness and capacity for adopting Artificial Intelligence (AI) in public audit institutions in developing countries, using Ghana as a case study. Anchored in the Technology-Organization-Environment (TOE) framework and Institutional Theory, the research emp",
+   "url": "https://doi.org/10.1016/j.teler.2025.100260",
+   "date": "2025-10-15",
+   "type": "Academic paper",
+   "source": "Telematics and Informatics Reports",
+   "theme": "AI development & applications",
+   "country": "Ghana",
+   "authors": "Sampson Anomah",
+   "keywords": [
+    "assessing",
+    "institutional",
+    "readiness",
+    "capacity"
+   ],
+   "citation_count": 82,
+   "openalex_id": "https://openalex.org/W4415218238"
+  },
+  {
    "id": "b05c67a04f75",
    "title": "Tourism Inflow and Economic Growth in South Africa: The Role of Digital Inclusion",
    "desc": "The importance of digital inclusion in promoting economic growth remains widely debated, particularly in the light of its impact on the framework of tourism-economic growth. Growing support from the government, legislators, and civil society in South Africa highlights how vital it is to address digi",
@@ -12180,7 +12376,7 @@
     "role",
     "local"
    ],
-   "citation_count": 34,
+   "citation_count": 35,
    "openalex_id": "https://openalex.org/W4416377757"
   },
   {
@@ -13415,7 +13611,7 @@
     "intelligence",
     "literacy"
    ],
-   "citation_count": 37,
+   "citation_count": 38,
    "openalex_id": "https://openalex.org/W4412904744"
   },
   {
@@ -13713,7 +13909,7 @@
     "south",
     "universities"
    ],
-   "citation_count": 97,
+   "citation_count": 98,
    "openalex_id": "https://openalex.org/W4412618473"
   },
   {
@@ -14624,7 +14820,7 @@
     "intelligence",
     "academic"
    ],
-   "citation_count": 120,
+   "citation_count": 123,
    "openalex_id": "https://openalex.org/W4410427265"
   },
   {
@@ -15178,6 +15374,26 @@
    "openalex_id": "https://openalex.org/W4417507938"
   },
   {
+   "id": "7642aca94fd3",
+   "title": "Bridging the AI Divide: Advancing Language Equity and Data Governance for Generative AI in Africa",
+   "desc": "While the use of artificial intelligence (AI) technologies in Africa is growing, the disparities in use persist along various dimensions. This article aims to address how enabling governance frameworks can make large language models (LLMs) more inclusive through representation of low-resource langua",
+   "url": "https://doi.org/10.1093/9780198945215.003.0047",
+   "date": "2025-03-20",
+   "type": "Academic paper",
+   "source": "Oxford University Press eBooks",
+   "theme": "AI development & applications",
+   "country": "Multiple countries",
+   "authors": "Fola Adeleke",
+   "keywords": [
+    "bridging",
+    "divide",
+    "advancing",
+    "language"
+   ],
+   "citation_count": 2,
+   "openalex_id": "https://openalex.org/W4410044985"
+  },
+  {
    "id": "74959154a6b8",
    "title": "A framework for assessing cloud-computing readiness in Limpopo provincial hospitals",
    "desc": "Background: Organisational readiness for cloud-computing technology installation is crucial for improving healthcare service delivery. However, it is mostly unexplored in Limpopo provincial hospitals. Objectives: This study fills this gap by creating a framework for assessing organisational readines",
@@ -15352,7 +15568,7 @@
     "intelligence",
     "academic"
    ],
-   "citation_count": 105,
+   "citation_count": 106,
    "openalex_id": "https://openalex.org/W4408032852"
   },
   {
@@ -16681,7 +16897,7 @@
     "focused",
     "digital"
    ],
-   "citation_count": 53,
+   "citation_count": 54,
    "openalex_id": "https://openalex.org/W7140124413"
   },
   {
@@ -16898,7 +17114,7 @@
     "trends",
     "artificial"
    ],
-   "citation_count": 162
+   "citation_count": 163
   },
   {
    "id": "1191f10179e4",
@@ -17031,7 +17247,7 @@
     "intelligence",
     "towards"
    ],
-   "citation_count": 76
+   "citation_count": 77
   },
   {
    "id": "2792458c6353",
@@ -17050,7 +17266,7 @@
     "digital",
     "colonialism"
    ],
-   "citation_count": 102
+   "citation_count": 103
   },
   {
    "id": "5d3d776ee46f",
@@ -17164,7 +17380,7 @@
     "intelligence",
     "advance"
    ],
-   "citation_count": 24
+   "citation_count": 25
   },
   {
    "id": "e98c94beb4aa",
