@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31 05:22 UTC",
- "count": 884,
+ "updated": "2027-01-01 05:44 UTC",
+ "count": 891,
  "resources": [
   {
    "id": "cefe8ed8d25a",
    "title": "World Development Indicators (WDI)",
    "desc": "The World Bank's cross-country database of economic, social, environmental and development indicators, with comparable annual series for countries and aggregates, including digital-related measures.",
    "url": "https://databank.worldbank.org/source/world-development-indicators",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "type": "Dataset / Index",
    "source": "World Bank",
    "theme": "Data & indicators",
@@ -25,7 +25,7 @@
    "title": "ICT Development Index (IDI)",
    "desc": "ITU's index tracking countries' progress toward universal and meaningful connectivity, with the framework, methodology and country results for each edition.",
    "url": "https://www.itu.int/itu-d/reports/statistics/idi",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -42,7 +42,7 @@
    "title": "ITU DataHub",
    "desc": "ITU's portal for ICT statistics and country-level data, which can be explored and downloaded by indicator, country and time period.",
    "url": "https://datahub.itu.int/",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -58,7 +58,7 @@
    "title": "GSMA Mobile Connectivity Index",
    "desc": "Benchmarks the conditions that support mobile internet adoption and use, across infrastructure, affordability, consumer readiness, and content and services.",
    "url": "https://www.mobileconnectivityindex.com/",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "type": "Dataset / Index",
    "source": "GSMA",
    "theme": "Connectivity & telecoms",
@@ -77,7 +77,7 @@
    "title": "Afrobarometer Data and Publications",
    "desc": "Public-opinion survey data and publications from African countries, organised by survey round, country and topic.",
    "url": "https://www.afrobarometer.org/data",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "type": "Dataset / Index",
    "source": "Afrobarometer",
    "theme": "General",
@@ -89,6 +89,96 @@
     "publications"
    ],
    "manual": true
+  },
+  {
+   "id": "9911f8c435ae",
+   "title": "CBN gives banks till September 2027 to move transaction data home",
+   "desc": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed that domestic data centres have the capacity to",
+   "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027",
+   "date": "2026-12-31",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Data centres, cloud & compute",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "gives",
+    "banks",
+    "till",
+    "september"
+   ]
+  },
+  {
+   "id": "32d3e0ed490d",
+   "title": "Where African tech investors will put their money in 2027",
+   "desc": "Investors backed established startups in 2026, with fintech still claiming a larger share of the funding pool than most sectors. Over the first 11 months of 2026, African tech startups raised $3.28 billion—down 1.24% year on year from 2025, according to TechCabal Insights.",
+   "url": "https://techcabal.com/2026/12/31/african-tech-investment-trends-2027",
+   "date": "2026-12-31",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Innovation ecosystem & international cooperation",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "where",
+    "tech",
+    "investors",
+    "their"
+   ]
+  },
+  {
+   "id": "b35aab7614ce",
+   "title": "Your fintech account could automatically repay your bank loan in 2027",
+   "desc": "The Central Bank of Nigeria (CBN) wants payment service providers and neobanks to play a bigger role in recovering unpaid loans. This move could expand the reach of the country’s existing credit recovery infrastructure beyond traditional banks.",
+   "url": "https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery",
+   "date": "2026-12-31",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Nigeria",
+   "authors": "",
+   "keywords": [
+    "your",
+    "fintech",
+    "account",
+    "could"
+   ]
+  },
+  {
+   "id": "34be535bb23f",
+   "title": "Kenya wants to know what makes its mobile money market hard to compete in",
+   "desc": "The Competition Authority of Kenya will examine bundling, switching costs, infrastructure access and whether stablecoins compete with mobile wallets.",
+   "url": "https://techcabal.com/2026/12/31/kenya-mobile-money-competition-authority",
+   "date": "2026-12-31",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Kenya",
+   "authors": "",
+   "keywords": [
+    "kenya",
+    "wants",
+    "know",
+    "what"
+   ]
+  },
+  {
+   "id": "16364088803c",
+   "title": "Writing off African languages in AI repeats the mistake sceptics made about mobile money",
+   "desc": "Critics argue that African languages in AI belong only in academic research, not commercial products. Drawing lessons from M-Pesa, Wema Bank's voice banking, Spotify's local-language surge, Oluwole Fagbohun argues it is time to put a real price on them.",
+   "url": "https://techcabal.com/2026/12/31/african-language-ai-market-value-scale",
+   "date": "2026-12-31",
+   "type": "News",
+   "source": "TechCabal",
+   "theme": "AI development & applications",
+   "country": "Pan-African",
+   "authors": "",
+   "keywords": [
+    "writing",
+    "languages",
+    "repeats",
+    "mistake"
+   ]
   },
   {
    "id": "d90d8644d4bf",
@@ -2824,6 +2914,26 @@
    "openalex_id": "https://openalex.org/W7215939457"
   },
   {
+   "id": "edfb21d67195",
+   "title": "Towards Digital Road Asset Management (RAM) in Ethiopia: A BIM-Enabled Conceptual Framework",
+   "desc": "Road infrastructure is vital to Ethiopia’s economic development, yet road asset management (RAM) practices remain largely conventional, fragmented, and inefficient. This study investigates RAM practices, digital readiness, and challenges in Ethiopia and proposes a BIM-enabled conceptual framework to",
+   "url": "https://doi.org/10.3390/urbansci10100561",
+   "date": "2026-10-01",
+   "type": "Academic paper",
+   "source": "Urban Science",
+   "theme": "General",
+   "country": "Ethiopia",
+   "authors": "Tamiru Mengist Habtu, Walied A. Elsaigh, Innocent Musonda",
+   "keywords": [
+    "towards",
+    "digital",
+    "road",
+    "asset"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7215034734"
+  },
+  {
    "id": "9e1cd1068108",
    "title": "Africa’s data centers prompt water consumption fears",
    "desc": "Africa’s data centers prompt water consumption fears Semafor",
@@ -2877,7 +2987,8 @@
     "education",
     "status"
    ],
-   "citation_count": 27
+   "citation_count": 30,
+   "openalex_id": "https://openalex.org/W4413103620"
   },
   {
    "id": "e8503c6ad429",
@@ -5023,7 +5134,7 @@
     "generative",
     "artificial"
    ],
-   "citation_count": 111,
+   "citation_count": 112,
    "openalex_id": "https://openalex.org/W7167915571"
   },
   {
@@ -5656,7 +5767,7 @@
     "intelligence",
     "divide"
    ],
-   "citation_count": 4
+   "citation_count": 5
   },
   {
    "id": "4ec908694dfd",
@@ -5853,7 +5964,7 @@
     "commonwealth",
     "evaluating"
    ],
-   "citation_count": 1,
+   "citation_count": 2,
    "openalex_id": "https://openalex.org/W7163539409"
   },
   {
@@ -7688,7 +7799,7 @@
     "ethics",
     "artificial"
    ],
-   "citation_count": 3,
+   "citation_count": 5,
    "openalex_id": "https://openalex.org/W7154626373"
   },
   {
@@ -7748,7 +7859,7 @@
     "artificial",
     "intelligence"
    ],
-   "citation_count": 156,
+   "citation_count": 158,
    "openalex_id": "https://openalex.org/W7147106924"
   },
   {
@@ -8284,7 +8395,7 @@
     "plant",
     "classification"
    ],
-   "citation_count": 4,
+   "citation_count": 5,
    "openalex_id": "https://openalex.org/W7133202413"
   },
   {
@@ -8501,7 +8612,7 @@
     "smart",
     "grids"
    ],
-   "citation_count": 1,
+   "citation_count": 2,
    "openalex_id": "https://openalex.org/W7128950282"
   },
   {
@@ -10614,6 +10725,26 @@
    "openalex_id": "https://openalex.org/W7255069150"
   },
   {
+   "id": "f0c7d874317e",
+   "title": "Designing Autonomous Decision Loops for Cybersecurity, Banking, and Healthcare in Kenya and Africa: A Governance-First Conceptual Framework",
+   "desc": "African organizations are operating in increasingly complex and high-velocity digital environments characterized by mobile-first service delivery, persistent cyber threats, skills shortages, and rising regulatory expectations. Traditional human-centered decision-making models struggle to respond eff",
+   "url": "https://researchleap.com/designing-autonomous-decision-loops-for-cybersecurity-banking-and-healthcare-in-kenya-and-africa-a-governance-first-conceptual-framework",
+   "date": "2026-01-01",
+   "type": "Academic paper",
+   "source": "RePEc: Research Papers in Economics",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Kenya",
+   "authors": "Stanley Mwangi Chege, Mary Wainaina",
+   "keywords": [
+    "designing",
+    "autonomous",
+    "decision",
+    "loops"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7255352330"
+  },
+  {
    "id": "d4aa52919916",
    "title": "Artificial Intelligence and Peace Education in Africa: Potential and Challenges",
    "desc": "The study examines Artificial Intelligence and peace education in Africa: potential and challenges.The research utilized secondary sources of data. Transformative Learning Theory was used to guide the study. The empirical studies identify significant barriers to AI adoption in Africa, including low ",
@@ -10888,7 +11019,7 @@
     "health",
     "financial"
    ],
-   "citation_count": 2,
+   "citation_count": 3,
    "openalex_id": "https://openalex.org/W7118135456"
   },
   {
@@ -10928,7 +11059,7 @@
     "artificial",
     "intelligence"
    ],
-   "citation_count": 1,
+   "citation_count": 2,
    "openalex_id": "https://openalex.org/W7117427210"
   },
   {
@@ -11245,7 +11376,7 @@
     "higher",
     "education"
    ],
-   "citation_count": 68,
+   "citation_count": 70,
    "openalex_id": "https://openalex.org/W4417151498"
   },
   {
@@ -11341,7 +11472,7 @@
     "steering",
     "digital"
    ],
-   "citation_count": 26,
+   "citation_count": 28,
    "openalex_id": "https://openalex.org/W4416998114"
   },
   {
@@ -11698,7 +11829,7 @@
     "adoption",
     "higher"
    ],
-   "citation_count": 55,
+   "citation_count": 56,
    "openalex_id": "https://openalex.org/W4416336985"
   },
   {
@@ -12376,7 +12507,7 @@
     "role",
     "local"
    ],
-   "citation_count": 35,
+   "citation_count": 37,
    "openalex_id": "https://openalex.org/W4416377757"
   },
   {
@@ -12974,7 +13105,7 @@
     "artificial",
     "intelligence"
    ],
-   "citation_count": 26,
+   "citation_count": 27,
    "openalex_id": "https://openalex.org/W4414232095"
   },
   {
@@ -13094,7 +13225,7 @@
     "science",
     "research"
    ],
-   "citation_count": 0,
+   "citation_count": 1,
    "openalex_id": "https://openalex.org/W4413906588"
   },
   {
@@ -13611,7 +13742,7 @@
     "intelligence",
     "literacy"
    ],
-   "citation_count": 38,
+   "citation_count": 39,
    "openalex_id": "https://openalex.org/W4412904744"
   },
   {
@@ -13949,7 +14080,7 @@
     "higher",
     "education"
    ],
-   "citation_count": 25,
+   "citation_count": 26,
    "openalex_id": "https://openalex.org/W7128225780"
   },
   {
@@ -14427,7 +14558,7 @@
     "divide",
     "exploring"
    ],
-   "citation_count": 196,
+   "citation_count": 197,
    "openalex_id": "https://openalex.org/W4411152050"
   },
   {
@@ -14565,7 +14696,7 @@
     "language",
     "models"
    ],
-   "citation_count": 38
+   "citation_count": 40
   },
   {
    "id": "31c51c0af8ec",
@@ -14624,7 +14755,7 @@
     "innovations",
     "saharan"
    ],
-   "citation_count": 50,
+   "citation_count": 51,
    "openalex_id": "https://openalex.org/W4411680707"
   },
   {
@@ -14782,7 +14913,7 @@
     "role",
     "ubuntu"
    ],
-   "citation_count": 93,
+   "citation_count": 95,
    "openalex_id": "https://openalex.org/W4410427082"
   },
   {
@@ -14820,7 +14951,7 @@
     "intelligence",
     "academic"
    ],
-   "citation_count": 123,
+   "citation_count": 124,
    "openalex_id": "https://openalex.org/W4410427265"
   },
   {
@@ -14899,7 +15030,7 @@
     "evangelists",
     "rwanda"
    ],
-   "citation_count": 10
+   "citation_count": 12
   },
   {
    "id": "a8067029a349",
@@ -15429,7 +15560,7 @@
     "financial",
     "technology"
    ],
-   "citation_count": 31,
+   "citation_count": 32,
    "openalex_id": "https://openalex.org/W4408118796"
   },
   {
@@ -17114,7 +17245,7 @@
     "trends",
     "artificial"
    ],
-   "citation_count": 163
+   "citation_count": 164
   },
   {
    "id": "1191f10179e4",
@@ -17247,7 +17378,7 @@
     "intelligence",
     "towards"
    ],
-   "citation_count": 77
+   "citation_count": 78
   },
   {
    "id": "2792458c6353",
@@ -17266,7 +17397,7 @@
     "digital",
     "colonialism"
    ],
-   "citation_count": 103
+   "citation_count": 105
   },
   {
    "id": "5d3d776ee46f",
@@ -17342,7 +17473,7 @@
     "tool",
     "address"
    ],
-   "citation_count": 74
+   "citation_count": 75
   },
   {
    "id": "c809d4eacd76",
@@ -17399,7 +17530,7 @@
     "policy",
     "developing"
    ],
-   "citation_count": 56
+   "citation_count": 57
   },
   {
    "id": "d58ae36b77ff",
