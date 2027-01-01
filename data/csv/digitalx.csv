@@ -3205,7 +3205,7 @@ BFA,2017,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격
 BFA,2018,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-8.499,%p (연구원 계산),ITU_DH
 BFA,2019,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),17.648,%p (연구원 계산),ITU_DH
 BFA,2020,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),13.947,%p (연구원 계산),ITU_DH
-BFA,2021,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),18.448,%p (연구원 계산),ITU_DH
+BFA,2021,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),22.591,%p (연구원 계산),ITU_DH
 BFA,2022,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),13.991,%p (연구원 계산),ITU_DH
 BFA,2023,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),17.029,%p (연구원 계산),ITU_DH
 BFA,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),35.447,%p (연구원 계산),ITU_DH
@@ -3363,7 +3363,7 @@ GMB,2019,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격
 GMB,2020,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),13.989,%p (연구원 계산),ITU_DH
 GMB,2021,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),13.327,%p (연구원 계산),ITU_DH
 GMB,2022,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),11.775,%p (연구원 계산),ITU_DH
-GMB,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),20.406,%p (연구원 계산),ITU_DH
+GMB,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),12.8,%p (연구원 계산),ITU_DH
 GNB,2014,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-3.32,%p (연구원 계산),ITU_DH
 GNB,2015,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-6.1,%p (연구원 계산),ITU_DH
 GNB,2021,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-0.352,%p (연구원 계산),ITU_DH
@@ -3425,7 +3425,7 @@ MAR,2020,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격
 MAR,2021,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),10.92,%p (연구원 계산),ITU_DH
 MAR,2022,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),9.5,%p (연구원 계산),ITU_DH
 MAR,2023,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),8.7,%p (연구원 계산),ITU_DH
-MAR,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),8.6,%p (연구원 계산),ITU_DH
+MAR,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),8.619,%p (연구원 계산),ITU_DH
 MDG,2015,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),16.826,%p (연구원 계산),ITU_DH
 MDG,2016,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),18.366,%p (연구원 계산),ITU_DH
 MDG,2017,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),18.604,%p (연구원 계산),ITU_DH
@@ -3540,7 +3540,7 @@ SEN,2020,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격
 SEN,2021,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),28.01,%p (연구원 계산),ITU_DH
 SEN,2022,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),38.572,%p (연구원 계산),ITU_DH
 SEN,2023,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),38.313,%p (연구원 계산),ITU_DH
-SEN,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),37.382,%p (연구원 계산),ITU_DH
+SEN,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),35.243,%p (연구원 계산),ITU_DH
 SLE,2015,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-6.344,%p (연구원 계산),ITU_DH
 SLE,2016,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-7.68,%p (연구원 계산),ITU_DH
 SLE,2017,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-9.297,%p (연구원 계산),ITU_DH
@@ -3625,6 +3625,7 @@ TUN,2019,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격
 TUN,2020,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),26.444,%p (연구원 계산),ITU_DH
 TUN,2021,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),26.684,%p (연구원 계산),ITU_DH
 TUN,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),22.5,%p (연구원 계산),ITU_DH
+TUN,2025,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),21.3,%p (연구원 계산),ITU_DH
 TZA,2012,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),1.39,%p (연구원 계산),ITU_DH
 TZA,2013,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),8.36,%p (연구원 계산),ITU_DH
 TZA,2014,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),18.0,%p (연구원 계산),ITU_DH
@@ -3668,12 +3669,8 @@ ZMB,2015,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격
 ZMB,2016,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-4.53,%p (연구원 계산),ITU_DH
 ZMB,2017,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),31.21,%p (연구원 계산),ITU_DH
 ZMB,2018,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),29.11,%p (연구원 계산),ITU_DH
-ZMB,2019,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),34.628,%p (연구원 계산),ITU_DH
-ZMB,2020,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),42.754,%p (연구원 계산),ITU_DH
-ZMB,2021,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),76.378,%p (연구원 계산),ITU_DH
-ZMB,2022,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),76.2,%p (연구원 계산),ITU_DH
-ZMB,2023,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),74.749,%p (연구원 계산),ITU_DH
-ZMB,2024,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),74.099,%p (연구원 계산),ITU_DH
+ZMB,2022,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),66.0,%p (연구원 계산),ITU_DH
+ZMB,2025,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),61.5,%p (연구원 계산),ITU_DH
 ZWE,2014,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-14.365,%p (연구원 계산),ITU_DH
 ZWE,2015,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-11.743,%p (연구원 계산),ITU_DH
 ZWE,2016,접근성 격차,IAS.ITU.GAP.USAGE,4G 커버리지 대비 미이용 격차 (4G 커버리지−인터넷 이용률),-0.48,%p (연구원 계산),ITU_DH
@@ -3710,6 +3707,7 @@ AGO,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,44.387,per 100 peop
 AGO,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,66.601,per 100 people,ITU
 AGO,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,70.052,per 100 people,ITU
 AGO,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,69.704,per 100 people,ITU
+AGO,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,72.747,per 100 people,ITU
 BDI,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.252,per 100 people,ITU
 BDI,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.504,per 100 people,ITU
 BDI,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.762,per 100 people,ITU
@@ -3734,6 +3732,8 @@ BDI,2020,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,52.557,per 100 peop
 BDI,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,59.701,per 100 people,ITU
 BDI,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,56.26,per 100 people,ITU
 BDI,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,63.163,per 100 people,ITU
+BDI,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,60.317,per 100 people,ITU
+BDI,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,57.092,per 100 people,ITU
 BEN,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.768,per 100 people,ITU
 BEN,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.679,per 100 people,ITU
 BEN,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,2.85,per 100 people,ITU
@@ -3759,6 +3759,7 @@ BEN,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,94.918,per 100 peop
 BEN,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,105.745,per 100 people,ITU
 BEN,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,116.036,per 100 people,ITU
 BEN,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,125.941,per 100 people,ITU
+BEN,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,122.71,per 100 people,ITU
 BFA,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.212,per 100 people,ITU
 BFA,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.62,per 100 people,ITU
 BFA,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.875,per 100 people,ITU
@@ -3784,6 +3785,7 @@ BFA,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,112.198,per 100 peo
 BFA,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,113.996,per 100 people,ITU
 BFA,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,116.163,per 100 people,ITU
 BFA,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,116.59,per 100 people,ITU
+BFA,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,122.69,per 100 people,ITU
 BWA,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,13.246,per 100 people,ITU
 BWA,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,19.405,per 100 people,ITU
 BWA,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,19.044,per 100 people,ITU
@@ -3809,6 +3811,7 @@ BWA,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,173.252,per 100 peo
 BWA,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,178.205,per 100 people,ITU
 BWA,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,179.027,per 100 people,ITU
 BWA,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,164.0,per 100 people,ITU
+BWA,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,177.212,per 100 people,ITU
 CAF,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.13,per 100 people,ITU
 CAF,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.281,per 100 people,ITU
 CAF,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.315,per 100 people,ITU
@@ -3857,6 +3860,7 @@ CIV,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,150.344,per 100 peo
 CIV,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,161.232,per 100 people,ITU
 CIV,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,171.989,per 100 people,ITU
 CIV,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,183.876,per 100 people,ITU
+CIV,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,185.668,per 100 people,ITU
 CMR,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.693,per 100 people,ITU
 CMR,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,2.726,per 100 people,ITU
 CMR,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,4.461,per 100 people,ITU
@@ -3882,6 +3886,7 @@ CMR,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,80.808,per 100 peop
 CMR,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,89.827,per 100 people,ITU
 CMR,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,96.482,per 100 people,ITU
 CMR,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,108.213,per 100 people,ITU
+CMR,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,133.649,per 100 people,ITU
 COD,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.03,per 100 people,ITU
 COD,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.288,per 100 people,ITU
 COD,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.042,per 100 people,ITU
@@ -3907,6 +3912,7 @@ COD,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,47.288,per 100 peop
 COD,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,48.677,per 100 people,ITU
 COD,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,53.189,per 100 people,ITU
 COD,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,58.532,per 100 people,ITU
+COD,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,65.521,per 100 people,ITU
 COG,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,2.221,per 100 people,ITU
 COG,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,4.584,per 100 people,ITU
 COG,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,6.619,per 100 people,ITU
@@ -3932,6 +3938,7 @@ COG,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,95.861,per 100 peop
 COG,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,93.626,per 100 people,ITU
 COG,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,94.872,per 100 people,ITU
 COG,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,95.532,per 100 people,ITU
+COG,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,96.107,per 100 people,ITU
 COM,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.0,per 100 people,ITU
 COM,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.0,per 100 people,ITU
 COM,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.0,per 100 people,ITU
@@ -3981,6 +3988,7 @@ CPV,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,114.231,per 100 peo
 CPV,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,113.247,per 100 people,ITU
 CPV,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,113.023,per 100 people,ITU
 CPV,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,111.841,per 100 people,ITU
+CPV,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,112.518,per 100 people,ITU
 DJI,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.031,per 100 people,ITU
 DJI,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.389,per 100 people,ITU
 DJI,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.885,per 100 people,ITU
@@ -4030,6 +4038,7 @@ DZA,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,105.037,per 100 peo
 DZA,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,107.787,per 100 people,ITU
 DZA,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,111.606,per 100 people,ITU
 DZA,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,115.457,per 100 people,ITU
+DZA,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,113.306,per 100 people,ITU
 EGY,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.861,per 100 people,ITU
 EGY,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,3.742,per 100 people,ITU
 EGY,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,5.896,per 100 people,ITU
@@ -4055,6 +4064,7 @@ EGY,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,84.087,per 100 peop
 EGY,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,90.679,per 100 people,ITU
 EGY,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,92.826,per 100 people,ITU
 EGY,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,97.13,per 100 people,ITU
+EGY,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,103.968,per 100 people,ITU
 ERI,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.0,per 100 people,ITU
 ERI,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.0,per 100 people,ITU
 ERI,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.0,per 100 people,ITU
@@ -4101,6 +4111,7 @@ ETH,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,52.809,per 100 peop
 ETH,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,56.964,per 100 people,ITU
 ETH,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,59.875,per 100 people,ITU
 ETH,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,65.083,per 100 people,ITU
+ETH,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,59.995,per 100 people,ITU
 GAB,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,9.408,per 100 people,ITU
 GAB,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,11.454,per 100 people,ITU
 GAB,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,20.763,per 100 people,ITU
@@ -4151,6 +4162,7 @@ GHA,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,124.403,per 100 peo
 GHA,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,120.803,per 100 people,ITU
 GHA,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,98.806,per 100 people,ITU
 GHA,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,113.648,per 100 people,ITU
+GHA,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,122.267,per 100 people,ITU
 GIN,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.5,per 100 people,ITU
 GIN,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.652,per 100 people,ITU
 GIN,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.046,per 100 people,ITU
@@ -4224,6 +4236,7 @@ GNB,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,108.63,per 100 peop
 GNB,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,125.935,per 100 people,ITU
 GNB,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,128.111,per 100 people,ITU
 GNB,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,147.198,per 100 people,ITU
+GNB,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,131.266,per 100 people,ITU
 GNQ,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.711,per 100 people,ITU
 GNQ,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,2.0,per 100 people,ITU
 GNQ,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,4.01,per 100 people,ITU
@@ -4272,6 +4285,7 @@ KEN,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,122.298,per 100 peo
 KEN,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,121.169,per 100 people,ITU
 KEN,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,120.612,per 100 people,ITU
 KEN,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,126.478,per 100 people,ITU
+KEN,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,136.254,per 100 people,ITU
 LBR,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.051,per 100 people,ITU
 LBR,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.066,per 100 people,ITU
 LBR,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.162,per 100 people,ITU
@@ -4292,8 +4306,11 @@ LBR,2016,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,65.544,per 100 peop
 LBR,2017,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,54.858,per 100 people,ITU
 LBR,2019,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,38.404,per 100 people,ITU
 LBR,2020,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,32.1,per 100 people,ITU
-LBR,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,31.43,per 100 people,ITU
-LBR,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,32.064,per 100 people,ITU
+LBR,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,68.944,per 100 people,ITU
+LBR,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,82.844,per 100 people,ITU
+LBR,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,86.439,per 100 people,ITU
+LBR,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,92.348,per 100 people,ITU
+LBR,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,99.116,per 100 people,ITU
 LBY,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.754,per 100 people,ITU
 LBY,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.925,per 100 people,ITU
 LBY,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.271,per 100 people,ITU
@@ -4316,6 +4333,7 @@ LBY,2019,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,164.004,per 100 peo
 LBY,2020,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,164.987,per 100 people,ITU
 LBY,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,195.118,per 100 people,ITU
 LBY,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,192.973,per 100 people,ITU
+LBY,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,210.627,per 100 people,ITU
 LSO,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.078,per 100 people,ITU
 LSO,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,2.849,per 100 people,ITU
 LSO,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,6.916,per 100 people,ITU
@@ -4365,7 +4383,8 @@ MAR,2020,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,135.088,per 100 peo
 MAR,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,138.911,per 100 people,ITU
 MAR,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,141.87,per 100 people,ITU
 MAR,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,148.155,per 100 people,ITU
-MAR,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,153.057,per 100 people,ITU
+MAR,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,153.058,per 100 people,ITU
+MAR,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,153.947,per 100 people,ITU
 MDG,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.382,per 100 people,ITU
 MDG,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.866,per 100 people,ITU
 MDG,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.929,per 100 people,ITU
@@ -4438,6 +4457,7 @@ MOZ,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,43.164,per 100 peop
 MOZ,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,45.818,per 100 people,ITU
 MOZ,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,47.5,per 100 people,ITU
 MOZ,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,49.505,per 100 people,ITU
+MOZ,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,83.57,per 100 people,ITU
 MRT,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.585,per 100 people,ITU
 MRT,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,4.124,per 100 people,ITU
 MRT,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,9.028,per 100 people,ITU
@@ -4463,6 +4483,7 @@ MRT,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,137.54,per 100 peop
 MRT,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,109.884,per 100 people,ITU
 MRT,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,90.772,per 100 people,ITU
 MRT,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,92.075,per 100 people,ITU
+MRT,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,92.445,per 100 people,ITU
 MUS,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,14.795,per 100 people,ITU
 MUS,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,22.224,per 100 people,ITU
 MUS,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,28.161,per 100 people,ITU
@@ -4488,6 +4509,7 @@ MUS,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,154.053,per 100 peo
 MUS,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,164.309,per 100 people,ITU
 MUS,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,165.258,per 100 people,ITU
 MUS,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,172.684,per 100 people,ITU
+MUS,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,169.947,per 100 people,ITU
 MWI,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.433,per 100 people,ITU
 MWI,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.481,per 100 people,ITU
 MWI,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.724,per 100 people,ITU
@@ -4513,6 +4535,7 @@ MWI,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,59.56,per 100 peopl
 MWI,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,59.65,per 100 people,ITU
 MWI,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,61.087,per 100 people,ITU
 MWI,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,69.261,per 100 people,ITU
+MWI,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,75.293,per 100 people,ITU
 NAM,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,4.509,per 100 people,ITU
 NAM,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,5.74,per 100 people,ITU
 NAM,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,7.937,per 100 people,ITU
@@ -4538,6 +4561,7 @@ NAM,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,103.727,per 100 peo
 NAM,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,100.558,per 100 people,ITU
 NAM,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,87.676,per 100 people,ITU
 NAM,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,85.165,per 100 people,ITU
+NAM,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,90.16,per 100 people,ITU
 NER,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.018,per 100 people,ITU
 NER,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.018,per 100 people,ITU
 NER,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.466,per 100 people,ITU
@@ -4587,6 +4611,7 @@ NGA,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,89.292,per 100 peop
 NGA,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,99.585,per 100 people,ITU
 NGA,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,98.477,per 100 people,ITU
 NGA,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,70.762,per 100 people,ITU
+NGA,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,75.533,per 100 people,ITU
 RWA,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.475,per 100 people,ITU
 RWA,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.784,per 100 people,ITU
 RWA,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.981,per 100 people,ITU
@@ -4612,6 +4637,7 @@ RWA,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,81.638,per 100 peop
 RWA,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,80.595,per 100 people,ITU
 RWA,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,91.462,per 100 people,ITU
 RWA,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,93.201,per 100 people,ITU
+RWA,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,93.936,per 100 people,ITU
 SDN,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.083,per 100 people,ITU
 SDN,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.364,per 100 people,ITU
 SDN,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.653,per 100 people,ITU
@@ -4704,6 +4730,8 @@ SOM,2020,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,53.113,per 100 peop
 SOM,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,51.206,per 100 people,ITU
 SOM,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,49.68,per 100 people,ITU
 SOM,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,53.958,per 100 people,ITU
+SOM,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,56.587,per 100 people,ITU
+SOM,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,59.056,per 100 people,ITU
 SSD,2010,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,15.391,per 100 people,ITU
 SSD,2011,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,17.496,per 100 people,ITU
 SSD,2012,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,21.383,per 100 people,ITU
@@ -4717,6 +4745,8 @@ SSD,2019,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,21.317,per 100 peop
 SSD,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,30.151,per 100 people,ITU
 SSD,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,48.489,per 100 people,ITU
 SSD,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,46.615,per 100 people,ITU
+SSD,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,47.836,per 100 people,ITU
+SSD,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,57.246,per 100 people,ITU
 STP,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.0,per 100 people,ITU
 STP,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.0,per 100 people,ITU
 STP,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.321,per 100 people,ITU
@@ -4742,6 +4772,7 @@ STP,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,85.258,per 100 peop
 STP,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,86.778,per 100 people,ITU
 STP,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,63.454,per 100 people,ITU
 STP,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,62.437,per 100 people,ITU
+STP,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,63.481,per 100 people,ITU
 SWZ,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,3.169,per 100 people,ITU
 SWZ,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,5.233,per 100 people,ITU
 SWZ,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,6.418,per 100 people,ITU
@@ -4767,6 +4798,7 @@ SWZ,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,118.627,per 100 peo
 SWZ,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,121.492,per 100 people,ITU
 SWZ,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,128.399,per 100 people,ITU
 SWZ,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,139.833,per 100 people,ITU
+SWZ,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,134.131,per 100 people,ITU
 SYC,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,31.159,per 100 people,ITU
 SYC,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,43.357,per 100 people,ITU
 SYC,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,52.099,per 100 people,ITU
@@ -4792,6 +4824,7 @@ SYC,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,149.479,per 100 peo
 SYC,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,163.43,per 100 people,ITU
 SYC,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,129.244,per 100 people,ITU
 SYC,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,125.617,per 100 people,ITU
+SYC,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,128.669,per 100 people,ITU
 TCD,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.065,per 100 people,ITU
 TCD,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.25,per 100 people,ITU
 TCD,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.375,per 100 people,ITU
@@ -4817,31 +4850,32 @@ TCD,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,58.032,per 100 peop
 TCD,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,65.438,per 100 people,ITU
 TCD,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,70.187,per 100 people,ITU
 TCD,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,72.929,per 100 people,ITU
-TGO,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.973,per 100 people,ITU
-TGO,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.8,per 100 people,ITU
-TGO,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,3.051,per 100 people,ITU
-TGO,2003,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,4.388,per 100 people,ITU
-TGO,2004,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,5.838,per 100 people,ITU
-TGO,2005,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,7.419,per 100 people,ITU
-TGO,2006,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,11.779,per 100 people,ITU
-TGO,2007,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,19.235,per 100 people,ITU
-TGO,2008,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,24.33,per 100 people,ITU
-TGO,2009,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,33.385,per 100 people,ITU
-TGO,2010,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,38.652,per 100 people,ITU
-TGO,2011,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,38.97,per 100 people,ITU
-TGO,2012,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,46.646,per 100 people,ITU
-TGO,2013,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,58.514,per 100 people,ITU
-TGO,2014,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,60.437,per 100 people,ITU
-TGO,2015,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,63.357,per 100 people,ITU
-TGO,2016,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,70.059,per 100 people,ITU
-TGO,2017,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,75.336,per 100 people,ITU
-TGO,2018,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,74.4,per 100 people,ITU
-TGO,2019,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,73.722,per 100 people,ITU
-TGO,2020,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,75.164,per 100 people,ITU
-TGO,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,70.45,per 100 people,ITU
-TGO,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,72.215,per 100 people,ITU
-TGO,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,75.791,per 100 people,ITU
-TGO,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,80.804,per 100 people,ITU
+TGO,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.058,per 100 people,ITU
+TGO,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.961,per 100 people,ITU
+TGO,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,3.326,per 100 people,ITU
+TGO,2003,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,4.787,per 100 people,ITU
+TGO,2004,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,6.372,per 100 people,ITU
+TGO,2005,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,8.115,per 100 people,ITU
+TGO,2006,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,12.914,per 100 people,ITU
+TGO,2007,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,21.042,per 100 people,ITU
+TGO,2008,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,26.533,per 100 people,ITU
+TGO,2009,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,36.261,per 100 people,ITU
+TGO,2010,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,41.772,per 100 people,ITU
+TGO,2011,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,41.972,per 100 people,ITU
+TGO,2012,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,50.343,per 100 people,ITU
+TGO,2013,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,63.361,per 100 people,ITU
+TGO,2014,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,65.741,per 100 people,ITU
+TGO,2015,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,69.304,per 100 people,ITU
+TGO,2016,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,77.136,per 100 people,ITU
+TGO,2017,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,83.556,per 100 people,ITU
+TGO,2018,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,83.21,per 100 people,ITU
+TGO,2019,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,82.835,per 100 people,ITU
+TGO,2020,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,84.545,per 100 people,ITU
+TGO,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,79.493,per 100 people,ITU
+TGO,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,82.011,per 100 people,ITU
+TGO,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,86.704,per 100 people,ITU
+TGO,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,92.473,per 100 people,ITU
+TGO,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,107.989,per 100 people,ITU
 TUN,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.22,per 100 people,ITU
 TUN,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,3.943,per 100 people,ITU
 TUN,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,5.76,per 100 people,ITU
@@ -4867,6 +4901,7 @@ TUN,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,129.846,per 100 peo
 TUN,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,131.875,per 100 people,ITU
 TUN,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,132.654,per 100 people,ITU
 TUN,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,117.607,per 100 people,ITU
+TUN,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,121.773,per 100 people,ITU
 TZA,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.323,per 100 people,ITU
 TZA,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.783,per 100 people,ITU
 TZA,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.68,per 100 people,ITU
@@ -4892,6 +4927,7 @@ TZA,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,86.016,per 100 peop
 TZA,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,93.016,per 100 people,ITU
 TZA,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,105.4,per 100 people,ITU
 TZA,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,126.559,per 100 people,ITU
+TZA,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,149.818,per 100 people,ITU
 UGA,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.529,per 100 people,ITU
 UGA,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.146,per 100 people,ITU
 UGA,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.54,per 100 people,ITU
@@ -4917,6 +4953,7 @@ UGA,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,65.622,per 100 peop
 UGA,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,70.14,per 100 people,ITU
 UGA,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,76.297,per 100 people,ITU
 UGA,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,83.165,per 100 people,ITU
+UGA,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,91.628,per 100 people,ITU
 ZAF,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,17.682,per 100 people,ITU
 ZAF,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,22.678,per 100 people,ITU
 ZAF,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,28.534,per 100 people,ITU
@@ -4942,6 +4979,7 @@ ZAF,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,163.128,per 100 peo
 ZAF,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,160.729,per 100 people,ITU
 ZAF,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,171.509,per 100 people,ITU
 ZAF,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,179.336,per 100 people,ITU
+ZAF,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,181.191,per 100 people,ITU
 ZMB,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,0.987,per 100 people,ITU
 ZMB,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.174,per 100 people,ITU
 ZMB,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,1.306,per 100 people,ITU
@@ -4967,6 +5005,7 @@ ZMB,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,103.283,per 100 peo
 ZMB,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,98.437,per 100 people,ITU
 ZMB,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,102.062,per 100 people,ITU
 ZMB,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,108.705,per 100 people,ITU
+ZMB,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,119.596,per 100 people,ITU
 ZWE,2000,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,2.24,per 100 people,ITU
 ZWE,2001,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,2.623,per 100 people,ITU
 ZWE,2002,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,2.803,per 100 people,ITU
@@ -4992,6 +5031,7 @@ ZWE,2021,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,90.254,per 100 peop
 ZWE,2022,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,88.996,per 100 people,ITU
 ZWE,2023,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,91.634,per 100 people,ITU
 ZWE,2024,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,94.245,per 100 people,ITU
+ZWE,2025,인프라,IT.CEL.SETS.P2,이동통신 가입 건수,98.986,per 100 people,ITU
 AGO,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.037,per 100 people,ITU
 AGO,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.056,per 100 people,ITU
 AGO,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.074,per 100 people,ITU
@@ -5011,6 +5051,7 @@ AGO,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.391,
 AGO,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.387,per 100 people,ITU
 AGO,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.374,per 100 people,ITU
 AGO,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.363,per 100 people,ITU
+AGO,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.378,per 100 people,ITU
 BDI,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 BDI,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 BDI,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.004,per 100 people,ITU
@@ -5027,6 +5068,8 @@ BDI,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.034,
 BDI,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.03,per 100 people,ITU
 BDI,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.03,per 100 people,ITU
 BDI,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.02,per 100 people,ITU
+BDI,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.022,per 100 people,ITU
+BDI,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.045,per 100 people,ITU
 BEN,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 BEN,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 BEN,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
@@ -5050,6 +5093,7 @@ BEN,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.154,
 BEN,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.153,per 100 people,ITU
 BEN,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.171,per 100 people,ITU
 BEN,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.277,per 100 people,ITU
+BEN,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.714,per 100 people,ITU
 BFA,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 BFA,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
 BFA,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
@@ -5072,7 +5116,8 @@ BFA,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.065,
 BFA,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.074,per 100 people,ITU
 BFA,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.214,per 100 people,ITU
 BFA,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.459,per 100 people,ITU
-BFA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.851,per 100 people,ITU
+BFA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.852,per 100 people,ITU
+BFA,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.234,per 100 people,ITU
 BWA,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.087,per 100 people,ITU
 BWA,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.096,per 100 people,ITU
 BWA,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.185,per 100 people,ITU
@@ -5093,6 +5138,7 @@ BWA,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,5.548,
 BWA,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,4.532,per 100 people,ITU
 BWA,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,6.165,per 100 people,ITU
 BWA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,7.441,per 100 people,ITU
+BWA,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,8.209,per 100 people,ITU
 CAF,2011,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.018,per 100 people,ITU
 CAF,2012,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.013,per 100 people,ITU
 CAF,2015,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.04,per 100 people,ITU
@@ -5121,7 +5167,8 @@ CIV,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.904,
 CIV,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.13,per 100 people,ITU
 CIV,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.252,per 100 people,ITU
 CIV,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.363,per 100 people,ITU
-CIV,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.602,per 100 people,ITU
+CIV,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.606,per 100 people,ITU
+CIV,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.313,per 100 people,ITU
 CMR,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
 CMR,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 CMR,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.004,per 100 people,ITU
@@ -5153,6 +5200,7 @@ COD,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.031,
 COD,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.032,per 100 people,ITU
 COD,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.022,per 100 people,ITU
 COD,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.032,per 100 people,ITU
+COD,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.064,per 100 people,ITU
 COG,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.003,per 100 people,ITU
 COG,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
 COG,2011,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.028,per 100 people,ITU
@@ -5202,6 +5250,7 @@ CPV,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,5.91,p
 CPV,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,6.568,per 100 people,ITU
 CPV,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,7.23,per 100 people,ITU
 CPV,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,8.305,per 100 people,ITU
+CPV,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,9.36,per 100 people,ITU
 DJI,2000,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
 DJI,2001,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
 DJI,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
@@ -5246,6 +5295,7 @@ DZA,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,9.332,
 DZA,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,10.352,per 100 people,ITU
 DZA,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,12.009,per 100 people,ITU
 DZA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,13.317,per 100 people,ITU
+DZA,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,14.512,per 100 people,ITU
 EGY,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.067,per 100 people,ITU
 EGY,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.07,per 100 people,ITU
 EGY,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.1,per 100 people,ITU
@@ -5269,6 +5319,7 @@ EGY,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,9.766,
 EGY,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,10.683,per 100 people,ITU
 EGY,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,10.864,per 100 people,ITU
 EGY,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,11.687,per 100 people,ITU
+EGY,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,12.512,per 100 people,ITU
 ERI,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 ERI,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 ERI,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.004,per 100 people,ITU
@@ -5304,6 +5355,7 @@ ETH,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.399,
 ETH,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.452,per 100 people,ITU
 ETH,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.535,per 100 people,ITU
 ETH,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.594,per 100 people,ITU
+ETH,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.639,per 100 people,ITU
 GAB,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.012,per 100 people,ITU
 GAB,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.046,per 100 people,ITU
 GAB,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.105,per 100 people,ITU
@@ -5347,6 +5399,7 @@ GHA,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.352,
 GHA,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.625,per 100 people,ITU
 GHA,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.555,per 100 people,ITU
 GHA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.665,per 100 people,ITU
+GHA,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.812,per 100 people,ITU
 GIN,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.005,per 100 people,ITU
 GIN,2011,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
 GIN,2012,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
@@ -5395,6 +5448,7 @@ GNB,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.16,p
 GNB,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.219,per 100 people,ITU
 GNB,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.31,per 100 people,ITU
 GNB,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.386,per 100 people,ITU
+GNB,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.402,per 100 people,ITU
 GNQ,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.019,per 100 people,ITU
 GNQ,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.018,per 100 people,ITU
 GNQ,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.017,per 100 people,ITU
@@ -5432,7 +5486,8 @@ KEN,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.291,
 KEN,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.483,per 100 people,ITU
 KEN,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.476,per 100 people,ITU
 KEN,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.389,per 100 people,ITU
-KEN,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.044,per 100 people,ITU
+KEN,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.012,per 100 people,ITU
+KEN,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,4.213,per 100 people,ITU
 LBR,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.003,per 100 people,ITU
 LBR,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.004,per 100 people,ITU
 LBR,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.005,per 100 people,ITU
@@ -5443,10 +5498,11 @@ LBR,2014,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.131,
 LBR,2015,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.15,per 100 people,ITU
 LBR,2016,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.168,per 100 people,ITU
 LBR,2017,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.186,per 100 people,ITU
-LBR,2019,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.218,per 100 people,ITU
-LBR,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.252,per 100 people,ITU
-LBR,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.247,per 100 people,ITU
-LBR,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.275,per 100 people,ITU
+LBR,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.041,per 100 people,ITU
+LBR,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.015,per 100 people,ITU
+LBR,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.062,per 100 people,ITU
+LBR,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.026,per 100 people,ITU
+LBR,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.022,per 100 people,ITU
 LBY,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.742,per 100 people,ITU
 LBY,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.99,per 100 people,ITU
 LBY,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.12,per 100 people,ITU
@@ -5461,6 +5517,8 @@ LBY,2019,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,4.575,
 LBY,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,4.712,per 100 people,ITU
 LBY,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,4.653,per 100 people,ITU
 LBY,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,4.518,per 100 people,ITU
+LBY,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
+LBY,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,17.904,per 100 people,ITU
 LSO,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
 LSO,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 LSO,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
@@ -5503,7 +5561,8 @@ MAR,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,5.747,
 MAR,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,6.146,per 100 people,ITU
 MAR,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,6.472,per 100 people,ITU
 MAR,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,7.022,per 100 people,ITU
-MAR,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,7.303,per 100 people,ITU
+MAR,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,7.419,per 100 people,ITU
+MAR,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,7.778,per 100 people,ITU
 MDG,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.007,per 100 people,ITU
 MDG,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.012,per 100 people,ITU
 MDG,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.017,per 100 people,ITU
@@ -5557,6 +5616,7 @@ MOZ,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.207,
 MOZ,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.198,per 100 people,ITU
 MOZ,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.149,per 100 people,ITU
 MOZ,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.142,per 100 people,ITU
+MOZ,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.137,per 100 people,ITU
 MRT,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
 MRT,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.032,per 100 people,ITU
 MRT,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.129,per 100 people,ITU
@@ -5577,6 +5637,7 @@ MRT,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.406,
 MRT,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.415,per 100 people,ITU
 MRT,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.59,per 100 people,ITU
 MRT,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.947,per 100 people,ITU
+MRT,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.544,per 100 people,ITU
 MUS,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.023,per 100 people,ITU
 MUS,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.095,per 100 people,ITU
 MUS,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.205,per 100 people,ITU
@@ -5600,6 +5661,7 @@ MUS,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,25.703
 MUS,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,26.196,per 100 people,ITU
 MUS,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,26.908,per 100 people,ITU
 MUS,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,27.974,per 100 people,ITU
+MUS,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,28.07,per 100 people,ITU
 MWI,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
 MWI,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
 MWI,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.003,per 100 people,ITU
@@ -5621,6 +5683,7 @@ MWI,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.067,
 MWI,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.072,per 100 people,ITU
 MWI,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.08,per 100 people,ITU
 MWI,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.086,per 100 people,ITU
+MWI,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.106,per 100 people,ITU
 NAM,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.007,per 100 people,ITU
 NAM,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.01,per 100 people,ITU
 NAM,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.013,per 100 people,ITU
@@ -5641,6 +5704,7 @@ NAM,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.178,
 NAM,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.292,per 100 people,ITU
 NAM,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.52,per 100 people,ITU
 NAM,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.835,per 100 people,ITU
+NAM,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.113,per 100 people,ITU
 NER,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.001,per 100 people,ITU
 NER,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 NER,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
@@ -5677,6 +5741,7 @@ NGA,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.03,p
 NGA,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.043,per 100 people,ITU
 NGA,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.051,per 100 people,ITU
 NGA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.079,per 100 people,ITU
+NGA,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.191,per 100 people,ITU
 RWA,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.013,per 100 people,ITU
 RWA,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.013,per 100 people,ITU
 RWA,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.018,per 100 people,ITU
@@ -5698,6 +5763,7 @@ RWA,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.239,
 RWA,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.35,per 100 people,ITU
 RWA,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.446,per 100 people,ITU
 RWA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.596,per 100 people,ITU
+RWA,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.592,per 100 people,ITU
 SDN,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.003,per 100 people,ITU
 SDN,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.004,per 100 people,ITU
 SDN,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
@@ -5753,6 +5819,8 @@ SOM,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.715,
 SOM,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.689,per 100 people,ITU
 SOM,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.668,per 100 people,ITU
 SOM,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.723,per 100 people,ITU
+SOM,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.698,per 100 people,ITU
+SOM,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.675,per 100 people,ITU
 SSD,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 SSD,2011,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 SSD,2012,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
@@ -5766,6 +5834,8 @@ SSD,2019,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,
 SSD,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 SSD,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 SSD,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
+SSD,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
+SSD,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 STP,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.075,per 100 people,ITU
 STP,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.181,per 100 people,ITU
 STP,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.198,per 100 people,ITU
@@ -5785,6 +5855,7 @@ STP,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.542,
 STP,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.025,per 100 people,ITU
 STP,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.501,per 100 people,ITU
 STP,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.994,per 100 people,ITU
+STP,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.789,per 100 people,ITU
 SWZ,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.07,per 100 people,ITU
 SWZ,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.136,per 100 people,ITU
 SWZ,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.329,per 100 people,ITU
@@ -5801,7 +5872,8 @@ SWZ,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.29,p
 SWZ,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.553,per 100 people,ITU
 SWZ,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.185,per 100 people,ITU
 SWZ,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.764,per 100 people,ITU
-SWZ,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.507,per 100 people,ITU
+SWZ,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.73,per 100 people,ITU
+SWZ,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.843,per 100 people,ITU
 SYC,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.396,per 100 people,ITU
 SYC,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.062,per 100 people,ITU
 SYC,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.739,per 100 people,ITU
@@ -5823,6 +5895,7 @@ SYC,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,33.565
 SYC,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,29.831,per 100 people,ITU
 SYC,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,30.772,per 100 people,ITU
 SYC,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,31.597,per 100 people,ITU
+SYC,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,33.205,per 100 people,ITU
 TCD,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.002,per 100 people,ITU
 TCD,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.003,per 100 people,ITU
 TCD,2011,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.124,per 100 people,ITU
@@ -5839,24 +5912,25 @@ TCD,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,pe
 TCD,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 TCD,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 TCD,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
-TGO,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.019,per 100 people,ITU
-TGO,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.03,per 100 people,ITU
-TGO,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.064,per 100 people,ITU
-TGO,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.404,per 100 people,ITU
-TGO,2011,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.492,per 100 people,ITU
-TGO,2012,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.584,per 100 people,ITU
-TGO,2013,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.095,per 100 people,ITU
-TGO,2014,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.169,per 100 people,ITU
-TGO,2015,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.862,per 100 people,ITU
-TGO,2016,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.621,per 100 people,ITU
-TGO,2017,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.627,per 100 people,ITU
-TGO,2018,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.317,per 100 people,ITU
-TGO,2019,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.377,per 100 people,ITU
-TGO,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.608,per 100 people,ITU
-TGO,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.749,per 100 people,ITU
-TGO,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.037,per 100 people,ITU
-TGO,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.228,per 100 people,ITU
-TGO,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.415,per 100 people,ITU
+TGO,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.021,per 100 people,ITU
+TGO,2008,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.033,per 100 people,ITU
+TGO,2009,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.069,per 100 people,ITU
+TGO,2010,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.437,per 100 people,ITU
+TGO,2011,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.53,per 100 people,ITU
+TGO,2012,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.631,per 100 people,ITU
+TGO,2013,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.103,per 100 people,ITU
+TGO,2014,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.184,per 100 people,ITU
+TGO,2015,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.943,per 100 people,ITU
+TGO,2016,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.683,per 100 people,ITU
+TGO,2017,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.696,per 100 people,ITU
+TGO,2018,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.354,per 100 people,ITU
+TGO,2019,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.424,per 100 people,ITU
+TGO,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.684,per 100 people,ITU
+TGO,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.846,per 100 people,ITU
+TGO,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.178,per 100 people,ITU
+TGO,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.405,per 100 people,ITU
+TGO,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.62,per 100 people,ITU
+TGO,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.815,per 100 people,ITU
 TUN,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 TUN,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.003,per 100 people,ITU
 TUN,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.028,per 100 people,ITU
@@ -5879,7 +5953,8 @@ TUN,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,11.147
 TUN,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,12.422,per 100 people,ITU
 TUN,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,13.931,per 100 people,ITU
 TUN,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,14.083,per 100 people,ITU
-TUN,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,14.974,per 100 people,ITU
+TUN,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,14.979,per 100 people,ITU
+TUN,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,15.983,per 100 people,ITU
 TZA,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.007,per 100 people,ITU
 TZA,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.007,per 100 people,ITU
 TZA,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.008,per 100 people,ITU
@@ -5891,15 +5966,10 @@ TZA,2012,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.087,
 TZA,2013,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.116,per 100 people,ITU
 TZA,2014,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.168,per 100 people,ITU
 TZA,2015,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.204,per 100 people,ITU
-TZA,2016,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.592,per 100 people,ITU
-TZA,2017,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.372,per 100 people,ITU
-TZA,2018,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.499,per 100 people,ITU
-TZA,2019,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.757,per 100 people,ITU
-TZA,2020,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.862,per 100 people,ITU
-TZA,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.978,per 100 people,ITU
 TZA,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.111,per 100 people,ITU
 TZA,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.105,per 100 people,ITU
 TZA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.246,per 100 people,ITU
+TZA,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.588,per 100 people,ITU
 UGA,2005,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.003,per 100 people,ITU
 UGA,2006,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.004,per 100 people,ITU
 UGA,2007,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
@@ -5918,6 +5988,7 @@ UGA,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.084,
 UGA,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.085,per 100 people,ITU
 UGA,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.091,per 100 people,ITU
 UGA,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.208,per 100 people,ITU
+UGA,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.314,per 100 people,ITU
 ZAF,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
 ZAF,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.042,per 100 people,ITU
 ZAF,2004,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.122,per 100 people,ITU
@@ -5941,6 +6012,7 @@ ZAF,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.755,
 ZAF,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.123,per 100 people,ITU
 ZAF,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,3.406,per 100 people,ITU
 ZAF,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,5.348,per 100 people,ITU
+ZAF,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,5.434,per 100 people,ITU
 ZMB,2000,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 ZMB,2001,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
 ZMB,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.0,per 100 people,ITU
@@ -5966,6 +6038,7 @@ ZMB,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.411,
 ZMB,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.429,per 100 people,ITU
 ZMB,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.681,per 100 people,ITU
 ZMB,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.79,per 100 people,ITU
+ZMB,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.682,per 100 people,ITU
 ZWE,2001,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.006,per 100 people,ITU
 ZWE,2002,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.024,per 100 people,ITU
 ZWE,2003,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,0.052,per 100 people,ITU
@@ -5990,6 +6063,7 @@ ZWE,2021,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.3,pe
 ZWE,2022,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.622,per 100 people,ITU
 ZWE,2023,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.575,per 100 people,ITU
 ZWE,2024,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,1.939,per 100 people,ITU
+ZWE,2025,인프라,IT.NET.BBND.P2,유선 초고속인터넷 가입 건수,2.296,per 100 people,ITU
 AGO,2000,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.105,% of population,ITU
 AGO,2001,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.136,% of population,ITU
 AGO,2002,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.27,% of population,ITU
@@ -6086,7 +6160,7 @@ BFA,2017,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,7.79,% of populatio
 BFA,2018,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,8.499,% of population,ITU
 BFA,2019,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,9.272,% of population,ITU
 BFA,2020,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,12.973,% of population,ITU
-BFA,2021,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,18.152,% of population,ITU
+BFA,2021,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,14.009,% of population,ITU
 BFA,2022,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,25.399,% of population,ITU
 BFA,2023,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,25.361,% of population,ITU
 BFA,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,28.253,% of population,ITU
@@ -6501,7 +6575,7 @@ GMB,2020,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,36.011,% of populat
 GMB,2021,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,41.673,% of population,ITU
 GMB,2022,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,48.225,% of population,ITU
 GMB,2023,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,48.728,% of population,ITU
-GMB,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,49.494,% of population,ITU
+GMB,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,57.1,% of population,ITU
 GNB,2000,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.23,% of population,ITU
 GNB,2001,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.3,% of population,ITU
 GNB,2002,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,1.023,% of population,ITU
@@ -6676,7 +6750,7 @@ MAR,2020,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,84.12,% of populati
 MAR,2021,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,88.13,% of population,ITU
 MAR,2022,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,89.9,% of population,ITU
 MAR,2023,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,91.0,% of population,ITU
-MAR,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,91.2,% of population,ITU
+MAR,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,91.181,% of population,ITU
 MDG,2000,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.196,% of population,ITU
 MDG,2001,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.223,% of population,ITU
 MDG,2002,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.34,% of population,ITU
@@ -6877,6 +6951,7 @@ NER,2021,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,12.457,% of populat
 NER,2022,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,13.087,% of population,ITU
 NER,2023,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,12.981,% of population,ITU
 NER,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,15.558,% of population,ITU
+NER,2025,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,39.469,% of population,ITU
 NGA,2000,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.064,% of population,ITU
 NGA,2001,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.09,% of population,ITU
 NGA,2002,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.32,% of population,ITU
@@ -6959,7 +7034,7 @@ SEN,2020,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,53.309,% of populat
 SEN,2021,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,55.04,% of population,ITU
 SEN,2022,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,56.828,% of population,ITU
 SEN,2023,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,59.187,% of population,ITU
-SEN,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,60.118,% of population,ITU
+SEN,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,62.257,% of population,ITU
 SLE,2000,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.118,% of population,ITU
 SLE,2001,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.16,% of population,ITU
 SLE,2002,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.176,% of population,ITU
@@ -7162,6 +7237,7 @@ TUN,2019,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,66.7,% of populatio
 TUN,2020,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,68.556,% of population,ITU
 TUN,2021,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,68.316,% of population,ITU
 TUN,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,76.5,% of population,ITU
+TUN,2025,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,77.7,% of population,ITU
 TZA,2000,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.117,% of population,ITU
 TZA,2001,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.171,% of population,ITU
 TZA,2002,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.222,% of population,ITU
@@ -7256,12 +7332,8 @@ ZMB,2015,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,8.8,% of population
 ZMB,2016,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,10.3,% of population,ITU
 ZMB,2017,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,12.2,% of population,ITU
 ZMB,2018,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,14.3,% of population,ITU
-ZMB,2019,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,14.472,% of population,ITU
-ZMB,2020,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,14.646,% of population,ITU
-ZMB,2021,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,14.822,% of population,ITU
-ZMB,2022,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,15.0,% of population,ITU
-ZMB,2023,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,16.451,% of population,ITU
-ZMB,2024,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,17.101,% of population,ITU
+ZMB,2022,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,25.2,% of population,ITU
+ZMB,2025,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,29.7,% of population,ITU
 ZWE,2000,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.401,% of population,ITU
 ZWE,2001,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,0.8,% of population,ITU
 ZWE,2002,접근성,IT.NET.USER.ZS,인터넷 이용자 비율,1.1,% of population,ITU

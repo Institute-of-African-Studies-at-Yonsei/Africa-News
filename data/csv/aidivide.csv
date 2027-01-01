@@ -27,8 +27,8 @@ BDI,2016,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,4.97
 BDI,2017,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.22,% of service exports,WB_WDI
 BDI,2018,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.977,% of service exports,WB_WDI
 BDI,2019,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.929,% of service exports,WB_WDI
-BDI,2020,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,4.88,% of service exports,WB_WDI
-BDI,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.988,% of service exports,WB_WDI
+BDI,2020,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,4.692,% of service exports,WB_WDI
+BDI,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.874,% of service exports,WB_WDI
 BDI,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.965,% of service exports,WB_WDI
 BDI,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.819,% of service exports,WB_WDI
 BDI,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.839,% of service exports,WB_WDI
@@ -57,6 +57,7 @@ BEN,2020,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,0.11
 BEN,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.909,% of service exports,WB_WDI
 BEN,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.832,% of service exports,WB_WDI
 BEN,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.041,% of service exports,WB_WDI
+BEN,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,4.296,% of service exports,WB_WDI
 BFA,2005,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,0.598,% of service exports,WB_WDI
 BFA,2006,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,0.641,% of service exports,WB_WDI
 BFA,2007,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.539,% of service exports,WB_WDI
@@ -232,7 +233,7 @@ CPV,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.12
 CPV,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.788,% of service exports,WB_WDI
 CPV,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.51,% of service exports,WB_WDI
 CPV,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.464,% of service exports,WB_WDI
-CPV,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.17,% of service exports,WB_WDI
+CPV,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.183,% of service exports,WB_WDI
 DJI,2000,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.054,% of service exports,WB_WDI
 DJI,2001,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.819,% of service exports,WB_WDI
 DJI,2002,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.071,% of service exports,WB_WDI
@@ -255,9 +256,10 @@ DJI,2018,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.77
 DJI,2019,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.778,% of service exports,WB_WDI
 DJI,2020,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.337,% of service exports,WB_WDI
 DJI,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,8.039,% of service exports,WB_WDI
-DJI,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,8.982,% of service exports,WB_WDI
-DJI,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.387,% of service exports,WB_WDI
-DJI,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,6.864,% of service exports,WB_WDI
+DJI,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,7.242,% of service exports,WB_WDI
+DJI,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.756,% of service exports,WB_WDI
+DJI,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,6.868,% of service exports,WB_WDI
+DJI,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,7.31,% of service exports,WB_WDI
 DZA,2005,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.829,% of service exports,WB_WDI
 DZA,2006,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.861,% of service exports,WB_WDI
 DZA,2007,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,5.022,% of service exports,WB_WDI
@@ -278,7 +280,7 @@ DZA,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.65
 DZA,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.474,% of service exports,WB_WDI
 DZA,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.426,% of service exports,WB_WDI
 DZA,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.112,% of service exports,WB_WDI
-DZA,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.992,% of service exports,WB_WDI
+DZA,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.93,% of service exports,WB_WDI
 EGY,2000,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.356,% of service exports,WB_WDI
 EGY,2001,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.812,% of service exports,WB_WDI
 EGY,2002,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.66,% of service exports,WB_WDI
@@ -378,6 +380,7 @@ GIN,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.84
 GIN,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,4.599,% of service exports,WB_WDI
 GIN,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,47.297,% of service exports,WB_WDI
 GIN,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,51.77,% of service exports,WB_WDI
+GIN,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,11.772,% of service exports,WB_WDI
 GMB,2003,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,5.335,% of service exports,WB_WDI
 GMB,2004,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.449,% of service exports,WB_WDI
 GMB,2005,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.318,% of service exports,WB_WDI
@@ -680,8 +683,9 @@ NAM,2019,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.04
 NAM,2020,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.92,% of service exports,WB_WDI
 NAM,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.43,% of service exports,WB_WDI
 NAM,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.412,% of service exports,WB_WDI
-NAM,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.959,% of service exports,WB_WDI
-NAM,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.019,% of service exports,WB_WDI
+NAM,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.952,% of service exports,WB_WDI
+NAM,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.01,% of service exports,WB_WDI
+NAM,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.663,% of service exports,WB_WDI
 NER,2000,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,0.547,% of service exports,WB_WDI
 NER,2001,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,20.092,% of service exports,WB_WDI
 NER,2002,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,45.265,% of service exports,WB_WDI
@@ -738,11 +742,12 @@ RWA,2016,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.35
 RWA,2017,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.154,% of service exports,WB_WDI
 RWA,2018,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.958,% of service exports,WB_WDI
 RWA,2019,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.945,% of service exports,WB_WDI
-RWA,2020,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.991,% of service exports,WB_WDI
-RWA,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,4.827,% of service exports,WB_WDI
-RWA,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.985,% of service exports,WB_WDI
-RWA,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.068,% of service exports,WB_WDI
-RWA,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.187,% of service exports,WB_WDI
+RWA,2020,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.905,% of service exports,WB_WDI
+RWA,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,4.506,% of service exports,WB_WDI
+RWA,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.976,% of service exports,WB_WDI
+RWA,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.032,% of service exports,WB_WDI
+RWA,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.15,% of service exports,WB_WDI
+RWA,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.478,% of service exports,WB_WDI
 SDN,2000,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,9.489,% of service exports,WB_WDI
 SDN,2001,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,21.918,% of service exports,WB_WDI
 SDN,2002,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.443,% of service exports,WB_WDI
@@ -975,6 +980,7 @@ TZA,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,0.78
 TZA,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,0.872,% of service exports,WB_WDI
 TZA,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,0.629,% of service exports,WB_WDI
 TZA,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.004,% of service exports,WB_WDI
+TZA,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,0.795,% of service exports,WB_WDI
 UGA,2000,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.236,% of service exports,WB_WDI
 UGA,2001,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,5.149,% of service exports,WB_WDI
 UGA,2002,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.455,% of service exports,WB_WDI
@@ -1069,13 +1075,14 @@ ZWE,2021,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,1.42
 ZWE,2022,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.23,% of service exports,WB_WDI
 ZWE,2023,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.87,% of service exports,WB_WDI
 ZWE,2024,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,3.266,% of service exports,WB_WDI
-AGO,2016,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.032,% of GDP,WB_WDI
+ZWE,2025,디지털 산업 기반,BX.GSR.CCIS.ZS,ICT 서비스 수출 비중,2.342,% of service exports,WB_WDI
+AGO,2016,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.028,% of GDP,WB_WDI
 BDI,2007,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.201,% of GDP,WB_WDI
 BDI,2008,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.154,% of GDP,WB_WDI
 BDI,2009,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.141,% of GDP,WB_WDI
 BDI,2010,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.137,% of GDP,WB_WDI
 BDI,2012,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.107,% of GDP,WB_WDI
-BDI,2018,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.213,% of GDP,WB_WDI
+BDI,2018,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.195,% of GDP,WB_WDI
 BFA,2001,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.168,% of GDP,WB_WDI
 BFA,2002,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.301,% of GDP,WB_WDI
 BFA,2003,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.241,% of GDP,WB_WDI
@@ -1089,19 +1096,19 @@ BFA,2017,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.614,% of GDP,WB_WDI
 BFA,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.174,% of GDP,WB_WDI
 BFA,2020,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.251,% of GDP,WB_WDI
 BFA,2021,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.251,% of GDP,WB_WDI
-BFA,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.098,% of GDP,WB_WDI
+BFA,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.1,% of GDP,WB_WDI
 BFA,2024,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.105,% of GDP,WB_WDI
 BWA,2005,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.533,% of GDP,WB_WDI
 BWA,2012,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.268,% of GDP,WB_WDI
 BWA,2013,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.561,% of GDP,WB_WDI
 CIV,2016,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.07,% of GDP,WB_WDI
 COD,2004,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.268,% of GDP,WB_WDI
-COD,2005,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.058,% of GDP,WB_WDI
-COD,2006,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.06,% of GDP,WB_WDI
-COD,2007,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.136,% of GDP,WB_WDI
-COD,2008,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.083,% of GDP,WB_WDI
+COD,2005,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.055,% of GDP,WB_WDI
+COD,2006,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.056,% of GDP,WB_WDI
+COD,2007,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.124,% of GDP,WB_WDI
+COD,2008,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.072,% of GDP,WB_WDI
 COD,2009,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.078,% of GDP,WB_WDI
-COD,2015,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.406,% of GDP,WB_WDI
+COD,2015,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.384,% of GDP,WB_WDI
 COG,2022,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.383,% of GDP,WB_WDI
 CPV,2011,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.066,% of GDP,WB_WDI
 DZA,2001,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.212,% of GDP,WB_WDI
@@ -1110,8 +1117,8 @@ DZA,2003,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.181,% of GDP,WB_WDI
 DZA,2004,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.152,% of GDP,WB_WDI
 DZA,2005,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.064,% of GDP,WB_WDI
 DZA,2017,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.479,% of GDP,WB_WDI
-DZA,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.378,% of GDP,WB_WDI
-DZA,2024,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.444,% of GDP,WB_WDI
+DZA,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.377,% of GDP,WB_WDI
+DZA,2024,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.435,% of GDP,WB_WDI
 EGY,2000,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.192,% of GDP,WB_WDI
 EGY,2004,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.27,% of GDP,WB_WDI
 EGY,2005,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.241,% of GDP,WB_WDI
@@ -1151,15 +1158,15 @@ GMB,2018,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.069,% of GDP,WB_WDI
 KEN,2007,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.355,% of GDP,WB_WDI
 KEN,2010,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.692,% of GDP,WB_WDI
 KEN,2022,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.407,% of GDP,WB_WDI
-KEN,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.804,% of GDP,WB_WDI
-KEN,2024,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.811,% of GDP,WB_WDI
+KEN,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.808,% of GDP,WB_WDI
+KEN,2024,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.838,% of GDP,WB_WDI
 LSO,2002,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.042,% of GDP,WB_WDI
 LSO,2003,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.043,% of GDP,WB_WDI
 LSO,2004,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.055,% of GDP,WB_WDI
 LSO,2009,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.029,% of GDP,WB_WDI
 LSO,2011,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.013,% of GDP,WB_WDI
 LSO,2015,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.051,% of GDP,WB_WDI
-LSO,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.095,% of GDP,WB_WDI
+LSO,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.094,% of GDP,WB_WDI
 MAR,2001,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.546,% of GDP,WB_WDI
 MAR,2002,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.472,% of GDP,WB_WDI
 MAR,2003,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.566,% of GDP,WB_WDI
@@ -1180,13 +1187,13 @@ MDG,2011,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.091,% of GDP,WB_WDI
 MDG,2014,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.013,% of GDP,WB_WDI
 MDG,2016,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.013,% of GDP,WB_WDI
 MDG,2017,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.013,% of GDP,WB_WDI
-MLI,2007,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.173,% of GDP,WB_WDI
-MLI,2010,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.473,% of GDP,WB_WDI
+MLI,2007,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.184,% of GDP,WB_WDI
+MLI,2010,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.491,% of GDP,WB_WDI
 MLI,2015,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.265,% of GDP,WB_WDI
 MLI,2017,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.245,% of GDP,WB_WDI
 MLI,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.133,% of GDP,WB_WDI
 MLI,2021,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.146,% of GDP,WB_WDI
-MLI,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.147,% of GDP,WB_WDI
+MLI,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.146,% of GDP,WB_WDI
 MOZ,2002,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.356,% of GDP,WB_WDI
 MOZ,2006,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.398,% of GDP,WB_WDI
 MOZ,2008,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.136,% of GDP,WB_WDI
@@ -1199,24 +1206,25 @@ MUS,2002,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.363,% of GDP,WB_WDI
 MUS,2003,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.322,% of GDP,WB_WDI
 MUS,2004,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.363,% of GDP,WB_WDI
 MUS,2005,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.356,% of GDP,WB_WDI
-MUS,2012,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.178,% of GDP,WB_WDI
-MUS,2017,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.354,% of GDP,WB_WDI
-MUS,2018,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.334,% of GDP,WB_WDI
-MUS,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.357,% of GDP,WB_WDI
-MUS,2020,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.403,% of GDP,WB_WDI
-MUS,2021,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.368,% of GDP,WB_WDI
-MUS,2022,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.309,% of GDP,WB_WDI
+MUS,2012,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.175,% of GDP,WB_WDI
+MUS,2017,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.35,% of GDP,WB_WDI
+MUS,2018,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.329,% of GDP,WB_WDI
+MUS,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.352,% of GDP,WB_WDI
+MUS,2020,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.397,% of GDP,WB_WDI
+MUS,2021,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.363,% of GDP,WB_WDI
+MUS,2022,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.308,% of GDP,WB_WDI
 MUS,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.239,% of GDP,WB_WDI
 MUS,2024,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.262,% of GDP,WB_WDI
+MUS,2025,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.243,% of GDP,WB_WDI
 MWI,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.178,% of GDP,WB_WDI
 NAM,2010,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.14,% of GDP,WB_WDI
 NAM,2014,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.35,% of GDP,WB_WDI
 NAM,2022,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.646,% of GDP,WB_WDI
 NGA,2007,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.132,% of GDP,WB_WDI
-NGA,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.284,% of GDP,WB_WDI
-RWA,2016,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.649,% of GDP,WB_WDI
-RWA,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.759,% of GDP,WB_WDI
-RWA,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.781,% of GDP,WB_WDI
+NGA,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.202,% of GDP,WB_WDI
+RWA,2016,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.657,% of GDP,WB_WDI
+RWA,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.746,% of GDP,WB_WDI
+RWA,2023,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.756,% of GDP,WB_WDI
 SDN,2000,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.473,% of GDP,WB_WDI
 SDN,2001,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.375,% of GDP,WB_WDI
 SDN,2002,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.322,% of GDP,WB_WDI
@@ -1237,7 +1245,8 @@ TCD,2016,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.233,% of GDP,WB_WDI
 TGO,2010,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.17,% of GDP,WB_WDI
 TGO,2012,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.16,% of GDP,WB_WDI
 TGO,2014,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.191,% of GDP,WB_WDI
-TGO,2024,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.222,% of GDP,WB_WDI
+TGO,2024,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.207,% of GDP,WB_WDI
+TGO,2025,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.195,% of GDP,WB_WDI
 TUN,2002,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.543,% of GDP,WB_WDI
 TUN,2003,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.65,% of GDP,WB_WDI
 TUN,2004,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.731,% of GDP,WB_WDI
@@ -1289,8 +1298,8 @@ ZAF,2017,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.763,% of GDP,WB_WDI
 ZAF,2018,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.686,% of GDP,WB_WDI
 ZAF,2019,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.613,% of GDP,WB_WDI
 ZAF,2020,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.603,% of GDP,WB_WDI
-ZAF,2021,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.614,% of GDP,WB_WDI
-ZAF,2022,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.615,% of GDP,WB_WDI
+ZAF,2021,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.615,% of GDP,WB_WDI
+ZAF,2022,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.614,% of GDP,WB_WDI
 ZMB,2002,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.005,% of GDP,WB_WDI
 ZMB,2003,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.008,% of GDP,WB_WDI
 ZMB,2004,연구개발,GB.XPD.RSDV.GD.ZS,R&D 지출,0.022,% of GDP,WB_WDI
@@ -3289,6 +3298,9 @@ AGO,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.44,% gross,WB_WDI
 AGO,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.223,% gross,WB_WDI
 AGO,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.783,% gross,WB_WDI
 AGO,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.783,% gross,WB_WDI
+AGO,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.788,% gross,WB_WDI
+AGO,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.487,% gross,WB_WDI
+AGO,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.226,% gross,WB_WDI
 AGO,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.049,% gross,WB_WDI
 AGO,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.955,% gross,WB_WDI
 BDI,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.055,% gross,WB_WDI
@@ -3308,8 +3320,11 @@ BDI,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.259,% gross,WB_WD
 BDI,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.979,% gross,WB_WDI
 BDI,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.305,% gross,WB_WDI
 BDI,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.553,% gross,WB_WDI
+BDI,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.073,% gross,WB_WDI
+BDI,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.063,% gross,WB_WDI
+BDI,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.09,% gross,WB_WDI
 BDI,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.025,% gross,WB_WDI
-BDI,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.385,% gross,WB_WDI
+BDI,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.759,% gross,WB_WDI
 BEN,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.496,% gross,WB_WDI
 BEN,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.2,% gross,WB_WDI
 BEN,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.928,% gross,WB_WDI
@@ -3356,6 +3371,7 @@ BFA,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.305,% gross,WB_WD
 BFA,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.671,% gross,WB_WDI
 BFA,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.108,% gross,WB_WDI
 BFA,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.042,% gross,WB_WDI
+BFA,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.426,% gross,WB_WDI
 BWA,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.981,% gross,WB_WDI
 BWA,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.487,% gross,WB_WDI
 BWA,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.803,% gross,WB_WDI
@@ -3374,6 +3390,7 @@ BWA,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,24.836,% gross,WB_W
 BWA,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,26.869,% gross,WB_WDI
 BWA,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,22.661,% gross,WB_WDI
 BWA,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,21.476,% gross,WB_WDI
+BWA,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,22.939,% gross,WB_WDI
 BWA,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,21.497,% gross,WB_WDI
 BWA,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,22.402,% gross,WB_WDI
 BWA,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,21.203,% gross,WB_WDI
@@ -3388,22 +3405,22 @@ CAF,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.308,% gross,WB_WD
 CAF,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.539,% gross,WB_WDI
 CAF,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.955,% gross,WB_WDI
 CAF,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.775,% gross,WB_WDI
-CIV,2007,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.937,% gross,WB_WDI
-CIV,2008,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.484,% gross,WB_WDI
-CIV,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.189,% gross,WB_WDI
-CIV,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.531,% gross,WB_WDI
-CIV,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.921,% gross,WB_WDI
-CIV,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.354,% gross,WB_WDI
-CIV,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.739,% gross,WB_WDI
-CIV,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.464,% gross,WB_WDI
-CIV,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.896,% gross,WB_WDI
-CIV,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.525,% gross,WB_WDI
-CIV,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.326,% gross,WB_WDI
-CIV,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.266,% gross,WB_WDI
-CIV,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.773,% gross,WB_WDI
-CIV,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.113,% gross,WB_WDI
-CIV,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.572,% gross,WB_WDI
-CIV,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,12.335,% gross,WB_WDI
+CIV,2007,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.87,% gross,WB_WDI
+CIV,2008,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.403,% gross,WB_WDI
+CIV,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.257,% gross,WB_WDI
+CIV,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.658,% gross,WB_WDI
+CIV,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.186,% gross,WB_WDI
+CIV,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.282,% gross,WB_WDI
+CIV,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.73,% gross,WB_WDI
+CIV,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.9,% gross,WB_WDI
+CIV,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.266,% gross,WB_WDI
+CIV,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.842,% gross,WB_WDI
+CIV,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.808,% gross,WB_WDI
+CIV,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.287,% gross,WB_WDI
+CIV,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.251,% gross,WB_WDI
+CIV,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.494,% gross,WB_WDI
+CIV,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.359,% gross,WB_WDI
+CIV,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.808,% gross,WB_WDI
 CMR,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.69,% gross,WB_WDI
 CMR,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.716,% gross,WB_WDI
 CMR,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.156,% gross,WB_WDI
@@ -3423,7 +3440,7 @@ CMR,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,17.297,% gross,WB_W
 CMR,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,12.705,% gross,WB_WDI
 CMR,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,12.982,% gross,WB_WDI
 CMR,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,14.545,% gross,WB_WDI
-CMR,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,15.053,% gross,WB_WDI
+CMR,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,15.083,% gross,WB_WDI
 CMR,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,15.552,% gross,WB_WDI
 CMR,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,17.158,% gross,WB_WDI
 CMR,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,16.437,% gross,WB_WDI
@@ -3446,6 +3463,7 @@ COG,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.88,% gross,WB_WDI
 COG,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.959,% gross,WB_WDI
 COG,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.095,% gross,WB_WDI
 COG,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.566,% gross,WB_WDI
+COG,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.514,% gross,WB_WDI
 COG,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,12.146,% gross,WB_WDI
 COG,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.381,% gross,WB_WDI
 COM,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.604,% gross,WB_WDI
@@ -3474,7 +3492,7 @@ CPV,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,19.895,% gross,WB_W
 CPV,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,22.247,% gross,WB_WDI
 CPV,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,23.27,% gross,WB_WDI
 CPV,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,22.524,% gross,WB_WDI
-CPV,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,23.693,% gross,WB_WDI
+CPV,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,23.694,% gross,WB_WDI
 CPV,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,24.559,% gross,WB_WDI
 CPV,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,24.291,% gross,WB_WDI
 DJI,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.257,% gross,WB_WDI
@@ -3506,12 +3524,13 @@ DZA,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,38.244,% gross,WB_W
 DZA,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,43.904,% gross,WB_WDI
 DZA,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,49.178,% gross,WB_WDI
 DZA,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,52.882,% gross,WB_WDI
-DZA,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,53.865,% gross,WB_WDI
+DZA,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,53.864,% gross,WB_WDI
 DZA,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,53.375,% gross,WB_WDI
 DZA,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,54.222,% gross,WB_WDI
 DZA,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,53.388,% gross,WB_WDI
 DZA,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,55.532,% gross,WB_WDI
 DZA,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,54.428,% gross,WB_WDI
+DZA,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,50.853,% gross,WB_WDI
 EGY,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,27.892,% gross,WB_WDI
 EGY,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,28.918,% gross,WB_WDI
 EGY,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,26.025,% gross,WB_WDI
@@ -3528,15 +3547,13 @@ EGY,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,28.348,% gross,WB_W
 EGY,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,29.113,% gross,WB_WDI
 EGY,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,32.885,% gross,WB_WDI
 EGY,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,31.873,% gross,WB_WDI
-EGY,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,33.102,% gross,WB_WDI
+EGY,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,32.874,% gross,WB_WDI
 EGY,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,36.123,% gross,WB_WDI
-EGY,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,33.623,% gross,WB_WDI
 EGY,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,38.774,% gross,WB_WDI
-EGY,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,35.119,% gross,WB_WDI
 EGY,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,36.462,% gross,WB_WDI
 EGY,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,37.901,% gross,WB_WDI
-EGY,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,37.578,% gross,WB_WDI
-EGY,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,38.04,% gross,WB_WDI
+EGY,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,40.073,% gross,WB_WDI
+EGY,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,41.833,% gross,WB_WDI
 ERI,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.01,% gross,WB_WDI
 ERI,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.693,% gross,WB_WDI
 ERI,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.544,% gross,WB_WDI
@@ -3557,9 +3574,16 @@ ETH,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.092,% gross,WB_WD
 ETH,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.965,% gross,WB_WDI
 ETH,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.276,% gross,WB_WDI
 ETH,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.624,% gross,WB_WDI
+ETH,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.997,% gross,WB_WDI
 ETH,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.919,% gross,WB_WDI
+ETH,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.099,% gross,WB_WDI
+ETH,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.736,% gross,WB_WDI
+ETH,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.094,% gross,WB_WDI
+ETH,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.104,% gross,WB_WDI
 GAB,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.457,% gross,WB_WDI
 GAB,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.655,% gross,WB_WDI
+GAB,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,19.6,% gross,WB_WDI
+GAB,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,14.705,% gross,WB_WDI
 GHA,2005,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.351,% gross,WB_WDI
 GHA,2006,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.773,% gross,WB_WDI
 GHA,2007,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.924,% gross,WB_WDI
@@ -3590,6 +3614,13 @@ GIN,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.618,% gross,WB_W
 GIN,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.009,% gross,WB_WDI
 GIN,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.436,% gross,WB_WDI
 GIN,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.855,% gross,WB_WDI
+GIN,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.666,% gross,WB_WDI
+GIN,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.588,% gross,WB_WDI
+GIN,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.469,% gross,WB_WDI
+GIN,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.539,% gross,WB_WDI
+GIN,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.78,% gross,WB_WDI
+GIN,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.716,% gross,WB_WDI
+GIN,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.657,% gross,WB_WDI
 GMB,2004,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.074,% gross,WB_WDI
 GMB,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.798,% gross,WB_WDI
 GMB,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.797,% gross,WB_WDI
@@ -3598,6 +3629,8 @@ GMB,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,13.477,% gross,WB_W
 GNB,2005,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.264,% gross,WB_WDI
 GNB,2006,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.62,% gross,WB_WDI
 GNQ,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.845,% gross,WB_WDI
+GNQ,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.979,% gross,WB_WDI
+GNQ,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.148,% gross,WB_WDI
 KEN,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.815,% gross,WB_WDI
 KEN,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.883,% gross,WB_WDI
 KEN,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.877,% gross,WB_WDI
@@ -3627,8 +3660,11 @@ LSO,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.853,% gross,WB_W
 LSO,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.456,% gross,WB_WDI
 LSO,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.417,% gross,WB_WDI
 LSO,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.725,% gross,WB_WDI
+LSO,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.782,% gross,WB_WDI
 LSO,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.313,% gross,WB_WDI
 LSO,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.938,% gross,WB_WDI
+LSO,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.031,% gross,WB_WDI
+LSO,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.983,% gross,WB_WDI
 MAR,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.146,% gross,WB_WDI
 MAR,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.507,% gross,WB_WDI
 MAR,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.617,% gross,WB_WDI
@@ -3674,10 +3710,11 @@ MDG,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.658,% gross,WB_WD
 MDG,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.075,% gross,WB_WDI
 MDG,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.119,% gross,WB_WDI
 MDG,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.286,% gross,WB_WDI
-MDG,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.173,% gross,WB_WDI
-MDG,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.314,% gross,WB_WDI
+MDG,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.406,% gross,WB_WDI
 MDG,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.876,% gross,WB_WDI
 MDG,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.147,% gross,WB_WDI
+MDG,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.364,% gross,WB_WDI
+MDG,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.647,% gross,WB_WDI
 MLI,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.777,% gross,WB_WDI
 MLI,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.89,% gross,WB_WDI
 MLI,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.885,% gross,WB_WDI
@@ -3689,6 +3726,10 @@ MLI,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.419,% gross,WB_WD
 MLI,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.941,% gross,WB_WDI
 MLI,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.535,% gross,WB_WDI
 MLI,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.128,% gross,WB_WDI
+MLI,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.544,% gross,WB_WDI
+MLI,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.041,% gross,WB_WDI
+MLI,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.818,% gross,WB_WDI
+MLI,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.592,% gross,WB_WDI
 MOZ,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.613,% gross,WB_WDI
 MOZ,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.603,% gross,WB_WDI
 MOZ,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.682,% gross,WB_WDI
@@ -3708,6 +3749,7 @@ MOZ,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.732,% gross,WB_WD
 MOZ,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.342,% gross,WB_WDI
 MOZ,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.246,% gross,WB_WDI
 MOZ,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.463,% gross,WB_WDI
+MOZ,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.319,% gross,WB_WDI
 MRT,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.479,% gross,WB_WDI
 MRT,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.084,% gross,WB_WDI
 MRT,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.293,% gross,WB_WDI
@@ -3728,8 +3770,8 @@ MRT,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.133,% gross,WB_WD
 MRT,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.888,% gross,WB_WDI
 MRT,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.972,% gross,WB_WDI
 MUS,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.676,% gross,WB_WDI
-MUS,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,16.449,% gross,WB_WDI
-MUS,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,15.124,% gross,WB_WDI
+MUS,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,16.73,% gross,WB_WDI
+MUS,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,15.4,% gross,WB_WDI
 MUS,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,15.758,% gross,WB_WDI
 MUS,2004,인적 자본,SE.TER.ENRR,고등교육 총취학률,17.285,% gross,WB_WDI
 MUS,2005,인적 자본,SE.TER.ENRR,고등교육 총취학률,21.053,% gross,WB_WDI
@@ -3740,18 +3782,19 @@ MUS,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,31.399,% gross,WB_W
 MUS,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,33.08,% gross,WB_WDI
 MUS,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,34.227,% gross,WB_WDI
 MUS,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,40.375,% gross,WB_WDI
-MUS,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,41.402,% gross,WB_WDI
-MUS,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,40.038,% gross,WB_WDI
-MUS,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,37.761,% gross,WB_WDI
-MUS,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,38.411,% gross,WB_WDI
-MUS,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,39.662,% gross,WB_WDI
-MUS,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,40.408,% gross,WB_WDI
-MUS,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,42.988,% gross,WB_WDI
-MUS,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,42.538,% gross,WB_WDI
-MUS,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,43.958,% gross,WB_WDI
-MUS,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,44.203,% gross,WB_WDI
-MUS,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,43.339,% gross,WB_WDI
-MUS,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,45.777,% gross,WB_WDI
+MUS,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,42.628,% gross,WB_WDI
+MUS,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,41.173,% gross,WB_WDI
+MUS,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,38.719,% gross,WB_WDI
+MUS,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,39.248,% gross,WB_WDI
+MUS,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,40.4,% gross,WB_WDI
+MUS,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,41.548,% gross,WB_WDI
+MUS,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,44.908,% gross,WB_WDI
+MUS,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,45.45,% gross,WB_WDI
+MUS,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,47.293,% gross,WB_WDI
+MUS,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,47.897,% gross,WB_WDI
+MUS,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,46.812,% gross,WB_WDI
+MUS,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,36.023,% gross,WB_WDI
+MUS,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,49.422,% gross,WB_WDI
 MWI,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.332,% gross,WB_WDI
 MWI,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.365,% gross,WB_WDI
 MWI,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.385,% gross,WB_WDI
@@ -3786,6 +3829,9 @@ NAM,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,25.897,% gross,WB_W
 NAM,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,25.987,% gross,WB_WDI
 NAM,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,26.606,% gross,WB_WDI
 NAM,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,26.109,% gross,WB_WDI
+NAM,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,30.778,% gross,WB_WDI
+NAM,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,33.119,% gross,WB_WDI
+NAM,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,37.421,% gross,WB_WDI
 NER,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.828,% gross,WB_WDI
 NER,2004,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.796,% gross,WB_WDI
 NER,2005,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.952,% gross,WB_WDI
@@ -3796,40 +3842,47 @@ NER,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.256,% gross,WB_WD
 NER,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.302,% gross,WB_WDI
 NER,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.348,% gross,WB_WDI
 NER,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.543,% gross,WB_WDI
-NER,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.243,% gross,WB_WDI
-NER,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.45,% gross,WB_WDI
-NER,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.667,% gross,WB_WDI
-NER,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.338,% gross,WB_WDI
-NER,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.152,% gross,WB_WDI
+NER,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.237,% gross,WB_WDI
+NER,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.665,% gross,WB_WDI
+NER,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.43,% gross,WB_WDI
+NER,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.655,% gross,WB_WDI
+NER,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.899,% gross,WB_WDI
+NER,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.62,% gross,WB_WDI
+NER,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.433,% gross,WB_WDI
+NER,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.593,% gross,WB_WDI
 NGA,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.283,% gross,WB_WDI
 NGA,2004,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.52,% gross,WB_WDI
 NGA,2005,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.097,% gross,WB_WDI
 NGA,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.212,% gross,WB_WDI
 NGA,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.742,% gross,WB_WDI
-RWA,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.128,% gross,WB_WDI
-RWA,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.543,% gross,WB_WDI
-RWA,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.872,% gross,WB_WDI
-RWA,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.341,% gross,WB_WDI
-RWA,2004,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.731,% gross,WB_WDI
-RWA,2005,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.851,% gross,WB_WDI
-RWA,2006,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.642,% gross,WB_WDI
-RWA,2007,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.885,% gross,WB_WDI
-RWA,2008,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.183,% gross,WB_WDI
-RWA,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.072,% gross,WB_WDI
-RWA,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.773,% gross,WB_WDI
-RWA,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.837,% gross,WB_WDI
-RWA,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.709,% gross,WB_WDI
-RWA,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.231,% gross,WB_WDI
-RWA,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.359,% gross,WB_WDI
-RWA,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.531,% gross,WB_WDI
-RWA,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.578,% gross,WB_WDI
-RWA,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.345,% gross,WB_WDI
-RWA,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.761,% gross,WB_WDI
-RWA,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.314,% gross,WB_WDI
-RWA,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.567,% gross,WB_WDI
-RWA,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.413,% gross,WB_WDI
-RWA,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.886,% gross,WB_WDI
-RWA,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.412,% gross,WB_WDI
+NGA,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.132,% gross,WB_WDI
+NGA,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.343,% gross,WB_WDI
+RWA,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.119,% gross,WB_WDI
+RWA,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.478,% gross,WB_WDI
+RWA,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.783,% gross,WB_WDI
+RWA,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.395,% gross,WB_WDI
+RWA,2004,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.897,% gross,WB_WDI
+RWA,2005,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.008,% gross,WB_WDI
+RWA,2006,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.812,% gross,WB_WDI
+RWA,2007,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.021,% gross,WB_WDI
+RWA,2008,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.275,% gross,WB_WDI
+RWA,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.118,% gross,WB_WDI
+RWA,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.763,% gross,WB_WDI
+RWA,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.78,% gross,WB_WDI
+RWA,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.648,% gross,WB_WDI
+RWA,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.223,% gross,WB_WDI
+RWA,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.263,% gross,WB_WDI
+RWA,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.627,% gross,WB_WDI
+RWA,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.686,% gross,WB_WDI
+RWA,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.466,% gross,WB_WDI
+RWA,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.885,% gross,WB_WDI
+RWA,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.441,% gross,WB_WDI
+RWA,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.743,% gross,WB_WDI
+RWA,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.567,% gross,WB_WDI
+RWA,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.701,% gross,WB_WDI
+RWA,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.258,% gross,WB_WDI
+RWA,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.685,% gross,WB_WDI
+RWA,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.06,% gross,WB_WDI
 SDN,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.695,% gross,WB_WDI
 SDN,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.257,% gross,WB_WDI
 SDN,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.313,% gross,WB_WDI
@@ -3867,14 +3920,25 @@ SEN,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,14.682,% gross,WB_W
 SEN,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,15.648,% gross,WB_WDI
 SEN,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,16.071,% gross,WB_WDI
 SEN,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,15.33,% gross,WB_WDI
+SEN,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,13.326,% gross,WB_WDI
 SLE,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.675,% gross,WB_WDI
 SLE,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.113,% gross,WB_WDI
 SLE,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.988,% gross,WB_WDI
+SLE,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.561,% gross,WB_WDI
+SSD,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.677,% gross,WB_WDI
+SSD,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.048,% gross,WB_WDI
 STP,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.927,% gross,WB_WDI
 STP,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.229,% gross,WB_WDI
+STP,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.739,% gross,WB_WDI
 STP,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.836,% gross,WB_WDI
 STP,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.244,% gross,WB_WDI
 STP,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,12.821,% gross,WB_WDI
+STP,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,17.55,% gross,WB_WDI
+STP,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,17.229,% gross,WB_WDI
+STP,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.007,% gross,WB_WDI
+STP,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.158,% gross,WB_WDI
+STP,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,16.495,% gross,WB_WDI
+STP,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.63,% gross,WB_WDI
 SWZ,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.266,% gross,WB_WDI
 SWZ,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.417,% gross,WB_WDI
 SWZ,2004,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.392,% gross,WB_WDI
@@ -3882,11 +3946,9 @@ SWZ,2005,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.782,% gross,WB_WD
 SWZ,2006,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.604,% gross,WB_WDI
 SWZ,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.028,% gross,WB_WDI
 SWZ,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.435,% gross,WB_WDI
-SYC,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.918,% gross,WB_WDI
-SYC,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.556,% gross,WB_WDI
 SYC,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.502,% gross,WB_WDI
-SYC,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.291,% gross,WB_WDI
-SYC,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,16.497,% gross,WB_WDI
+SYC,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.246,% gross,WB_WDI
+SYC,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,16.434,% gross,WB_WDI
 SYC,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,25.636,% gross,WB_WDI
 SYC,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,42.208,% gross,WB_WDI
 SYC,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,38.858,% gross,WB_WDI
@@ -3895,7 +3957,8 @@ SYC,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,26.934,% gross,WB_W
 SYC,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,26.87,% gross,WB_WDI
 SYC,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,13.93,% gross,WB_WDI
 SYC,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,14.034,% gross,WB_WDI
-SYC,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,14.534,% gross,WB_WDI
+SYC,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,16.694,% gross,WB_WDI
+SYC,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,18.815,% gross,WB_WDI
 TCD,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.793,% gross,WB_WDI
 TCD,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.816,% gross,WB_WDI
 TCD,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.942,% gross,WB_WDI
@@ -3945,6 +4008,8 @@ TUN,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,32.518,% gross,WB_W
 TUN,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,33.274,% gross,WB_WDI
 TUN,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,37.128,% gross,WB_WDI
 TUN,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,38.122,% gross,WB_WDI
+TUN,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,39.181,% gross,WB_WDI
+TUN,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,40.169,% gross,WB_WDI
 TZA,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.643,% gross,WB_WDI
 TZA,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.662,% gross,WB_WDI
 TZA,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,0.697,% gross,WB_WDI
@@ -3955,6 +4020,7 @@ TZA,2007,인적 자본,SE.TER.ENRR,고등교육 총취학률,1.463,% gross,WB_WD
 TZA,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.139,% gross,WB_WDI
 TZA,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.965,% gross,WB_WDI
 TZA,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.673,% gross,WB_WDI
+TZA,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.839,% gross,WB_WDI
 TZA,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.984,% gross,WB_WDI
 TZA,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.729,% gross,WB_WDI
 TZA,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.782,% gross,WB_WDI
@@ -3965,8 +4031,6 @@ TZA,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.592,% gross,WB_WD
 TZA,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.322,% gross,WB_WDI
 TZA,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.169,% gross,WB_WDI
 TZA,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.019,% gross,WB_WDI
-UGA,2000,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.612,% gross,WB_WDI
-UGA,2001,인적 자본,SE.TER.ENRR,고등교육 총취학률,2.851,% gross,WB_WDI
 UGA,2002,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.544,% gross,WB_WDI
 UGA,2003,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.779,% gross,WB_WDI
 UGA,2004,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.659,% gross,WB_WDI
@@ -3976,7 +4040,12 @@ UGA,2009,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.192,% gross,WB_WD
 UGA,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.917,% gross,WB_WDI
 UGA,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.377,% gross,WB_WDI
 UGA,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.75,% gross,WB_WDI
+UGA,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.065,% gross,WB_WDI
 UGA,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.619,% gross,WB_WDI
+UGA,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,4.965,% gross,WB_WDI
+UGA,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,5.82,% gross,WB_WDI
+ZAF,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,17.128,% gross,WB_WDI
+ZAF,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,18.329,% gross,WB_WDI
 ZAF,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,17.945,% gross,WB_WDI
 ZAF,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,18.609,% gross,WB_WDI
 ZAF,2014,인적 자본,SE.TER.ENRR,고등교육 총취학률,18.481,% gross,WB_WDI
@@ -3989,11 +4058,27 @@ ZAF,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,22.615,% gross,WB_W
 ZAF,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,22.343,% gross,WB_WDI
 ZAF,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,23.727,% gross,WB_WDI
 ZAF,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,23.494,% gross,WB_WDI
+ZAF,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,24.198,% gross,WB_WDI
 ZMB,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.991,% gross,WB_WDI
 ZMB,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,3.962,% gross,WB_WDI
+ZMB,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.79,% gross,WB_WDI
+ZMB,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.295,% gross,WB_WDI
+ZMB,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.794,% gross,WB_WDI
+ZMB,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,8.12,% gross,WB_WDI
+ZMB,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.331,% gross,WB_WDI
+ZMB,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.478,% gross,WB_WDI
 ZWE,2010,인적 자본,SE.TER.ENRR,고등교육 총취학률,6.946,% gross,WB_WDI
 ZWE,2011,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.111,% gross,WB_WDI
 ZWE,2012,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.129,% gross,WB_WDI
 ZWE,2013,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.319,% gross,WB_WDI
 ZWE,2015,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.049,% gross,WB_WDI
-ZWE,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,7.749,% gross,WB_WDI
+ZWE,2016,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.814,% gross,WB_WDI
+ZWE,2017,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.847,% gross,WB_WDI
+ZWE,2018,인적 자본,SE.TER.ENRR,고등교육 총취학률,11.483,% gross,WB_WDI
+ZWE,2019,인적 자본,SE.TER.ENRR,고등교육 총취학률,12.955,% gross,WB_WDI
+ZWE,2020,인적 자본,SE.TER.ENRR,고등교육 총취학률,12.429,% gross,WB_WDI
+ZWE,2021,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.336,% gross,WB_WDI
+ZWE,2022,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.198,% gross,WB_WDI
+ZWE,2023,인적 자본,SE.TER.ENRR,고등교육 총취학률,10.19,% gross,WB_WDI
+ZWE,2024,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.109,% gross,WB_WDI
+ZWE,2025,인적 자본,SE.TER.ENRR,고등교육 총취학률,9.436,% gross,WB_WDI
