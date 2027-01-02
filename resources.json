@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01 05:44 UTC",
- "count": 891,
+ "updated": "2027-01-02 05:10 UTC",
+ "count": 908,
  "resources": [
   {
    "id": "cefe8ed8d25a",
    "title": "World Development Indicators (WDI)",
    "desc": "The World Bank's cross-country database of economic, social, environmental and development indicators, with comparable annual series for countries and aggregates, including digital-related measures.",
    "url": "https://databank.worldbank.org/source/world-development-indicators",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "type": "Dataset / Index",
    "source": "World Bank",
    "theme": "Data & indicators",
@@ -25,7 +25,7 @@
    "title": "ICT Development Index (IDI)",
    "desc": "ITU's index tracking countries' progress toward universal and meaningful connectivity, with the framework, methodology and country results for each edition.",
    "url": "https://www.itu.int/itu-d/reports/statistics/idi",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -42,7 +42,7 @@
    "title": "ITU DataHub",
    "desc": "ITU's portal for ICT statistics and country-level data, which can be explored and downloaded by indicator, country and time period.",
    "url": "https://datahub.itu.int/",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "type": "Dataset / Index",
    "source": "International Telecommunication Union (ITU)",
    "theme": "Connectivity & telecoms",
@@ -58,7 +58,7 @@
    "title": "GSMA Mobile Connectivity Index",
    "desc": "Benchmarks the conditions that support mobile internet adoption and use, across infrastructure, affordability, consumer readiness, and content and services.",
    "url": "https://www.mobileconnectivityindex.com/",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "type": "Dataset / Index",
    "source": "GSMA",
    "theme": "Connectivity & telecoms",
@@ -77,7 +77,7 @@
    "title": "Afrobarometer Data and Publications",
    "desc": "Public-opinion survey data and publications from African countries, organised by survey round, country and topic.",
    "url": "https://www.afrobarometer.org/data",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "type": "Dataset / Index",
    "source": "Afrobarometer",
    "theme": "General",
@@ -89,6 +89,26 @@
     "publications"
    ],
    "manual": true
+  },
+  {
+   "id": "7aa04b7bd65b",
+   "title": "Artificial Intelligence and Sustainable Digital Governance: A Framework for Cybercrime Investigation in South Africa",
+   "desc": "Cybercrime poses an increasing threat to sustainable economic development, digital transformation, and institutional resilience, creating significant challenges for governments, businesses, and law enforcement agencies worldwide. In South Africa, the expansion of digital technologies, e-commerce pla",
+   "url": "https://doi.org/10.51137/wrp.ijsbe.1007",
+   "date": "2027-01-01",
+   "type": "Academic paper",
+   "source": "International Journal of Sustainability in Business and Economics",
+   "theme": "AI development & applications",
+   "country": "South Africa",
+   "authors": "Mmabatho Portia Aphane",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "sustainable",
+    "digital"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7255420939"
   },
   {
    "id": "9911f8c435ae",
@@ -1437,6 +1457,26 @@
    "openalex_id": "https://openalex.org/W7238731046"
   },
   {
+   "id": "48a96889eb88",
+   "title": "UNEVEN ARTIFICIAL INTELLIGENCE ADOPTION AMONG PRIVATE ORGANISATIONS IN ACCRA, GHANA",
+   "desc": "Artificial intelligence (AI) is increasingly accessible, but organisational use does not necessarily indicate readiness for sustained implementation. This study assessed the level and distribution of AI adoption among private organisations in Accra, Ghana, comparing leadership and employee perceptio",
+   "url": "https://doi.org/10.5281/zenodo.24414982",
+   "date": "2026-11-21",
+   "type": "Academic paper",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "theme": "AI development & applications",
+   "country": "Ghana",
+   "authors": "Fuseini Lasbat, Michael Marttinson Boakye, Gideon C. Mwanza",
+   "keywords": [
+    "uneven",
+    "artificial",
+    "intelligence",
+    "adoption"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7237351973"
+  },
+  {
    "id": "8ca215c08521",
    "title": "Digital Africa Index",
    "desc": "GSMA's index of digital development and enabling policy across 54 African countries, built from four composite indices and offered as an interactive web tool with downloadable data. The 2026 edition is the third.",
@@ -1948,6 +1988,26 @@
    "openalex_id": "https://openalex.org/W7252745155"
   },
   {
+   "id": "9881711ecf4e",
+   "title": "Leveraging artificial intelligence for academic and administrative accountability in Kenyan universities",
+   "desc": "Kenyan universities face growing public pressure to demonstrate quality and transparency yet persistent operational hurdles ranging from plagiarism and resource leakage to sluggish student feedback continue to compromise institutional integrity. This study examined how Artificial Intelligence (AI), ",
+   "url": "https://doi.org/10.68147/5a57634e",
+   "date": "2026-11-01",
+   "type": "Academic paper",
+   "source": "KEMI Journal of Educational Leadership and Management",
+   "theme": "AI development & applications",
+   "country": "Kenya",
+   "authors": "Elizabeth Atieno Obura",
+   "keywords": [
+    "leveraging",
+    "artificial",
+    "intelligence",
+    "academic"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7232059007"
+  },
+  {
    "id": "87009c420b06",
    "title": "A Comprehensive Bibliometric Analysis of Pulmonary Rehabilitation: Focus on the Top 100 Most-cited Papers and Involvement of Artificial Intelligence",
    "desc": "Background: This study aimed to perform a bibliometric analysis of pulmonary rehabilitation (PR) research to map global trends, identify key contributors, and pinpoint knowledge gaps. Understanding the trajectory of PR research can guide strategies to improve patient outcomes and shape future invest",
@@ -2022,6 +2082,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7224210210"
+  },
+  {
+   "id": "a2286d3a4ca4",
+   "title": "TECHNOLOGY ADAPTABILITY AND DIGITAL TRANSFORMATION AMONG SMALL AND MEDIUM ENTERPRISES IN UGANDA",
+   "desc": "Digital transformation has become an important driver of business competitiveness, operational efficiency, innovation and sustainable enterprise development. For small and medium enterprises (SMEs) in developing economies such as Uganda, the capacity to adapt to emerging technologies is increasingly",
+   "url": "https://doi.org/10.84242/pearlsjournal.59747",
+   "date": "2026-10-29",
+   "type": "Academic paper",
+   "source": "OpenAlex",
+   "theme": "General",
+   "country": "Uganda",
+   "authors": "KYAKUTEMA MARY",
+   "keywords": [
+    "technology",
+    "adaptability",
+    "digital",
+    "transformation"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7224375023"
   },
   {
    "id": "377b38bafb69",
@@ -2278,6 +2358,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7223270555"
+  },
+  {
+   "id": "e4dab44969fc",
+   "title": "Digital Technology and Revenue Collection in Kampala, Uganda: A Review of the Evidence",
+   "desc": "Background: Weak domestic revenue mobilisation constrains public service delivery in Uganda, and Kampala, which generates most of the country's taxable activity, has become the main site of efforts to raise collection through digital technology, from the Kampala Capital City Authority's eCitie platf",
+   "url": "https://doi.org/10.84242/pearlsjournal.59643",
+   "date": "2026-10-23",
+   "type": "Academic paper",
+   "source": "OpenAlex",
+   "theme": "General",
+   "country": "Uganda",
+   "authors": "THOMAS BILLY SCOPAS JUMA",
+   "keywords": [
+    "digital",
+    "technology",
+    "revenue",
+    "collection"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7223390797"
   },
   {
    "id": "44e941551068",
@@ -3267,6 +3367,26 @@
    "openalex_id": "https://openalex.org/W7214128651"
   },
   {
+   "id": "d68734c05c9c",
+   "title": "Is Tanzania Legally Prepared for Artificial Intelligence? A Critical Analysis of the Regulatory Framework for Responsible AI Adoption",
+   "desc": "Artificial Intelligence (AI) is increasingly embedded across public administration, business, education, communication, and other social and economic sectors. While this integration offers new opportunities for innovation and improved efficiency, it also raises concerns about privacy, transparency, ",
+   "url": "https://doi.org/10.37284/eajle.9.3.5833",
+   "date": "2026-09-22",
+   "type": "Academic paper",
+   "source": "East African Journal of Law and Ethics",
+   "theme": "AI development & applications",
+   "country": "Tanzania",
+   "authors": "Albert Andrew Kikuli",
+   "keywords": [
+    "tanzania",
+    "legally",
+    "prepared",
+    "artificial"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7214052915"
+  },
+  {
    "id": "6ff4ab8677c7",
    "title": "Africa needs broadband, power expansion to bridge internet gap — report",
    "desc": "Africa needs broadband, power expansion to bridge internet gap — report Semafor",
@@ -3813,6 +3933,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7203948074"
+  },
+  {
+   "id": "0de5c920afd0",
+   "title": "Artificial intelligence-driven sustainable climate finance decision-making in Ghana’s financial sector",
+   "desc": "While climate finance mobilisation is accelerating in developing economies, practitioners in Sub-Saharan Africa have underutilized the potential of artificial intelligence to improve climate-related financial decisions, as this capability is not yet fully explored and does not exist in many developi",
+   "url": "https://doi.org/10.1007/s43621-026-04407-y",
+   "date": "2026-08-19",
+   "type": "Academic paper",
+   "source": "Discover Sustainability",
+   "theme": "AI development & applications",
+   "country": "Ghana",
+   "authors": "Emmanuel Ahatsi, Herwig Winkler, Oludolapo Akanni Olanrewaju",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "driven",
+    "sustainable"
+   ],
+   "citation_count": 2,
+   "openalex_id": "https://openalex.org/W7203738948"
   },
   {
    "id": "aef2dff6fe84",
@@ -4384,6 +4524,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7172501989"
+  },
+  {
+   "id": "d98971848743",
+   "title": "The Use of Artificial Intelligence in South African Boardrooms: Company Law Implications and Challenges",
+   "desc": "Artificial intelligence (AI) is increasingly playing a crucial role in how boards of directors manage companies and make decisions within companies. This article examines the following key company law implications and challenges arising from the use of AI in South African boardrooms: (i) whether by ",
+   "url": "https://doi.org/10.3366/ajicl.2026.0575",
+   "date": "2026-08-01",
+   "type": "Academic paper",
+   "source": "African Journal of International and Comparative Law",
+   "theme": "AI development & applications",
+   "country": "South Africa",
+   "authors": "Rehana Cassim",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "south",
+    "boardrooms"
+   ],
+   "citation_count": 1,
+   "openalex_id": "https://openalex.org/W7203597712"
   },
   {
    "id": "5428c715d72d",
@@ -5057,7 +5217,8 @@
     "trade",
     "governance"
    ],
-   "citation_count": 1
+   "citation_count": 1,
+   "openalex_id": "https://openalex.org/W7168079683"
   },
   {
    "id": "f5f41a0500d3",
@@ -5134,7 +5295,7 @@
     "generative",
     "artificial"
    ],
-   "citation_count": 112,
+   "citation_count": 116,
    "openalex_id": "https://openalex.org/W7167915571"
   },
   {
@@ -5512,6 +5673,26 @@
    ],
    "citation_count": 1,
    "openalex_id": "https://openalex.org/W7167074574"
+  },
+  {
+   "id": "7d57b7f7ce91",
+   "title": "Artificial Intelligence Transforming Healthcare: Is Africa Ready?",
+   "desc": "Artificial Intelligence (AI) offers transformative potential for healthcare in Africa by addressing infrastructure limitations, workforce shortage, and health disparities. AI-driven tools can enhance diagnostic accuracy and expand access through telemedicine, improve public health surveillance, and ",
+   "url": "https://kapjournal.com/index.php/kap/article/view/207",
+   "date": "2026-06-26",
+   "type": "Academic paper",
+   "source": "Journal of Kenya Assocation of Physicians",
+   "theme": "Sectoral digital transformation",
+   "country": "Pan-African",
+   "authors": "Joseph A. Aluoch",
+   "keywords": [
+    "artificial",
+    "intelligence",
+    "transforming",
+    "healthcare"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7220365520"
   },
   {
    "id": "28e5fe396311",
@@ -6006,6 +6187,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W7163512519"
+  },
+  {
+   "id": "408d61fbea3b",
+   "title": "Educational technology and mathematical problem-solving skills in Grade 3: evidence from a stimulated recall study",
+   "desc": "This paper examined the effect of Educational Technology (EdTech) on teaching mathematical problem-solving skills in Grade 3. Despite limited access to EdTech in schools, professional development on its use in mathematics teaching remains insufficient, even though its use is widely encouraged in the",
+   "url": "https://doi.org/10.3389/feduc.2026.1830065",
+   "date": "2026-06-03",
+   "type": "Academic paper",
+   "source": "Frontiers in Education",
+   "theme": "Sectoral digital transformation",
+   "country": "South Africa",
+   "authors": "Mmakgabo Angelinah Selepe, Thokozani B.H. Ndlovu",
+   "keywords": [
+    "educational",
+    "technology",
+    "mathematical",
+    "problem"
+   ],
+   "citation_count": 1,
+   "openalex_id": "https://openalex.org/W7163374116"
   },
   {
    "id": "e3e813d9bc57",
@@ -7450,6 +7651,26 @@
    "openalex_id": "https://openalex.org/W7154591354"
   },
   {
+   "id": "3f6058d7e8e5",
+   "title": "Fintech, financial inclusion, and entrepreneurship outcomes for women, youth, and MSMEs: Pathways, evidence, and policy priorities",
+   "desc": "This paper examines the role of FinTech in expanding financial access and, critically, whether this access translates into improved entrepreneurship outcomes for women, youth, and micro, small, and medium enterprises (MSMEs). Digital financial services have expanded rapidly across developing economi",
+   "url": "https://doi.org/10.51867/scimundi.6.1.26",
+   "date": "2026-04-14",
+   "type": "Academic paper",
+   "source": "Science Mundi",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Pan-African",
+   "authors": "Windu Matoka, Austin M. Mwange, Kampamba Clarence Chibesa, Bwalya Katuta et al.",
+   "keywords": [
+    "fintech",
+    "financial",
+    "inclusion",
+    "entrepreneurship"
+   ],
+   "citation_count": 1,
+   "openalex_id": "https://openalex.org/W7161959363"
+  },
+  {
    "id": "2e7ad6f9bf1f",
    "title": "Adapting and validating an artificial intelligence literacy scale for Ethiopian higher education using structural equation modeling",
    "desc": "This study adapts and validates the Artificial Intelligence Literacy Scale (AILS) for higher education faculty in Ethiopia. After expert review and a pilot test with 40 participants identified four items with weak factor loadings, the research team revised those items to improve clarity and contextu",
@@ -7546,7 +7767,7 @@
     "systems",
     "resilience"
    ],
-   "citation_count": 5,
+   "citation_count": 6,
    "openalex_id": "https://openalex.org/W7150873340"
   },
   {
@@ -8117,7 +8338,7 @@
     "citizens",
     "role"
    ],
-   "citation_count": 1,
+   "citation_count": 2,
    "openalex_id": "https://openalex.org/W7138424346"
   },
   {
@@ -8792,6 +9013,26 @@
    "openalex_id": "https://openalex.org/W7127389370"
   },
   {
+   "id": "54ce42705bd6",
+   "title": "ICT and Its Impact on Academic Motivation in Large-Scale Classrooms in Rwanda",
+   "desc": "Rwanda has made significant progress in expanding access to education and integrating Information and Communication Technology (ICT) into teaching and learning as part of its national digital transformation agenda and Vision 2050. However, overcrowded classrooms, inadequate teaching infrastructure, ",
+   "url": "https://doi.org/10.58197/kxwrmz54",
+   "date": "2026-02-02",
+   "type": "Academic paper",
+   "source": "OpenAlex",
+   "theme": "Sectoral digital transformation",
+   "country": "Rwanda",
+   "authors": "Emmanuel Shyaka, Louis Havugiyaremye, Céline Byukusenge",
+   "keywords": [
+    "impact",
+    "academic",
+    "motivation",
+    "large"
+   ],
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W7240063730"
+  },
+  {
    "id": "22876233e752",
    "title": "SHIFTING MINDSETS – SHAPING MALI: CAN THE PROBLEM-BASED, BLENDED-LEARNING APPROACH OF EDTECH BE THE FUTURE OF ADULT EDUCATION AND TRAINING IN AFRICA",
    "desc": "Young adults in Africa face a precarious labor market situation, as the demand for jobs far exceeds the supply. Previous training methods targeting formal employment have proven ineffective in this context. We propose that alternative training methods focusing on learners’ mindsets enable young adul",
@@ -9422,7 +9663,8 @@
     "perceptions",
     "generative"
    ],
-   "citation_count": 15
+   "citation_count": 16,
+   "openalex_id": "https://openalex.org/W7118066738"
   },
   {
    "id": "dc42374cb4ba",
@@ -10959,7 +11201,7 @@
     "medical",
     "students"
    ],
-   "citation_count": 15,
+   "citation_count": 16,
    "openalex_id": "https://openalex.org/W7117563279"
   },
   {
@@ -11829,7 +12071,7 @@
     "adoption",
     "higher"
    ],
-   "citation_count": 56,
+   "citation_count": 57,
    "openalex_id": "https://openalex.org/W4416336985"
   },
   {
@@ -12248,7 +12490,7 @@
     "driving",
     "adoption"
    ],
-   "citation_count": 4,
+   "citation_count": 5,
    "openalex_id": "https://openalex.org/W4415583502"
   },
   {
@@ -12409,6 +12651,26 @@
    ],
    "citation_count": 0,
    "openalex_id": "https://openalex.org/W4415052341"
+  },
+  {
+   "id": "e76899d85eea",
+   "title": "IMPACT OF FINTECH TRANSACTIONS ON INFORMAL SECTOR TAX REVENUE IN NIGERIA",
+   "desc": "This study investigates the impact of financial technology (FinTech) transactions on tax revenue generation from the informal sector in Nigeria. Specifically, it examines the relationship between mobile money transaction value, mobile money transaction volume, and interweb-based transaction volume, ",
+   "url": "https://doi.org/10.70382/bejmse.v9i7.045",
+   "date": "2025-10-10",
+   "type": "Academic paper",
+   "source": "Journal of Management Science and Entrepreneurship",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Nigeria",
+   "authors": "Adeniyi Olubunmi Fadipe, Adegbie Folajimi Festus",
+   "keywords": [
+    "impact",
+    "fintech",
+    "transactions",
+    "informal"
+   ],
+   "citation_count": 1,
+   "openalex_id": "https://openalex.org/W4415100871"
   },
   {
    "id": "18cf00e451a3",
@@ -13030,6 +13292,26 @@
    "openalex_id": "https://openalex.org/W4414365984"
   },
   {
+   "id": "0e0fd0d7782c",
+   "title": "A comparative analysis of e-government services in ten African countries",
+   "desc": "Governments strive to enhance citizen services by leveraging the Internet to communicate policies effectively. Researchers have examined e-government initiatives across African nations, highlighting challenges, enablers, and regulations shaping their implementation. This study explores the prospects",
+   "url": "https://doi.org/10.29379/jedem.v17i3.1107",
+   "date": "2025-09-17",
+   "type": "Academic paper",
+   "source": "JeDEM - eJournal of eDemocracy and Open Government",
+   "theme": "Digital public infrastructure & governance",
+   "country": "Multiple countries",
+   "authors": "Yehia Ibrahim Alzoubi, Alok Mishra",
+   "keywords": [
+    "comparative",
+    "analysis",
+    "government",
+    "services"
+   ],
+   "citation_count": 7,
+   "openalex_id": "https://openalex.org/W4414328555"
+  },
+  {
    "id": "848362b1dc66",
    "title": "Bridging the digital divide: exploring undergraduate students’ experiences with learning management systems in a rural South African University",
    "desc": "Introduction This study drew on the Unified Theory of Acceptance and Use of Technology (UTAUT) to explore the perceptions, challenges, and opportunities associated with the use of learning management systems (LMSs) by undergraduate students of a rural South African university. The research aimed to ",
@@ -13105,7 +13387,7 @@
     "artificial",
     "intelligence"
    ],
-   "citation_count": 27,
+   "citation_count": 28,
    "openalex_id": "https://openalex.org/W4414232095"
   },
   {
@@ -13229,6 +13511,26 @@
    "openalex_id": "https://openalex.org/W4413906588"
   },
   {
+   "id": "667218ef094b",
+   "title": "\"Digital Financial Inclusion as a Catalyst for Inclusive Growth and Environmental Sustainability: Evidence from Egypt\"",
+   "desc": "This study examines the dual role of digital financial inclusion (DFI) in fostering economic development and advancing environmental sustainability in Egypt. A quantitative descriptive research design was employed, with data collected via a structured questionnaire administered to 193 respondents ac",
+   "url": "https://doi.org/10.21608/sjrbs.2025.402934.2106",
+   "date": "2025-09-01",
+   "type": "Academic paper",
+   "source": "المجلة العلمية للبحوث والدراسات التجارية",
+   "theme": "General",
+   "country": "Egypt",
+   "authors": "Hanan Alaa eldin abdel sadek Gaffar",
+   "keywords": [
+    "digital",
+    "financial",
+    "inclusion",
+    "catalyst"
+   ],
+   "citation_count": 1,
+   "openalex_id": "https://openalex.org/W4414046897"
+  },
+  {
    "id": "7e4ccd1f4377",
    "title": "The Role of Machine Translation in African Languages: Potentials and Pitfalls",
    "desc": "This article examines the evolving role of machine translation (MT) in the context of African languages, highlighting its potential for linguistic equity and digital inclusion. With over 2,000 languages spoken across the continent, MT technologies present a unique opportunity to bridge linguistic di",
@@ -13344,7 +13646,7 @@
     "students",
     "intention"
    ],
-   "citation_count": 27,
+   "citation_count": 28,
    "openalex_id": "https://openalex.org/W4413766334"
   },
   {
@@ -13742,7 +14044,7 @@
     "intelligence",
     "literacy"
    ],
-   "citation_count": 39,
+   "citation_count": 38,
    "openalex_id": "https://openalex.org/W4412904744"
   },
   {
@@ -14040,7 +14342,7 @@
     "south",
     "universities"
    ],
-   "citation_count": 98,
+   "citation_count": 99,
    "openalex_id": "https://openalex.org/W4412618473"
   },
   {
@@ -14242,6 +14544,26 @@
    ],
    "citation_count": 12,
    "openalex_id": "https://openalex.org/W4416842292"
+  },
+  {
+   "id": "21426705e6df",
+   "title": "Current Research and Future Trends in Solar Energy Technology Integration with Smart Grids",
+   "desc": "The growing challenges of solar intermittency and grid instability threaten the reliability and scalability of renewable energy integration worldwide. This study addresses these critical issues by evaluating recent advances in photovoltaic (PV) systems, concentrated solar power (CSP), energy storage",
+   "url": "https://doi.org/10.53982/ajeas.2025.0301.10-j",
+   "date": "2025-06-30",
+   "type": "Academic paper",
+   "source": "Aboud Journal of engineering and applied sciences",
+   "theme": "Sectoral digital transformation",
+   "country": "South Africa",
+   "authors": "Enoch ADEPOJU, Olatunji Ahmed Lawal",
+   "keywords": [
+    "current",
+    "research",
+    "future",
+    "trends"
+   ],
+   "citation_count": 1,
+   "openalex_id": "https://openalex.org/W4416074740"
   },
   {
    "id": "2ab1a9355019",
@@ -14558,7 +14880,7 @@
     "divide",
     "exploring"
    ],
-   "citation_count": 197,
+   "citation_count": 198,
    "openalex_id": "https://openalex.org/W4411152050"
   },
   {
@@ -14873,7 +15195,7 @@
     "moroccan",
     "smes"
    ],
-   "citation_count": 18,
+   "citation_count": 19,
    "openalex_id": "https://openalex.org/W4410828235"
   },
   {
@@ -14913,7 +15235,7 @@
     "role",
     "ubuntu"
    ],
-   "citation_count": 95,
+   "citation_count": 96,
    "openalex_id": "https://openalex.org/W4410427082"
   },
   {
@@ -14951,7 +15273,7 @@
     "intelligence",
     "academic"
    ],
-   "citation_count": 124,
+   "citation_count": 126,
    "openalex_id": "https://openalex.org/W4410427265"
   },
   {
@@ -14971,7 +15293,8 @@
     "machine",
     "translation"
    ],
-   "citation_count": 0
+   "citation_count": 0,
+   "openalex_id": "https://openalex.org/W4410385080"
   },
   {
    "id": "4d2c5e225caa",
@@ -15010,7 +15333,7 @@
     "practice",
     "digital"
    ],
-   "citation_count": 6,
+   "citation_count": 7,
    "openalex_id": "https://openalex.org/W4410360777"
   },
   {
@@ -15485,6 +15808,26 @@
    "openalex_id": "https://openalex.org/W4408888539"
   },
   {
+   "id": "3b2082857ee6",
+   "title": "Harnessing Emerging Disruptive Technologies for Society 5.0 in Africa: Advancements in Precision Agriculture, Machine Learning, and IoT",
+   "desc": "",
+   "url": "https://doi.org/10.1007/978-3-031-63701-8_2",
+   "date": "2025-03-25",
+   "type": "Academic paper",
+   "source": "Advances in Science, Technology & Innovation",
+   "theme": "Sectoral digital transformation",
+   "country": "Pan-African",
+   "authors": "Fatima Zahra Bassine, Victor Ongoma, Siham Eddamiri, Perez L. Kemeni Kambiet et al.",
+   "keywords": [
+    "harnessing",
+    "emerging",
+    "disruptive",
+    "technologies"
+   ],
+   "citation_count": 1,
+   "openalex_id": "https://openalex.org/W4408888369"
+  },
+  {
    "id": "d694a14c0cfd",
    "title": "Bibliometric Review on Digital Platforms in Africa",
    "desc": "A bibliometric study is performed on digital platforms in Africa, systematically mapping the principal contributors, prevailing thematic areas, and prospective avenues for future investigation. The analysis underscores the significant role played by South Africa, alongside a specific group of other ",
@@ -15580,7 +15923,7 @@
     "doing",
     "politics"
    ],
-   "citation_count": 28,
+   "citation_count": 29,
    "openalex_id": "https://openalex.org/W4408163217"
   },
   {
@@ -15699,7 +16042,7 @@
     "intelligence",
     "academic"
    ],
-   "citation_count": 106,
+   "citation_count": 107,
    "openalex_id": "https://openalex.org/W4408032852"
   },
   {
@@ -15977,7 +16320,7 @@
     "opportunity",
     "threat"
    ],
-   "citation_count": 2,
+   "citation_count": 3,
    "openalex_id": "https://openalex.org/W4406683466"
   },
   {
@@ -17048,7 +17391,7 @@
     "health",
     "solutions"
    ],
-   "citation_count": 4,
+   "citation_count": 5,
    "openalex_id": "https://openalex.org/W4405907351"
   },
   {
@@ -17128,7 +17471,7 @@
     "intelligence",
     "tools"
    ],
-   "citation_count": 23,
+   "citation_count": 24,
    "openalex_id": "https://openalex.org/W4405885213"
   },
   {
@@ -17245,7 +17588,7 @@
     "trends",
     "artificial"
    ],
-   "citation_count": 164
+   "citation_count": 165
   },
   {
    "id": "1191f10179e4",
@@ -17397,7 +17740,7 @@
     "digital",
     "colonialism"
    ],
-   "citation_count": 105
+   "citation_count": 106
   },
   {
    "id": "5d3d776ee46f",
